@@ -27,6 +27,22 @@ class SiteTests(unittest.TestCase):
         for asset in ["./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
             self.assertIn(asset, page)
 
+    def test_daily_newspaper_sections_are_present(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        for section in ['id="clima"', 'id="radar"', 'id="agenda"', 'id="actualidad"', 'id="servicios"', 'id="fuentes"']:
+            self.assertIn(section, page)
+
+    def test_weather_module_uses_public_forecast_and_official_alert_link(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn("api.open-meteo.com/v1/forecast", app)
+        self.assertIn("smn.gob.ar/alertas", page)
+        self.assertIn("weather-forecast", page)
+
+    def test_route_service_links_to_provincial_road_status(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        self.assertIn("w2.dpvneuquen.gov.ar/estadorutas.php", page)
+
     def test_news_file_is_valid_json(self):
         data = json.loads((PUBLIC / "data/news.json").read_text(encoding="utf-8"))
         self.assertIn("items", data)
