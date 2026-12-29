@@ -8,7 +8,7 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 
 ## Arquitectura
 
-- `public/`: sitio estático responsive y datos de la edición publicada.
+- `public/`: sitio editorial responsive, datos de edición, manifiesto PWA, icono y caché offline.
 - `scripts/collect.py`: motor de consulta, normalización, clasificación, deduplicación y generación de datos.
 - `config/sources.json`: consultas y límites territoriales.
 - `tests/`: pruebas automatizadas del motor.
@@ -22,7 +22,7 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 3. El recopilador consulta Google News RSS y GDELT mediante endpoints públicos.
 4. Se normalizan fechas y enlaces, se filtra por mención explícita de San Patricio del Chañar y se agrupan duplicados.
 5. Se generan indicadores de estado, conteos y errores por proveedor.
-6. El JSON y el sitio se validan y se publican juntos en GitHub Pages.
+6. Se valida JSON, sintaxis JavaScript, manifiesto y recursos offline.\n7. El JSON y el sitio se publican juntos en GitHub Pages.
 
 El ciclo ya no necesita escribir los resultados en la rama `main`: los datos generados viajan directamente en el artefacto de publicación. Esto evita conflictos entre commits del robot y cambios de código.
 
@@ -36,7 +36,7 @@ El ciclo ya no necesita escribir los resultados en la rama `main`: los datos gen
 - Los fallos de un proveedor se registran sin cancelar las consultas restantes.
 - La frecuencia programada es una intención operativa de GitHub Actions, no una garantía de ejecución exacta al minuto.
 
-## Activación y control
+## Experiencia móvil y disponibilidad\n\n- El sitio incluye manifiesto instalable y diseño adaptable a pantallas pequeñas.\n- Un service worker conserva recursos esenciales y la última edición disponible para consultas sin conexión, cuando el navegador permite almacenamiento.\n- La instalación depende del navegador y del dispositivo; no todos muestran el mismo aviso.\n- El modo offline puede mostrar una edición anterior: la fecha de actualización siempre debe consultarse.\n\n## Activación y control
 
 1. En GitHub, abrir **Settings → Pages → Build and deployment** y seleccionar **GitHub Actions** como fuente, si todavía no está configurado.
 2. Abrir la pestaña **Actions** y revisar el resultado del flujo.
