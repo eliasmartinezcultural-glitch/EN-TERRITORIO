@@ -13,6 +13,67 @@ function coverageBlock(item){
  return '<details class="coverage-details"><summary><span>↗</span> '+sources.length+' publicaciones sobre este tema <b>VER COBERTURAS</b></summary><ol>'+rows+'</ol><p class="coverage-caveat">Mide circulación de la información. No significa que todas las publicaciones hayan verificado el hecho de forma independiente.</p></details>';
 }
 function articleCard(item){const url=safeUrl(item.url);const summary=item.summary?escapeHTML(item.summary):'Consultá la publicación original para conocer el contenido completo.';return '<article class="story"><div class="story-meta"><span>'+escapeHTML(item.category||'Actualidad local')+'</span><span>'+escapeHTML(safeDate(item.published_at))+'</span></div><h3>'+escapeHTML(item.title)+'</h3><p>'+summary+'</p>'+coverageBlock(item)+'<div class="story-bottom"><span class="story-source">'+escapeHTML(item.source||'Fuente original')+'</span><a href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">FUENTE ORIGINAL ↗</a></div></article>';}
+
+function weatherInfo(code){
+ const map={0:["Despejado","☀"],1:["Mayormente despejado","🌤"],2:["Parcialmente nublado","⛅"],3:["Nublado","☁"],45:["Niebla","🌫"],48:["Niebla engelante","🌫"],51:["Llovizna débil","🌦"],53:["Llovizna","🌦"],55:["Llovizna intensa","🌧"],56:["Llovizna helada","🌧"],57:["Llovizna helada intensa","🌧"],61:["Lluvia débil","🌧"],63:["Lluvia","🌧"],65:["Lluvia intensa","🌧"],66:["Lluvia helada","🌧"],67:["Lluvia helada intensa","🌧"],71:["Nieve débil","🌨"],73:["Nevada","🌨"],75:["Nieve intensa","❄"],77:["Granizo pequeño","🌨"],80:["Chaparrones débiles","🌦"],81:["Chaparrones","🌧"],82:["Chaparrones fuertes","⛈"],85:["Nieve y chaparrones","🌨"],86:["Nevada intensa","❄"],95:["Tormenta","⛈"],96:["Tormenta con granizo","⛈"],99:["Tormenta fuerte con granizo","⛈"]};
+ return map[Number(code)]||["Condición variable","🌤"];
+}
+function renderWeather(data){
+ const current=data.current||{},daily=data.daily||{};
+ const [label,icon]=weatherInfo(current.weather_code);
+ $('#weather-symbol').textContent=icon;
+ $('#weather-temp').textContent=Math.round(current.temperature_2m)+'°';
+ $('#weather-description').textContent=label;
+ $('#weather-feels').textContent='Sensación térmica '+Math.round(current.apparent_temperature)+'°';
+ $('#weather-humidity').textContent=Math.round(current.relative_humidity_2m)+'%';
+ $('#weather-wind').textContent=Math.round(current.wind_speed_10m)+' km/h';
+ $('#weather-rain').textContent=(daily.precipitation_probability_max?.[0]??'—')+'% prob.';
+ $('#weather-uv').textContent=daily.uv_index_max?.[0]??'—';
+ $('#weather-updated').textContent='Actualizado '+safeDate(current.time,{hour:'2-digit',minute:'2-digit'});
+ const days=(daily.time||[]).map((date,i)=>{
+  const day=new Intl.DateTimeFormat('es-AR',{weekday:'short',day:'2-digit'}).format(new Date(date+'T12:00:00'));
+  const [desc,emoji]=weatherInfo(daily.weather_code?.[i]);
+  const rain=daily.precipitation_probability_max?.[i]??0;
+  return '<div class="forecast-day"><span>'+escapeHTML(day)+'</span><b>'+emoji+'</b><strong>'+Math.round(daily.temperature_2m_max?.[i]??0)+'°</strong><small>'+Math.round(daily.temperature_2m_min?.[i]??0)+'° mín.</small><em>'+(rain>0?rain+'% lluvia':'Sin lluvia prevista')+'</em></div>';
+ }).join('');
+ $('#weather-forecast').innerHTML=days||'<span>Pronóstico extendido no disponible.</span>';
+}
+async function loadWeather(){
+ const url='https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max&timezone=America%2FArgentina%2FSalta&forecast_days=5';
+ try{
+  const response=await fetch(url,{cache:'no-store'});
+  if(!response.ok)throw new Error('Pronóstico no disponible');
+  const data=await response.json();
+  if(!data.current||!data.daily)throw new Error('Datos meteorológicos incompletos');
+  renderWeather(data);
+ }catch(error){
+  $('#weather-description').textContent='Clima temporalmente no disponible';
+  $('#weather-updated').textContent='No se pudo consultar el servicio meteorológico';
+  $('#weather-forecast').innerHTML='<span>Probá nuevamente más tarde o consultá el Servicio Meteorológico Nacional.</span>';
+ }
+}
+function renderTopicRadar(){
+ const groups=new Map();
+ allItems.forEach(item=>{const id=item.coverage_id||item.id||item.url;if(!groups.has(id))groups.set(id,item);});
+ const topics=[...groups.values()].filter(item=>(item.coverage_count||0)>1).sort((a,b)=>(b.coverage_count||0)-(a.coverage_count||0)).slice(0,4);
+ const categoryCounts=new Map();
+ allItems.forEach(item=>{const c=item.category||'Actualidad local';categoryCounts.set(c,(categoryCounts.get(c)||0)+1);});
+ const categories=[...categoryCounts.entries()].sort((a,b)=>b[1]-a[1]).slice(0,4);
+ const topicHtml=topics.map((item,i)=>'<article class="radar-card"><span class="radar-number">0'+(i+1)+' / TEMA EN CIRCULACIÓN</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Tema detectado en publicaciones públicas.')+'</p><div><strong>'+Number(item.coverage_count)+' publicaciones</strong><span>'+escapeHTML(item.category||'Actualidad local')+'</span></div></article>').join('');
+ const catHtml=categories.map(([name,count])=>'<div class="radar-category"><span>'+escapeHTML(name)+'</span><b>'+count+'</b></div>').join('');
+ $('#topic-radar').innerHTML=(topicHtml||'<div class="radar-empty">Todavía no hay suficientes publicaciones coincidentes para señalar temas replicados. El radar se completa a medida que las fuentes publican información.</div>')+(catHtml?'<div class="radar-categories"><span class="radar-caption">VOLUMEN DE REFERENCIAS POR SECCIÓN</span>'+catHtml+'</div>':'');
+}
+function renderAgenda(){
+ const keywords=/agenda|inscrip|convoc|festival|fiesta|encuentro|taller|curso|campeonato|torneo|muestra|recital|presentacion|presentación|celebr|actividad|jornada|feria|evento|cultura|deporte/;
+ const rows=allItems.filter(item=>(item.category==='Cultura y agenda'||item.category==='Deportes'||keywords.test((item.title||'')+' '+(item.summary||''))).slice(0,4);
+ $('#agenda-list').innerHTML=rows.length?rows.map(item=>'<article class="agenda-item"><span>'+escapeHTML(item.category||'ACTIVIDAD LOCAL')+' · '+escapeHTML(safeDate(item.published_at))+'</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Consultá la publicación para conocer los detalles.')+'</p><a href="'+escapeHTML(safeUrl(item.url))+'" target="_blank" rel="noopener noreferrer">CONSULTAR PUBLICACIÓN ↗</a></article>').join(''):'<div class="radar-empty">No se detectaron convocatorias o actividades recientes en las fuentes consultadas. Esto no significa que no haya eventos: la agenda depende de la información pública disponible.</div>';
+}
+function updateDailyDate(){
+ const now=new Date();
+ $('#today-date').textContent=new Intl.DateTimeFormat('es-AR',{day:'2-digit',month:'long'}).format(now);
+ $('#today-weekday').textContent=new Intl.DateTimeFormat('es-AR',{weekday:'long',year:'numeric'}).format(now);
+}
+
 function render(){
  const term=searchNode.value.trim().toLocaleLowerCase('es');
  const sourceItems=viewMode==='archive'?(archiveItems||[]):allItems;
@@ -53,7 +114,7 @@ async function loadEdition(){
   $('#archive-toggle').addEventListener('click',toggleArchive);
   $('#updated-at').textContent='Actualizado '+safeDate(data.generated_at,{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'short'});
   $('#edition-date').textContent='EDICIÓN · '+safeDate(data.generated_at,{day:'2-digit',month:'long',year:'numeric'}).toLocaleUpperCase('es');
-  renderHealth(data);render();
+  renderHealth(data);renderTopicRadar();renderAgenda();render();
   if(!allItems.length)grid.innerHTML='<div class="empty">Todavía no hay referencias locales en esta edición. El sistema seguirá consultando las fuentes.</div>';
  }catch(error){
   $('#connection-state').innerHTML='<i></i> '+(navigator.onLine?'DATOS NO DISPONIBLES':'MODO SIN CONEXIÓN');
@@ -87,5 +148,5 @@ window.addEventListener('offline',()=>{$('#connection-state').innerHTML='<i></i>
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('#install-button').hidden=false;});
 $('#install-button').addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install-button').hidden=true;});
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
-loadEdition();
-setInterval(()=>{if(document.visibilityState==='visible'&&navigator.onLine)loadEdition();},300000);
+updateDailyDate();loadWeather();loadEdition();
+setInterval(()=>{if(document.visibilityState==='visible'&&navigator.onLine){loadEdition();loadWeather();}},1800000);
