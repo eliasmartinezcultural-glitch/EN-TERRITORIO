@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
 OUT = ROOT / "public/data/news.json"
+ARCHIVE_OUT = ROOT / "public/data/archive.json"
 TIMEOUT = int(CONFIG.get("request_timeout_seconds", 18))
 MAX_ITEMS = int(CONFIG.get("max_items", 120))
 UA = "EN-TERRITORIO/2.0 (+https://github.com/eliasmartinezcultural-glitch/EN-TERRITORIO)"
@@ -166,6 +167,38 @@ def gdelt_search() -> list[dict]:
             items.append(make_item(title, url, "", row.get("domain", ""), parse_date(row.get("seendate", "")), "GDELT"))
     return items
 
+def build_archive(current_items: list[dict], previous_items: list[dict], now: datetime) -> list[dict]:
+    merged = {}
+    cutoff = now.timestamp() - 365 * 24 * 3600
+    for original in previous_items + current_items:
+        item = dict(original)
+        item["discovered_at"] = item.get("discovered_at") or now.isoformat()
+        url = safe_url(item.get("url", ""))
+        if not url:
+            continue
+        key = item.get("id") or hashlib.sha256(url.lower().encode("utf-8")).hexdigest()[:16]
+        item["id"] = key
+        date_value = item.get("published_at") or item.get("discovered_at")
+        try:
+            stamp = datetime.fromisoformat(date_value.replace("Z", "+00:00")).timestamp()
+        except Exception:
+            stamp = now.timestamp()
+        if stamp < cutoff:
+            continue
+        if key not in merged:
+            merged[key] = item
+        else:
+            old = merged[key]
+            if len(item.get("summary", "")) > len(old.get("summary", "")):
+                old["summary"] = item["summary"]
+            if not old.get("published_at") and item.get("published_at"):
+                old["published_at"] = item["published_at"]
+            providers = set((old.get("provider", "") + " + " + item.get("provider", "")).split(" + "))
+            old["provider"] = " + ".join(sorted(x for x in providers if x))
+    result = list(merged.values())
+    result.sort(key=lambda x: (x.get("published_at") or x.get("discovered_at") or ""), reverse=True)
+    return result[:2000]
+
 def main() -> None:
     collected, errors, provider_health = [], [], []
     queries = CONFIG.get("search_queries", [])
@@ -205,6 +238,7 @@ def main() -> None:
     now = datetime.now(timezone.utc)
     items = list(unique.values())
     for item in items:
+        item["discovered_at"] = item.get("discovered_at") or now.isoformat()
         try:
             age_hours = (now - datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))).total_seconds() / 3600
             item["freshness"] = "reciente" if age_hours <= 72 else "archivo"
@@ -212,18 +246,35 @@ def main() -> None:
             item["freshness"] = "fecha-no-disponible"
     items.sort(key=lambda x: (x.get("published_at") or "", x.get("relevance", 0)), reverse=True)
     items = items[:MAX_ITEMS]
+
+    try:
+        previous = json.loads(ARCHIVE_OUT.read_text(encoding="utf-8")).get("items", [])
+    except (FileNotFoundError, json.JSONDecodeError, AttributeError):
+        previous = []
+    archive = build_archive(items, previous, now)
+    archive_payload = {
+        "schema_version": 1,
+        "edition": CONFIG.get("edition", "San Patricio del Chañar"),
+        "updated_at": now.isoformat(),
+        "retention_days": 365,
+        "count": len(archive),
+        "items": archive
+    }
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    ARCHIVE_OUT.write_text(json.dumps(archive_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
     payload = {
         "schema_version": 2,
         "edition": CONFIG.get("edition", "San Patricio del Chañar"),
         "generated_at": now.isoformat(),
         "collector": "EN TERRITORIO automático",
         "count": len(items),
+        "archive_count": len(archive),
         "status": "ok" if items and not errors else ("partial" if items else ("error" if errors else "empty")),
         "notice": "Referencias recopiladas automáticamente desde fuentes públicas. La inclusión no implica verificación periodística independiente. Consultá siempre la publicación original.",
         "source_errors": errors,
         "source_health": provider_health,
-        "stats": {"collected": len(collected), "unique": len(unique), "published": len(items), "local_only": True},
+        "stats": {"collected": len(collected), "unique": len(unique), "published": len(items), "archived": len(archive), "local_only": True},
         "items": items
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
