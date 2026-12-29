@@ -222,6 +222,7 @@ def attach_coverage(items: list[dict]) -> list[dict]:
         else:
             match.append(item)
     for cluster in clusters:
+        group_id = hashlib.sha256(normalized(cluster[0].get("title", "")).encode("utf-8")).hexdigest()[:12]
         publications = {}
         for article in cluster:
             name = clean(article.get("source") or domain_of(article.get("url", "")) or "Publicación")
@@ -232,6 +233,7 @@ def attach_coverage(items: list[dict]) -> list[dict]:
                     "published_at": article.get("published_at", "")}
         sources = sorted(publications.values(), key=lambda x: x.get("published_at", ""), reverse=True)
         for article in cluster:
+            article["coverage_id"] = group_id
             article["coverage_count"] = len(sources)
             article["coverage_sources"] = sources
     return items
@@ -289,7 +291,7 @@ def main() -> None:
         previous = json.loads(ARCHIVE_OUT.read_text(encoding="utf-8")).get("items", [])
     except (FileNotFoundError, json.JSONDecodeError, AttributeError):
         previous = []
-    archive = build_archive(list(unique.values()), previous, now)
+    archive = attach_coverage(build_archive(list(unique.values()), previous, now))
     archive_payload = {
         "schema_version": 1,
         "edition": CONFIG.get("edition", "San Patricio del Chañar"),
