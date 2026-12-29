@@ -20,6 +20,7 @@ function weatherInfo(code){
 }
 function renderWeather(data){
  const current=data.current||{},daily=data.daily||{};
+ $('#weather-source').innerHTML='Datos meteorológicos: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>';
  const [label,icon]=weatherInfo(current.weather_code);
  $('#weather-symbol').textContent=icon;
  $('#weather-temp').textContent=Math.round(current.temperature_2m)+'°';
@@ -55,7 +56,7 @@ async function loadWeather(){
   if(cached?.data?.current){
    renderWeather(cached.data);
    $('#weather-updated').textContent='Último dato guardado '+safeDate(cached.data.current.time,{hour:'2-digit',minute:'2-digit'});
-   $('#weather-source').textContent='Dato guardado en este dispositivo · puede estar desactualizado';
+   $('#weather-source').innerHTML='Último dato guardado · <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>';
   }else{
    $('#weather-description').textContent='Clima temporalmente no disponible';
    $('#weather-updated').textContent='No se pudo consultar el servicio meteorológico';
