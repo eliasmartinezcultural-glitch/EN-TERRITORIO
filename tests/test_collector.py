@@ -24,6 +24,25 @@ class CollectorTests(unittest.TestCase):
         result = collect.build_archive([current], [old], now)
         self.assertEqual(len(result), 1)
         self.assertEqual(result[0]["summary"], "Resumen ampliado")
+    def test_coverage_groups_similar_headlines_and_counts_distinct_publications(self):
+        rows = [
+            {"title": "San Patricio del Chañar inaugura una nueva escuela primaria", "source": "Diario Uno", "url": "https://uno.example/a"},
+            {"title": "Inauguran una nueva escuela primaria en San Patricio del Chañar", "source": "Diario Dos", "url": "https://dos.example/a"},
+            {"title": "San Patricio del Chañar inaugura una nueva escuela primaria", "source": "Diario Uno", "url": "https://uno.example/repetida"},
+        ]
+        grouped = collect.attach_coverage(rows)
+        self.assertEqual(grouped[0]["coverage_count"], 2)
+        self.assertEqual(grouped[1]["coverage_id"], grouped[0]["coverage_id"])
+        self.assertEqual(len(grouped[0]["coverage_sources"]), 2)
+
+    def test_coverage_does_not_merge_unrelated_headlines(self):
+        rows = [
+            {"title": "San Patricio del Chañar inaugura una nueva escuela primaria", "source": "Diario Uno", "url": "https://uno.example/a"},
+            {"title": "San Patricio del Chañar organiza una carrera de ciclismo", "source": "Diario Dos", "url": "https://dos.example/a"},
+        ]
+        grouped = collect.attach_coverage(rows)
+        self.assertNotEqual(grouped[0]["coverage_id"], grouped[1]["coverage_id"])
+
     def test_archive_expires_items_older_than_one_year(self):
         now = datetime(2026, 12, 29, tzinfo=timezone.utc)
         old = {"id": "old", "url": "https://example.com/old", "published_at": "2024-01-01T00:00:00+00:00"}
