@@ -131,6 +131,9 @@ async function loadEdition(){
   allItems=Array.isArray(data.items)?data.items:[];
   allItems.sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||''));
   $('#news-count').textContent=String(data.count??allItems.length);
+  const multiTopics=Number(data.stats?.multi_publication_topics||0);
+  const multiNode=$('#multi-source-count');
+  if(multiNode)multiNode.textContent=String(multiTopics);
   $('#updated-at').textContent='Actualizado '+safeDate(data.generated_at,{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'short'});
   $('#edition-date').textContent='EDICIÓN · '+safeDate(data.generated_at,{day:'2-digit',month:'long',year:'numeric'}).toLocaleUpperCase('es');
   renderHealth(data);renderTopicRadar();renderAgenda();render();
