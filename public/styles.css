@@ -229,3 +229,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #b76d
  .footer-bottom{font-size:8px;gap:9px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Indicadores editoriales y trazabilidad de circulación */
+.coverage-pill{display:inline-flex;align-items:center;width:max-content;margin:2px 0 8px;padding:5px 8px;border:1px solid #b76d4a55;background:#b76d4a12;color:#875137;font-size:8px;font-weight:700;letter-spacing:1px}
+.editorial-status{display:block;margin:9px 0 3px;color:#8a8175;font-size:8px;letter-spacing:.75px;line-height:1.5}
+.story .story-bottom{gap:10px;flex-wrap:wrap}
+.story .story-bottom a{white-space:nowrap}
+@media(max-width:640px){.coverage-pill{font-size:8px}.editorial-status{font-size:8px}}
