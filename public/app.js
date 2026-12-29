@@ -53,6 +53,7 @@ async function loadEdition(){
 }
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;render();}));
 searchNode.addEventListener('input',render);
+$('#archive-toggle').addEventListener('click',toggleArchive);
 async function toggleArchive(){
  const button=$('#archive-toggle');
  if(viewMode==='archive'){
