@@ -1,5 +1,5 @@
 const CACHE='en-territorio-v1';
-const CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./data/news.json'];
+const CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./data/news.json','./data/archive.json'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',event=>{
@@ -7,8 +7,8 @@ self.addEventListener('fetch',event=>{
  if(request.method!=='GET')return;
  const url=new URL(request.url);
  if(url.origin!==self.location.origin)return;
- if(url.pathname.endsWith('/data/news.json')){
-  event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(new URL('./data/news.json',self.registration.scope).href,copy));}return response;}).catch(async()=>{const cached=await caches.match(new URL('./data/news.json',self.registration.scope).href);return cached||Response.error();}));
+ if(url.pathname.endsWith('/data/news.json')||url.pathname.endsWith('/data/archive.json')){
+  event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(new URL('./data/news.json',self.registration.scope).href,copy));}return response;}).catch(async()=>{const cacheUrl=url.pathname.endsWith('/data/archive.json')?new URL('./data/archive.json',self.registration.scope).href:new URL('./data/news.json',self.registration.scope).href;const cached=await caches.match(cacheUrl);return cached||Response.error();}));
   return;
  }
  if(request.mode==='navigate'){
