@@ -80,17 +80,21 @@ def domain_of(url: str) -> str:
         return ""
 
 def classify(text: str) -> str:
+    """Clasificación temática ponderada; evita que palabras genéricas dominen el resultado."""
     n = normalized(text)
-    groups = [
-        ("Comunidad", ["barrio", "vecino", "comunidad", "escuela", "jardin", "hospital", "salud", "educacion", "familia"]),
-        ("Economía y producción", ["produccion", "empresa", "empleo", "trabajo", "vino", "vitivinicola", "fruticola", "economia", "comercio", "bodega", "agricola", "exportacion"]),
-        ("Política y gestión", ["municipio", "intendente", "concejo", "provincia", "gobierno", "obra publica", "licitacion", "concejo deliberante", "gestion"]),
-        ("Deportes", ["deporte", "futbol", "club", "torneo", "competencia", "atletismo", "ciclismo"]),
-        ("Cultura y agenda", ["cultura", "festival", "fiesta", "musica", "teatro", "evento", "turismo", "artesania", "artista"]),
-        ("Seguridad y tránsito", ["ruta", "transito", "policia", "incendio", "accidente", "seguridad", "vialidad", "defensa civil"]),
-        ("Ambiente y territorio", ["ambiente", "rio", "agua", "suelo", "fauna", "flora", "clima", "biodiversidad", "contaminacion"]),
+    rules = [
+        ("Seguridad y tránsito", ["accidente","choque","colision","siniestro vial","motociclista","transito","ruta","vialidad","incendio","bomberos","policia","robo","delito","fiscalia","imputaron","detuvieron","violencia de genero","violencia familiar"]),
+        ("Economía y producción", ["produccion","productores","fruticola","vitivinicola","bodega","cosecha","vendimia","agricola","exportacion","empleo","puestos de trabajo","inversion","empresa","comercio","economia","industria","emprendimiento"]),
+        ("Política y gestión", ["municipalidad","municipio","intendente","concejo deliberante","concejo","obra publica","licitacion","presupuesto","ordenanza","gobierno provincial","gestion municipal","servicios publicos"]),
+        ("Cultura y agenda", ["festival","fiesta","recital","musica","teatro","muestra","artesania","turismo","agenda","taller","curso","feria","celebracion","artista"]),
+        ("Deportes", ["deporte","futbol","torneo","campeonato","club","atletismo","ciclismo","competencia","deportivo"]),
+        ("Ambiente y territorio", ["ambiente","rio","agua","suelo","fauna","flora","biodiversidad","contaminacion","residuos","riego","incendio forestal"]),
+        ("Comunidad", ["barrio","vecinos","escuela","jardin","hospital","salud","educacion","familia","comunidad","centro de salud","vacunacion","solidaridad"]),
     ]
-    scores = [(sum(1 for word in words if word in n), label) for label, words in groups]
+    scores = []
+    for label, phrases in rules:
+        score = sum(3 if " " in normalized(term) else 1 for term in phrases if normalized(term) in n)
+        scores.append((score, label))
     score, label = max(scores, default=(0, ""))
     return label if score else "Actualidad local"
 
@@ -131,13 +135,19 @@ def parse_rss(payload: bytes, provider: str) -> list[dict]:
     return found
 
 def make_item(title: str, url: str, summary: str, source: str, published: str, provider: str) -> dict:
+    clean_source = clean(source) or domain_of(url) or "Fuente original"
+    host = domain_of(url)
     return {
         "title": clean(title)[:300], "url": safe_url(url), "summary": clean(summary)[:500],
-        "source": clean(source) or domain_of(url) or "Fuente original",
-        "source_domain": domain_of(url), "published_at": published,
-        "provider": provider, "scope": "local", "location": CONFIG.get("edition", "San Patricio del Chañar"),
+        "source": clean_source, "publisher": clean_source,
+        "source_domain": host, "publisher_domain": host if host and host != "news.google.com" else "",
+        "link_provider": "agregador" if host == "news.google.com" else "publicacion_directa",
+        "published_at": published, "provider": provider,
+        "scope": "local", "location": CONFIG.get("edition", "San Patricio del Chañar"),
         "category": classify(title + " " + summary),
-        "relevance": relevance_score(title, summary)
+        "relevance": relevance_score(title, summary),
+        "editorial_status": "referencia_detectada_no_verificada",
+        "locality_match": "mencion_explicita"
     }
 
 def google_news(query: str) -> list[dict]:
@@ -236,6 +246,9 @@ def attach_coverage(items: list[dict]) -> list[dict]:
             article["coverage_id"] = group_id
             article["coverage_count"] = len(sources)
             article["coverage_sources"] = sources
+            article["coverage_level"] = "multiple_publications" if len(sources) > 1 else "single_publication"
+            article["coverage_note"] = ("La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
+                                        if len(sources) > 1 else "Se detectó una publicación para este tema en las fuentes consultadas.")
     return items
 
 def main() -> None:
@@ -314,10 +327,30 @@ def main() -> None:
         "notice": "Referencias recopiladas automáticamente desde fuentes públicas. La inclusión no implica verificación periodística independiente. Consultá siempre la publicación original.",
         "source_errors": errors,
         "source_health": provider_health,
-        "stats": {"collected": len(collected), "unique": len(unique), "published": len(items), "archived": len(archive), "local_only": True},
+        "stats": {
+            "collected": len(collected), "unique": len(unique), "published": len(items),
+            "archived": len(archive), "local_only": True,
+            "coverage_groups": len({x.get("coverage_id") for x in items if x.get("coverage_id")}),
+            "multi_publication_topics": len({x.get("coverage_id") for x in items if x.get("coverage_count", 0) > 1}),
+            "category_counts": {category: sum(1 for x in items if x.get("category") == category)
+                                for category in sorted({x.get("category", "Actualidad local") for x in items})}
+        },
         "items": items
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    metrics = {
+        "schema_version": 1, "edition": payload["edition"], "generated_at": now.isoformat(),
+        "status": payload["status"], "stats": payload["stats"],
+        "source_health": provider_health, "source_errors": errors,
+        "multi_publication_topics": [
+            {"coverage_id": x.get("coverage_id"), "title": x.get("title"),
+             "category": x.get("category"), "coverage_count": x.get("coverage_count"),
+             "coverage_sources": x.get("coverage_sources", []), "url": x.get("url")}
+            for x in items if x.get("coverage_count", 0) > 1
+        ],
+        "editorial_note": "Indicador de circulación informativa. No representa verificación independiente."
+    }
+    (OUT.parent / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
     print("EN TERRITORIO:", json.dumps(payload["stats"], ensure_ascii=False))
     print("Estado:", payload["status"], "| fuentes con error:", len(errors))
 
