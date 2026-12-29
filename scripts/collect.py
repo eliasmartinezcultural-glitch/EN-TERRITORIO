@@ -199,6 +199,43 @@ def build_archive(current_items: list[dict], previous_items: list[dict], now: da
     result.sort(key=lambda x: (x.get("published_at") or x.get("discovered_at") or ""), reverse=True)
     return result[:2000]
 
+def title_tokens(value: str) -> set[str]:
+    ignored = {"san","patricio","del","chanar","el","la","los","las","de","en","un","una","por","para","con","y"}
+    return {w for w in normalized(value).split() if len(w)>2 and w not in ignored}
+
+def attach_coverage(items: list[dict]) -> list[dict]:
+    """Group similar headlines; count distinct publications, not independent confirmations."""
+    clusters = []
+    for item in sorted(items, key=lambda x: x.get("published_at", ""), reverse=True):
+        tokens = title_tokens(item.get("title", ""))
+        match = None
+        if len(tokens) >= 3:
+            for cluster in clusters:
+                base = title_tokens(cluster[0].get("title", ""))
+                union = tokens | base
+                similarity = len(tokens & base) / len(union) if union else 0
+                if similarity >= 0.52:
+                    match = cluster
+                    break
+        if match is None:
+            clusters.append([item])
+        else:
+            match.append(item)
+    for cluster in clusters:
+        publications = {}
+        for article in cluster:
+            name = clean(article.get("source") or domain_of(article.get("url", "")) or "Publicación")
+            key = normalized(name) or domain_of(article.get("url", ""))
+            if key and key not in publications:
+                publications[key] = {"source": name, "title": article.get("title", ""),
+                    "url": article.get("url", ""), "summary": article.get("summary", ""),
+                    "published_at": article.get("published_at", "")}
+        sources = sorted(publications.values(), key=lambda x: x.get("published_at", ""), reverse=True)
+        for article in cluster:
+            article["coverage_count"] = len(sources)
+            article["coverage_sources"] = sources
+    return items
+
 def main() -> None:
     collected, errors, provider_health = [], [], []
     queries = CONFIG.get("search_queries", [])
@@ -245,6 +282,7 @@ def main() -> None:
         except Exception:
             item["freshness"] = "fecha-no-disponible"
     items.sort(key=lambda x: (x.get("published_at") or "", x.get("relevance", 0)), reverse=True)
+    items = attach_coverage(items)
     items = items[:MAX_ITEMS]
 
     try:
