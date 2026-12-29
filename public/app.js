@@ -9,7 +9,8 @@ function ageLabel(value){if(!value)return 'FECHA NO INFORMADA';const hours=(Date
 function articleCard(item){const url=safeUrl(item.url);const summary=item.summary?escapeHTML(item.summary):'Consultá la publicación original para conocer el contenido completo.';return '<article class="story"><div class="story-meta"><span>'+escapeHTML(item.category||'Actualidad local')+'</span><span>'+escapeHTML(safeDate(item.published_at))+'</span></div><h3>'+escapeHTML(item.title)+'</h3><p>'+summary+'</p><div class="story-bottom"><span class="story-source">'+escapeHTML(item.source||'Fuente original')+'</span><a href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">FUENTE ORIGINAL ↗</a></div></article>';}
 function render(){
  const term=searchNode.value.trim().toLocaleLowerCase('es');
- const sourceItems=viewMode==='archive'?(archiveItems||[]):allItems;\n const filtered=sourceItems.filter(item=>(activeFilter==='Todas'||item.category===activeFilter)&&((item.title+' '+(item.summary||'')+' '+(item.source||'')+' '+(item.category||'')).toLocaleLowerCase('es').includes(term)));
+ const sourceItems=viewMode==='archive'?(archiveItems||[]):allItems;
+ const filtered=sourceItems.filter(item=>(activeFilter==='Todas'||item.category===activeFilter)&&((item.title+' '+(item.summary||'')+' '+(item.source||'')+' '+(item.category||'')).toLocaleLowerCase('es').includes(term)));
  $('#result-count').textContent=filtered.length+' RESULTADOS';
  const showLead=viewMode==='latest'&&activeFilter==='Todas'&&!term&&filtered.length>0;
  if(showLead){
@@ -39,7 +40,8 @@ async function loadEdition(){
   const data=await response.json();
   allItems=Array.isArray(data.items)?data.items:[];
   allItems.sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||''));
-  $('#news-count').textContent=String(data.count??allItems.length);\n  $('#archive-toggle').addEventListener('click',toggleArchive);
+  $('#news-count').textContent=String(data.count??allItems.length);
+  $('#archive-toggle').addEventListener('click',toggleArchive);
   $('#updated-at').textContent='Actualizado '+safeDate(data.generated_at,{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'short'});
   $('#edition-date').textContent='EDICIÓN · '+safeDate(data.generated_at,{day:'2-digit',month:'long',year:'numeric'}).toLocaleUpperCase('es');
   renderHealth(data);render();
