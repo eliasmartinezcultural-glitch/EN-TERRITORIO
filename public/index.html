@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10283b">
-  <meta name="description" content="Actualidad de San Patricio del Chañar, Neuquén. Información local recopilada de fuentes públicas.">
+  <meta name="description" content="Actualidad de San Patricio del Chañar, Neuquén. Referencias informativas locales con acceso a sus fuentes originales.">
   <meta property="og:title" content="EN TERRITORIO | San Patricio del Chañar">
   <meta property="og:description" content="La actualidad local, reunida en un solo lugar.">
   <meta property="og:type" content="website">
@@ -19,7 +19,6 @@
     </a>
     <div class="top-meta"><span class="live-dot"></span><span id="system-status">CONECTANDO CON FUENTES</span></div>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-kicker">EL DIARIO DIGITAL LOCAL</div>
@@ -27,7 +26,11 @@
       <p>Lo que sucede en nuestra tierra, reunido en un solo lugar.</p>
       <div class="hero-foot"><span>NEUQUÉN · ARGENTINA</span><span id="updated-at">Buscando últimas actualizaciones…</span></div>
     </section>
-
+    <section class="metrics" aria-label="Estado de la edición">
+      <div><strong id="news-count">—</strong><span>REFERENCIAS LOCALES</span></div>
+      <div><strong id="source-count">—</strong><span>CONSULTAS DE FUENTES</span></div>
+      <div><strong id="edition-status">INICIANDO</strong><span>ESTADO DE EDICIÓN</span></div>
+    </section>
     <section class="toolbar" aria-label="Filtros de noticias">
       <div class="section-heading"><span class="eyebrow">01 / ACTUALIDAD</span><h2>En la comunidad</h2></div>
       <div class="filters">
@@ -37,20 +40,19 @@
         <button class="filter" data-filter="Política y gestión">Gestión</button>
         <button class="filter" data-filter="Deportes">Deportes</button>
         <button class="filter" data-filter="Cultura y agenda">Cultura</button>
+        <button class="filter" data-filter="Seguridad y tránsito">Tránsito</button>
+        <button class="filter" data-filter="Ambiente y territorio">Ambiente</button>
       </div>
       <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar en las noticias…" autocomplete="off"></label>
     </section>
-
     <section id="news-grid" class="news-grid" aria-live="polite">
       <div class="loading"><span class="loader"></span><p>Consultando fuentes informativas…</p></div>
     </section>
-
     <section class="about">
       <div><span class="eyebrow">02 / TRANSPARENCIA</span><h2>Información con origen.</h2></div>
       <p>EN TERRITORIO reúne referencias informativas encontradas en fuentes públicas. Cada publicación conserva su procedencia para que puedas consultar el contenido original. La recopilación automática no reemplaza la verificación independiente.</p>
     </section>
   </main>
-
   <footer><div class="footer-brand">EN TERRITORIO<span>·</span></div><p>San Patricio del Chañar, Neuquén.</p><p class="footer-small">Un espacio digital de información local.</p></footer>
   <script src="app.js"></script>
 </body>
