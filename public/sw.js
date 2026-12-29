@@ -8,7 +8,7 @@ self.addEventListener('fetch',event=>{
  const url=new URL(request.url);
  if(url.origin!==self.location.origin)return;
  if(url.pathname.endsWith('/data/news.json')||url.pathname.endsWith('/data/archive.json')){
-  event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(new URL('./data/news.json',self.registration.scope).href,copy));}return response;}).catch(async()=>{const cacheUrl=url.pathname.endsWith('/data/archive.json')?new URL('./data/archive.json',self.registration.scope).href:new URL('./data/news.json',self.registration.scope).href;const cached=await caches.match(cacheUrl);return cached||Response.error();}));
+  event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();const cacheUrl=url.pathname.endsWith('/data/archive.json')?new URL('./data/archive.json',self.registration.scope).href:new URL('./data/news.json',self.registration.scope).href;caches.open(CACHE).then(cache=>cache.put(cacheUrl,copy));}return response;}).catch(async()=>{const cacheUrl=url.pathname.endsWith('/data/archive.json')?new URL('./data/archive.json',self.registration.scope).href:new URL('./data/news.json',self.registration.scope).href;const cached=await caches.match(cacheUrl);return cached||Response.error();}));
   return;
  }
  if(request.mode==='navigate'){
