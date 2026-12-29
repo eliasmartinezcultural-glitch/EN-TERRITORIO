@@ -8,7 +8,7 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 
 ## Arquitectura
 
-- `public/`: sitio editorial responsive, datos de edición, manifiesto PWA, icono y caché offline.
+- `public/`: diario digital responsive con secciones editoriales, clima, radar de temas, agenda, servicios locales, datos de edición, manifiesto PWA, icono y caché offline.
 - `scripts/collect.py`: motor de consulta, normalización, clasificación, deduplicación y generación de datos.
 - `config/sources.json`: consultas y límites territoriales.
 - `tests/`: pruebas automatizadas del motor.
@@ -28,6 +28,16 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 9. El sitio y sus datos se publican juntos en GitHub Pages.
 
 La persistencia del archivo histórico requiere guardar los dos JSON de datos en `main`. El flujo limita los cambios a esos archivos, los excluye de los disparadores recursivos y reintenta el push mediante rebase si la rama avanzó durante la ejecución.
+
+## Secciones públicas del diario
+
+- **Portada y actualidad:** noticias agrupadas por temas y secciones (comunidad, producción, gestión, deportes, cultura, tránsito y ambiente).
+- **Clima local:** condiciones actuales y pronóstico de cinco días para San Patricio del Chañar mediante Open-Meteo, con temperatura, sensación térmica, humedad, viento, probabilidad de lluvia, índice UV, amanecer y atardecer. Requiere conexión; puede mostrar el último dato guardado en ese dispositivo si la consulta falla. Se incluye atribución al proveedor y acceso a alertas oficiales del SMN.
+- **Radar local:** temas con mayor circulación detectada y volumen de referencias por sección. La cantidad de publicaciones mide cobertura detectada, no confirmación independiente.
+- **Agenda y actividad:** selección automática de referencias sobre cultura, deportes, convocatorias y actividades. No equivale a una agenda oficial completa.
+- **Información útil:** enlaces a la Municipalidad, información de la localidad, Servicio Meteorológico Nacional y parte diario de rutas de Vialidad Provincial.
+
+El estado de rutas se consulta en la fuente oficial externa: el sitio no interpreta ni reproduce automáticamente el parte vial.
 
 ## Criterios editoriales y técnicos
 
