@@ -1,0 +1,23 @@
+{
+  "edition": "San Patricio del Chañar",
+  "country": "Argentina",
+  "province": "Neuquén",
+  "local_terms": [
+    "San Patricio del Chañar",
+    "San Patricio del Chanar"
+  ],
+  "search_queries": [
+    "\"San Patricio del Chañar\"",
+    "\"San Patricio del Chanar\" Neuquén",
+    "\"El Chañar\" Neuquén"
+  ],
+  "regional_terms": [
+    "Añelo",
+    "Vista Alegre",
+    "Centenario",
+    "Neuquén"
+  ],
+  "regional_enabled": false,
+  "max_items": 100,
+  "request_timeout_seconds": 20
+}
