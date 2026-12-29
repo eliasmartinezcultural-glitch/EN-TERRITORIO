@@ -95,6 +95,6 @@ Crear histórico por fecha, categorías y fuente, manteniendo el JSON como forma
 ### Etapa D — expansión regional
 Añadir localidades como capas independientes, cada una con su propio filtro, puntaje y prioridad. No activar hasta validar cobertura local.
 
-## 8. Principio editorial
+## 8. Experiencia web y modo offline\n\n- El frontend usa HTML, CSS y JavaScript sin frameworks ni servicios pagos.\n- El manifiesto describe la instalación como aplicación web progresiva, sujeta a las capacidades del navegador.\n- El service worker conserva recursos esenciales y una copia de los datos para lecturas posteriores sin conexión.\n- Los datos se solicitan primero a la red; la copia local funciona como respaldo y puede estar desactualizada.\n- La interfaz informa el estado de conexión y la fecha de la última edición cargada.\n\n## 9. Principio editorial
 
 EN TERRITORIO es un sistema de descubrimiento y organización de información. La publicación de una referencia no implica que el medio la haya confirmado. La verificación, el contexto y la responsabilidad editorial siguen siendo tareas distintas de la automatización.
