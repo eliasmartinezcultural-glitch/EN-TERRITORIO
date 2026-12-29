@@ -28,13 +28,13 @@ Clasificación temática + relevancia
 Deduplicación por URL
    |
    v
-JSON de edición + archivo histórico persistente + salud de proveedores
+JSON de edición + consolidación del archivo histórico
    |
    v
-Validación JSON
+Persistencia segura de datos en main
    |
    v
-GitHub Pages
+Validación y publicación en GitHub Pages
 ```
 
 ## 3. Modelo de cada referencia
@@ -95,6 +95,23 @@ Crear histórico por fecha, categorías y fuente, manteniendo el JSON como forma
 ### Etapa D — expansión regional
 Añadir localidades como capas independientes, cada una con su propio filtro, puntaje y prioridad. No activar hasta validar cobertura local.
 
-## 8. Archivo histórico\n\n- El sistema combina los resultados de cada ciclo con el archivo anterior.\n- La clave de deduplicación se basa en el identificador de la referencia y su URL original.\n- Se conservan hasta 365 días y un máximo de 2.000 referencias.\n- La fecha de publicación se mantiene separada de la fecha de descubrimiento.\n- El workflow persiste únicamente los archivos JSON de datos y reintenta el envío mediante rebase si la rama avanzó.\n- Los cambios automáticos en los datos no disparan un ciclo nuevo.\n\n## 9. Experiencia web y modo offline\n\n- El frontend usa HTML, CSS y JavaScript sin frameworks ni servicios pagos.\n- El manifiesto describe la instalación como aplicación web progresiva, sujeta a las capacidades del navegador.\n- El service worker conserva recursos esenciales y una copia de los datos para lecturas posteriores sin conexión.\n- Los datos se solicitan primero a la red; la copia local funciona como respaldo y puede estar desactualizada.\n- La interfaz informa el estado de conexión y la fecha de la última edición cargada.\n\n## 10. Principio editorial
+## 8. Archivo histórico
+
+- El sistema combina los resultados de cada ciclo con el archivo anterior.
+- La clave de deduplicación se basa en el identificador de la referencia y su URL original.
+- Se conservan hasta 365 días y un máximo de 2.000 referencias.
+- La fecha de publicación se mantiene separada de la fecha de descubrimiento.
+- El workflow persiste únicamente los archivos JSON de datos y reintenta el envío mediante rebase si la rama avanzó.
+- Los cambios automáticos en los datos no disparan un ciclo nuevo.
+
+## 9. Experiencia web y modo offline
+
+- El frontend usa HTML, CSS y JavaScript sin frameworks ni servicios pagos.
+- El manifiesto describe la instalación como aplicación web progresiva, sujeta a las capacidades del navegador.
+- El service worker conserva recursos esenciales y una copia de los datos para lecturas posteriores sin conexión.
+- Los datos se solicitan primero a la red; la copia local funciona como respaldo y puede estar desactualizada.
+- La interfaz informa el estado de conexión y la fecha de la última edición cargada.
+
+## 10. Principio editorial
 
 EN TERRITORIO es un sistema de descubrimiento y organización de información. La publicación de una referencia no implica que el medio la haya confirmado. La verificación, el contexto y la responsabilidad editorial siguen siendo tareas distintas de la automatización.
