@@ -9,3 +9,20 @@ main{max-width:1200px;margin:auto;padding:0 24px}.edition-line{display:flex;alig
 
 .edition-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px 17px}.edition-actions span{font-size:8px;letter-spacing:1.3px;color:var(--rust);font-weight:bold}.edition-actions button{border:1px solid #c9b9a8;background:transparent;color:var(--navy);padding:9px 12px;font-size:8px;letter-spacing:.8px;font-weight:bold;cursor:pointer}.edition-actions button:hover{background:var(--navy);color:#fff}.edition-actions button:disabled{opacity:.5;cursor:wait}
 @media(max-width:600px){.edition-actions{align-items:flex-start;flex-direction:column}.edition-actions button{width:100%;padding:12px}}
+
+/* Cobertura compartida: más contexto sin recargar la tarjeta. */
+.coverage-details{margin:0 0 14px;border:1px solid #d9d0c3;background:#f4f1e9}
+.coverage-details summary{list-style:none;cursor:pointer;padding:10px 12px;color:var(--navy);font-size:9px;font-weight:bold;letter-spacing:.45px;display:flex;align-items:center;gap:7px}
+.coverage-details summary::-webkit-details-marker{display:none}
+.coverage-details summary>span{color:var(--rust);font-size:14px}
+.coverage-details summary b{margin-left:auto;color:var(--rust);font-size:8px;letter-spacing:.7px}
+.coverage-details[open] summary{border-bottom:1px solid #ddd4c7}
+.coverage-details ol{list-style:none;padding:0 12px;margin:0}
+.coverage-details li{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid #e3ddd2}
+.coverage-details li:last-child{border-bottom:0}
+.coverage-details li strong{display:block;color:var(--navy);font-size:10px}
+.coverage-details li small{display:block;color:#58666c;font-size:10px;line-height:1.5;margin-top:4px}
+.coverage-details li p{font-size:9px;line-height:1.5;margin:4px 0 0;color:var(--muted)}
+.coverage-details li>a{white-space:nowrap;color:var(--rust);font-size:8px;font-weight:bold;text-decoration:none}
+.coverage-caveat{padding:0 12px 11px;margin:0;color:var(--muted);font-size:8px;line-height:1.5}
+@media(max-width:600px){.coverage-details summary{font-size:8px;padding:11px 9px}.coverage-details li{gap:8px}.coverage-details li>a{font-size:7px}}
