@@ -47,7 +47,8 @@ jobs:
         run: python scripts/collect.py
 
       - name: Validar datos generados
-        run: python -m json.tool public/data/news.json > /dev/null
+        run: |
+          python -m json.tool public/data/news.json > /dev/null
           python -m json.tool public/data/archive.json > /dev/null
 
       - name: Guardar edición y archivo histórico
