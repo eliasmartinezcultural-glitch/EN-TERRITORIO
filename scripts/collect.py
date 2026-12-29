@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
 OUT = ROOT / "public/data/news.json"
 ARCHIVE_OUT = ROOT / "public/data/archive.json"
-TIMEOUT = int(CONFIG.get("request_timeout_seconds", 18))
+TIMEOUT = int(CONFIG.get("request_timeout_seconds", 10))
 MAX_ITEMS = int(CONFIG.get("max_items", 120))
 UA = "EN-TERRITORIO/2.0 (+https://github.com/eliasmartinezcultural-glitch/EN-TERRITORIO)"
 LOCAL_NAME = "san patricio del chanar"
@@ -51,14 +51,14 @@ def fetch(url: str) -> bytes:
         "Accept": "application/rss+xml, application/atom+xml, application/xml, application/json;q=0.9, */*;q=0.5"
     })
     last_error = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
                 return response.read(4_000_000)
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             last_error = exc
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+            if attempt < 1:
+                time.sleep(1.5)
     raise RuntimeError(type(last_error).__name__ if last_error else "NetworkError")
 
 def safe_url(value: str) -> str:
