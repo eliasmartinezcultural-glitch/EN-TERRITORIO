@@ -76,7 +76,7 @@ function renderTopicRadar(){
 }
 function renderAgenda(){
  const keywords=/agenda|inscrip|convoc|festival|fiesta|encuentro|taller|curso|campeonato|torneo|muestra|recital|presentacion|presentación|celebr|actividad|jornada|feria|evento|cultura|deporte/;
- const rows=allItems.filter(item=>(item.category==='Cultura y agenda'||item.category==='Deportes'||keywords.test((item.title||'')+' '+(item.summary||''))).slice(0,4);
+ const rows=allItems.filter(item=>(item.category==='Cultura y agenda'||item.category==='Deportes'||keywords.test((item.title||'')+' '+(item.summary||'')))).slice(0,4);
  $('#agenda-list').innerHTML=rows.length?rows.map(item=>'<article class="agenda-item"><span>'+escapeHTML(item.category||'ACTIVIDAD LOCAL')+' · '+escapeHTML(safeDate(item.published_at))+'</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Consultá la publicación para conocer los detalles.')+'</p><a href="'+escapeHTML(safeUrl(item.url))+'" target="_blank" rel="noopener noreferrer">CONSULTAR PUBLICACIÓN ↗</a></article>').join(''):'<div class="radar-empty">No se detectaron convocatorias o actividades recientes en las fuentes consultadas. Esto no significa que no haya eventos: la agenda depende de la información pública disponible.</div>';
 }
 function updateDailyDate(){
