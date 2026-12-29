@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "edition": "San Patricio del Chañar",
-  "updated_at": "2026-12-29T14:07:41.245115+00:00",
+  "updated_at": "2026-12-29T16:03:55.524236+00:00",
   "retention_days": 365,
   "count": 149,
   "items": [
@@ -30,7 +30,9 @@
           "summary": "San Patricio del Chañar: imputaron a un motociclista por un choque en contramano y fuga en Navidad Alerta Digital",
           "published_at": "2026-12-28T18:00:02+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista - www.examedia.com.ar",
@@ -64,7 +66,9 @@
           "summary": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista Diario Río Negro",
           "published_at": "2026-12-27T21:41:05+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista - Diario Río Negro",
@@ -98,7 +102,9 @@
           "summary": "Lo acusaron de provocar un choque en San Patricio del Chañar y escapar sin asistir a un motociclista Diario Río Negro",
           "published_at": "2026-12-27T21:41:05+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
@@ -125,7 +131,9 @@
           "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja Diario Río Negro",
           "published_at": "2026-12-27T20:13:57+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
@@ -152,7 +160,9 @@
           "summary": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar MejorInformado.com",
           "published_at": "2026-12-26T23:25:36+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo - MejorInformado.com",
@@ -179,7 +189,9 @@
           "summary": "Violento choque entre dos motos en San Patricio del Chañar: un conductor escapó y buscan identificarlo MejorInformado.com",
           "published_at": "2026-12-26T15:00:49+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - examedia.com.ar",
@@ -213,7 +225,9 @@
           "summary": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar Diario Río Negro",
           "published_at": "2026-12-21T17:11:41+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar - Diario Río Negro",
@@ -247,7 +261,9 @@
           "summary": "Sunset Malma reunió a 400 personas entre vinos, gastronomía y música en San Patricio del Chañar Diario Río Negro",
           "published_at": "2026-12-21T17:11:41+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar formó nuevos perfiles para Vaca Muerta en su Campus Educativo Municipal - Diario Río Negro",
@@ -274,7 +290,9 @@
           "summary": "San Patricio del Chañar formó nuevos perfiles para Vaca Muerta en su Campus Educativo Municipal Diario Río Negro",
           "published_at": "2026-12-21T13:38:10+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes - Diario Neuquino",
@@ -301,7 +319,9 @@
           "summary": "San Patricio del Chañar: seis empresas compiten por una obra cloacal de $1.216 millones que beneficiará a 347 lotes Diario Neuquino",
           "published_at": "2026-12-19T11:06:34+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - Neuquén Al Instante",
@@ -335,7 +355,9 @@
           "summary": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 IN Neuquén",
           "published_at": "2026-12-18T03:06:06+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Elecciones 2027: Centenario y San Patricio del Chañar tendrán una disputa con múltiples candidatos y alianzas cruzadas - Neuquen Post",
@@ -362,7 +384,9 @@
           "summary": "Elecciones 2027: Centenario y San Patricio del Chañar tendrán una disputa con múltiples candidatos y alianzas cruzadas Neuquen Post",
           "published_at": "2026-12-18T14:00:38+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 - IN Neuquén",
@@ -396,7 +420,9 @@
           "summary": "Bodega Malma despide el año con un sunset entre viñedos en San Patricio del Chañar: entradas desde $ 80.000 IN Neuquén",
           "published_at": "2026-12-18T03:06:06+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar - Neuquén Al Instante",
@@ -430,7 +456,9 @@
           "summary": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-12-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar - Neuquen Informa",
@@ -464,7 +492,9 @@
           "summary": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-12-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso - Diario Río Negro",
@@ -491,7 +521,9 @@
           "summary": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso Diario Río Negro",
           "published_at": "2026-12-16T16:36:10+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar - ANBariloche",
@@ -518,7 +550,9 @@
           "summary": "Recuperaron una moto robada en un operativo policial en el Parque Industrial de San Patricio del Chañar ANBariloche",
           "published_at": "2026-12-16T13:18:50+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal - Lmneuquen.com",
@@ -545,7 +579,9 @@
           "summary": "Una narco de San Patricio del Chañar no para de \"coleccionar\" condenas: sumó castigo de la justicia federal Lmneuquen.com",
           "published_at": "2026-12-16T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - Neuquén Al Instante",
@@ -579,7 +615,9 @@
           "summary": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos IN Neuquén",
           "published_at": "2026-12-11T03:05:20+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos - IN Neuquén",
@@ -613,7 +651,9 @@
           "summary": "Sunset Malma vuelve a San Patricio del Chañar con vinos patagónicos, gastronomía y música entre viñedos IN Neuquén",
           "published_at": "2026-12-11T03:05:20+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar - El Planeta Urbano",
@@ -640,7 +680,9 @@
           "summary": "Malbec patagónico: una nueva expresión rosada desde San Patricio del Chañar El Planeta Urbano",
           "published_at": "2026-12-10T16:54:44+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El tiempo en San Patricio del Chañar – Por horas, satélite en vivo y 15 días - SpaceRef",
@@ -667,7 +709,9 @@
           "summary": "El tiempo en San Patricio del Chañar – Por horas, satélite en vivo y 15 días SpaceRef",
           "published_at": "2026-12-07T01:36:06+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Carlos Méndez será candidato a intendente de San Patricio del Chañar por Más por Neuquén - Diario Neuquino",
@@ -694,7 +738,9 @@
           "summary": "Carlos Méndez será candidato a intendente de San Patricio del Chañar por Más por Neuquén Diario Neuquino",
           "published_at": "2026-12-04T20:27:36+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - Lmneuquen.com",
@@ -721,7 +767,9 @@
           "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-12-02T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
@@ -748,7 +796,9 @@
           "summary": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” Diario Río Negro",
           "published_at": "2026-12-01T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: lo condenaron a tres años de prisión condicional por balear una casa y colaborar con el narcomenudeo - Diario Río Negro",
@@ -775,7 +825,9 @@
           "summary": "San Patricio del Chañar: lo condenaron a tres años de prisión condicional por balear una casa y colaborar con el narcomenudeo Diario Río Negro",
           "published_at": "2026-12-01T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina - MejorInformado.com",
@@ -802,7 +854,9 @@
           "summary": "San Patricio del Chañar prepara un operativo por la llegada de trabajadores golondrina MejorInformado.com",
           "published_at": "2026-11-28T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar - Neuquén Al Instante",
@@ -829,7 +883,9 @@
           "summary": "Acuerdan penas condicionales para dos hombres por vender droga en San Patricio del Chañar Neuquén Al Instante",
           "published_at": "2026-11-26T19:14:31+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo - AMCUMBRE 1400",
@@ -856,7 +912,9 @@
           "summary": "Figueroa recorrió obras en San Patricio del Chañar: nueva EPET 26, viviendas y centro deportivo AMCUMBRE 1400",
           "published_at": "2026-11-24T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar - Alerta Digital",
@@ -883,7 +941,9 @@
           "summary": "Figueroa destacó la nueva EPET 26, la inversión en viviendas y espacios deportivos en San Patricio del Chañar Alerta Digital",
           "published_at": "2026-11-24T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales - NoticiasNQN",
@@ -910,7 +970,9 @@
           "summary": "El Himno Municipal de San Patricio del Chañar abrió un debate sobre la participación de los artistas locales NoticiasNQN",
           "published_at": "2026-11-24T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Imputaron a una concejal por adjudicarse un lote fiscal en San Patricio del Chañar - HolaSalta Noticias",
@@ -937,7 +999,9 @@
           "summary": "Imputaron a una concejal por adjudicarse un lote fiscal en San Patricio del Chañar HolaSalta Noticias",
           "published_at": "2026-11-19T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: Acusaron a una concejal de adjudicarse un terreno fiscal - La Tecla Patagonia",
@@ -971,7 +1035,9 @@
           "summary": "Acusaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal MejorInformado.com",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "La candidata a intendenta de San Patricio del Chañar por Comunidad dijo que quiere \"contribuir al crecimiento - MejorInformado.com",
@@ -998,7 +1064,9 @@
           "summary": "La candidata a intendenta de San Patricio del Chañar por Comunidad dijo que quiere \"contribuir al crecimiento MejorInformado.com",
           "published_at": "2026-11-18T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - Neuquén Al Instante",
@@ -1032,7 +1100,9 @@
           "summary": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal mpfneuquen",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Ramón Soto se postula a intendente de San Patricio del Chañar con Primero Neuquén y un plan para crecer con Vaca Muerta - Diario Río Negro",
@@ -1059,7 +1129,9 @@
           "summary": "Ramón Soto se postula a intendente de San Patricio del Chañar con Primero Neuquén y un plan para crecer con Vaca Muerta Diario Río Negro",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Imputaron a una concejal de Neuquén por haberse adjudicado un lote fiscal en San Patricio del Chañar - Infobae",
@@ -1086,7 +1158,9 @@
           "summary": "Imputaron a una concejal de Neuquén por haberse adjudicado un lote fiscal en San Patricio del Chañar Infobae",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - mpfneuquen",
@@ -1120,7 +1194,9 @@
           "summary": "Acusan a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal mpfneuquen",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal - Alerta Digital",
@@ -1147,7 +1223,9 @@
           "summary": "San Patricio del Chañar: imputaron a una concejal que habría votado a favor de adjudicarse un terreno fiscal Alerta Digital",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Acusaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal - MejorInformado.com",
@@ -1181,7 +1259,9 @@
           "summary": "Acusaron a una concejal de San Patricio del Chañar por adjudicarse un terreno fiscal MejorInformado.com",
           "published_at": "2026-11-17T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" - Oficina Virtual ADUS / IPVU",
@@ -1208,7 +1288,9 @@
           "summary": "LICITACION PUBLICA Nº11/26 - \"RED DE CLOACAS PARA 347 LOTES EN SAN PATRICIO DEL CHAÑAR\" Oficina Virtual ADUS / IPVU",
           "published_at": "2026-11-15T21:30:29+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Con la rampa promocional arrancará el Rally de San Patricio del Chañar - MejorInformado.com",
@@ -1235,7 +1317,9 @@
           "summary": "Con la rampa promocional arrancará el Rally de San Patricio del Chañar MejorInformado.com",
           "published_at": "2026-11-15T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Cuatro condenados por vender drogas en San Patricio del Chañar: uno recibió prisión efectiva - ANBariloche",
@@ -1262,7 +1346,9 @@
           "summary": "Cuatro condenados por vender drogas en San Patricio del Chañar: uno recibió prisión efectiva ANBariloche",
           "published_at": "2026-11-15T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar - Neuquen Informa",
@@ -1289,7 +1375,9 @@
           "summary": "Licitarán la red de cloacas para 347 lotes en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-11-14T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar inauguró su primer cuartel de Bomberos Voluntarios - Lmneuquen.com",
@@ -1316,7 +1404,9 @@
           "summary": "San Patricio del Chañar inauguró su primer cuartel de Bomberos Voluntarios Lmneuquen.com",
           "published_at": "2026-11-13T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar crece al ritmo de Vaca Muerta - Vaca Muerta News",
@@ -1343,7 +1433,9 @@
           "summary": "San Patricio del Chañar crece al ritmo de Vaca Muerta Vaca Muerta News",
           "published_at": "2026-11-13T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Condenaron a cuatro narcos de San Patricio del Chañar: uno quedó preso y deberán pagar $17 millones - Patagonia Press",
@@ -1370,7 +1462,9 @@
           "summary": "Condenaron a cuatro narcos de San Patricio del Chañar: uno quedó preso y deberán pagar $17 millones Patagonia Press",
           "published_at": "2026-11-13T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar inauguró el nuevo cuartel de Bomberos Voluntarios - Cutral Co al Instante",
@@ -1404,7 +1498,9 @@
           "summary": "San Patricio del Chañar inauguró el nuevo cuartel de Bomberos Voluntarios Neuquen Informa",
           "published_at": "2026-11-12T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Bomberos de San Patricio del Chañar estrenan su cuartel tras casi ocho años y suman una autobomba - Minuto Neuquén",
@@ -1431,7 +1527,9 @@
           "summary": "Bomberos de San Patricio del Chañar estrenan su cuartel tras casi ocho años y suman una autobomba Minuto Neuquén",
           "published_at": "2026-11-13T01:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar inauguró el nuevo cuartel de Bomberos Voluntarios - Neuquen Informa",
@@ -1465,7 +1563,9 @@
           "summary": "San Patricio del Chañar inauguró el nuevo cuartel de Bomberos Voluntarios Neuquen Informa",
           "published_at": "2026-11-12T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar: bomberos estrenan cuartel y autobomba - Diario Río Negro",
@@ -1492,7 +1592,9 @@
           "summary": "San Patricio del Chañar: bomberos estrenan cuartel y autobomba Diario Río Negro",
           "published_at": "2026-11-12T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Con 41 binomios cerró la inscripción del Rally de San Patricio del Chañar - MejorInformado.com",
@@ -1519,7 +1621,9 @@
           "summary": "Con 41 binomios cerró la inscripción del Rally de San Patricio del Chañar MejorInformado.com",
           "published_at": "2026-11-10T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar será sede de una nueva fecha del Rally Neuquino - NoticiasNQN",
@@ -1546,7 +1650,9 @@
           "summary": "San Patricio del Chañar será sede de una nueva fecha del Rally Neuquino NoticiasNQN",
           "published_at": "2026-11-10T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Una camioneta se incendió en la Ruta 7 cerca de San Patricio del Chañar: el conductor se quemó intentando apag - MejorInformado.com",
@@ -1573,7 +1679,9 @@
           "summary": "Una camioneta se incendió en la Ruta 7 cerca de San Patricio del Chañar: el conductor se quemó intentando apag MejorInformado.com",
           "published_at": "2026-11-08T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La educación ambiental reunió a 350 estudiantes en San Patricio del Chañar - Neuquen Informa",
@@ -1600,7 +1708,9 @@
           "summary": "La educación ambiental reunió a 350 estudiantes en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-11-03T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Educación ambiental en San Patricio del Chañar: Más de 350 estudiantes se unen por el futuro ecológico de Neuquén - Patagonia Ambiental",
@@ -1627,7 +1737,9 @@
           "summary": "Educación ambiental en San Patricio del Chañar: Más de 350 estudiantes se unen por el futuro ecológico de Neuquén Patagonia Ambiental",
           "published_at": "2026-11-03T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche - Lmneuquen.com",
@@ -1654,7 +1766,9 @@
           "summary": "Operativos nocturnos en San Patricio del Chañar: secuestraron motos y clausuraron un boliche Lmneuquen.com",
           "published_at": "2026-11-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Un boliche clausurado, un hombre aprehendido y tres motos secuestradas en San Patricio del Chañar - NoticiasNQN",
@@ -1681,7 +1795,9 @@
           "summary": "Un boliche clausurado, un hombre aprehendido y tres motos secuestradas en San Patricio del Chañar NoticiasNQN",
           "published_at": "2026-11-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar - Diario Neuquino",
@@ -1708,7 +1824,9 @@
           "summary": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar Diario Neuquino",
           "published_at": "2026-10-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar - Minuto Neuquén",
@@ -1735,7 +1853,9 @@
           "summary": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar Minuto Neuquén",
           "published_at": "2026-10-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Conmoción por la muerte de un joven en San Patricio del Chañar: qué se sabe - Lmneuquen.com",
@@ -1762,7 +1882,9 @@
           "summary": "Conmoción por la muerte de un joven en San Patricio del Chañar: qué se sabe Lmneuquen.com",
           "published_at": "2026-10-30T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Un narco incorregible: tenía prisión domiciliaria y se armó un \"kiosco\" en San Patricio del Chañar - Lmneuquen.com",
@@ -1789,7 +1911,9 @@
           "summary": "Un narco incorregible: tenía prisión domiciliaria y se armó un \"kiosco\" en San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-10-29T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Golpe al narcomenudeo: realizaron 11 allanamientos entre Neuquén capital y San Patricio del Chañar - Minuto Neuquén",
@@ -1816,7 +1940,9 @@
           "summary": "Golpe al narcomenudeo: realizaron 11 allanamientos entre Neuquén capital y San Patricio del Chañar Minuto Neuquén",
           "published_at": "2026-10-26T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Atlético Regina goleó a San Patricio del Chañar: los resultados de la tercera ronda del Regional Amateur - Diario Río Negro",
@@ -1843,7 +1969,9 @@
           "summary": "Atlético Regina goleó a San Patricio del Chañar: los resultados de la tercera ronda del Regional Amateur Diario Río Negro",
           "published_at": "2026-10-25T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar será sede de la novena fecha del Rally Neuquino - Cutral Co al Instante",
@@ -1870,7 +1998,9 @@
           "summary": "San Patricio del Chañar será sede de la novena fecha del Rally Neuquino Cutral Co al Instante",
           "published_at": "2026-10-23T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Fuerte choque en la Ruta 7 cerca de San Patricio del Chañar: tres vehículos involucrados y demoras en el tránsito - Diario Neuquino",
@@ -1897,7 +2027,9 @@
           "summary": "Fuerte choque en la Ruta 7 cerca de San Patricio del Chañar: tres vehículos involucrados y demoras en el tránsito Diario Neuquino",
           "published_at": "2026-10-22T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Provincia adjudicó la construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar - Neuquen Informa",
@@ -1924,7 +2056,9 @@
           "summary": "Provincia adjudicó la construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-10-09T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar tendrá un Centro Deportivo Comunitario para 400 personas - Alerta Digital",
@@ -1951,7 +2085,9 @@
           "summary": "San Patricio del Chañar tendrá un Centro Deportivo Comunitario para 400 personas Alerta Digital",
           "published_at": "2026-10-09T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Revisan seis tumbas NN en el cementerio de San Patricio del Chañar por orden judicial - Lmneuquen.com",
@@ -1978,7 +2114,9 @@
           "summary": "Revisan seis tumbas NN en el cementerio de San Patricio del Chañar por orden judicial Lmneuquen.com",
           "published_at": "2026-10-08T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El intendente de San Patricio del Chañar habló del aporte del municipio a la investigación que realiza el EAAF en el cementerio - Radio UNCo CALF",
@@ -2005,7 +2143,9 @@
           "summary": "El intendente de San Patricio del Chañar habló del aporte del municipio a la investigación que realiza el EAAF en el cementerio Radio UNCo CALF",
           "published_at": "2026-10-08T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El Equipo de Antropología Forense trabaja en el cementerio de San Patricio del Chañar tras una denuncia por delitos de lesa humanidad - Radio UNCo CALF",
@@ -2032,7 +2172,9 @@
           "summary": "El Equipo de Antropología Forense trabaja en el cementerio de San Patricio del Chañar tras una denuncia por delitos de lesa humanidad Radio UNCo CALF",
           "published_at": "2026-10-08T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Excavan tumbas en San Patricio del Chañar para buscar restos de desaparecidos de la dictadura - ANBariloche",
@@ -2059,7 +2201,9 @@
           "summary": "Excavan tumbas en San Patricio del Chañar para buscar restos de desaparecidos de la dictadura ANBariloche",
           "published_at": "2026-10-07T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: excavan tumbas NN en busca de posibles desaparecidos durante la dictadura - Cutral Co al Instante",
@@ -2086,7 +2230,9 @@
           "summary": "San Patricio del Chañar: excavan tumbas NN en busca de posibles desaparecidos durante la dictadura Cutral Co al Instante",
           "published_at": "2026-10-07T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Después de las banderas en contra, San Patricio del Chañar le pidió disculpas al Consejo Federal - Diario Río Negro",
@@ -2113,7 +2259,9 @@
           "summary": "Después de las banderas en contra, San Patricio del Chañar le pidió disculpas al Consejo Federal Diario Río Negro",
           "published_at": "2026-10-06T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar proyecta 10 viviendas nuevas y una red de cloacas para 340 lotes - Neuquén News",
@@ -2140,7 +2288,9 @@
           "summary": "San Patricio del Chañar proyecta 10 viviendas nuevas y una red de cloacas para 340 lotes Neuquén News",
           "published_at": "2026-10-06T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar es sede del 4.º Festival Internacional de Danzas “Danza sin Fronteras” - Neuquén News",
@@ -2167,7 +2317,9 @@
           "summary": "San Patricio del Chañar es sede del 4.º Festival Internacional de Danzas “Danza sin Fronteras” Neuquén News",
           "published_at": "2026-10-05T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar clasificó y dejó una fuerte bandera contra el fallo del Consejo Federal - Lmneuquen.com",
@@ -2194,7 +2346,9 @@
           "summary": "San Patricio del Chañar clasificó y dejó una fuerte bandera contra el fallo del Consejo Federal Lmneuquen.com",
           "published_at": "2026-10-04T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La sala de elaboración de alimentos de San Patricio del Chañar cuenta con un avance del 42 por ciento - Neuquen Informa",
@@ -2221,7 +2375,9 @@
           "summary": "La sala de elaboración de alimentos de San Patricio del Chañar cuenta con un avance del 42 por ciento Neuquen Informa",
           "published_at": "2026-10-02T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Ataque a tiros en una toma de San Patricio del Chañar: dos hombres quedaron presos - Lmneuquen.com",
@@ -2248,7 +2404,9 @@
           "summary": "Ataque a tiros en una toma de San Patricio del Chañar: dos hombres quedaron presos Lmneuquen.com",
           "published_at": "2026-10-02T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La nueva EPET 26 de San Patricio del Chañar ya lleva 70% de la obra ejecutada: tendrá 5.000 metros cuadrados - MejorInformado.com",
@@ -2275,7 +2433,9 @@
           "summary": "La nueva EPET 26 de San Patricio del Chañar ya lleva 70% de la obra ejecutada: tendrá 5.000 metros cuadrados MejorInformado.com",
           "published_at": "2026-09-26T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Regional Amateur: San Patricio del Chañar se impuso ante Deportivo Roca en el Maiolino - Diario Río Negro",
@@ -2302,7 +2462,9 @@
           "summary": "Regional Amateur: San Patricio del Chañar se impuso ante Deportivo Roca en el Maiolino Diario Río Negro",
           "published_at": "2026-09-20T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La EPET 26 de San Patricio del Chañar supera el 70% de avance: tendrá 19 talleres y 10 aulas - Diario Neuquino",
@@ -2329,7 +2491,9 @@
           "summary": "La EPET 26 de San Patricio del Chañar supera el 70% de avance: tendrá 19 talleres y 10 aulas Diario Neuquino",
           "published_at": "2026-09-19T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Patagonia Wine Fest 2026: Los Pericos y Los Tipitos llegan a San Patricio del Chañar - Diario Río Negro",
@@ -2356,7 +2520,9 @@
           "summary": "Patagonia Wine Fest 2026: Los Pericos y Los Tipitos llegan a San Patricio del Chañar Diario Río Negro",
           "published_at": "2026-09-09T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Se habilitó el suministro eléctrico para 54 lotes en San Patricio del Chañar - Neuquen Informa",
@@ -2383,7 +2549,9 @@
           "summary": "Se habilitó el suministro eléctrico para 54 lotes en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-09-07T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Cortes de energía eléctrica en San Patricio del Chañar programados para la próxima semana - Neuquen Informa",
@@ -2410,7 +2578,9 @@
           "summary": "Cortes de energía eléctrica en San Patricio del Chañar programados para la próxima semana Neuquen Informa",
           "published_at": "2026-09-03T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Cuatro personas resultaron heridas en un choque múltiple sobre la Ruta Provincial 7 en San Patricio del Chañar - MejorInformado.com",
@@ -2437,7 +2607,9 @@
           "summary": "Cuatro personas resultaron heridas en un choque múltiple sobre la Ruta Provincial 7 en San Patricio del Chañar MejorInformado.com",
           "published_at": "2026-09-03T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El intendente de San Patricio del Chañar se descompensó y está internado: qué se sabe - Diario Río Negro",
@@ -2464,7 +2636,9 @@
           "summary": "El intendente de San Patricio del Chañar se descompensó y está internado: qué se sabe Diario Río Negro",
           "published_at": "2026-08-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Internaron de urgencia al intendente de San Patricio del Chañar: sufrió una descompensación - Lmneuquen.com",
@@ -2491,7 +2665,9 @@
           "summary": "Internaron de urgencia al intendente de San Patricio del Chañar: sufrió una descompensación Lmneuquen.com",
           "published_at": "2026-08-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El intendente de San Patricio del Chañar tuvo un ACV isquémico y quedó internado en Neuquén - MejorInformado.com",
@@ -2518,7 +2694,9 @@
           "summary": "El intendente de San Patricio del Chañar tuvo un ACV isquémico y quedó internado en Neuquén MejorInformado.com",
           "published_at": "2026-08-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Preocupación en San Patricio del Chañar: el intendente Gonzalo Núñez fue internado tras una descompensación - ANBariloche",
@@ -2545,7 +2723,9 @@
           "summary": "Preocupación en San Patricio del Chañar: el intendente Gonzalo Núñez fue internado tras una descompensación ANBariloche",
           "published_at": "2026-08-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El intendente de San Patricio del Chañar se descompensó y está internado - La Tecla Patagonia",
@@ -2572,7 +2752,9 @@
           "summary": "El intendente de San Patricio del Chañar se descompensó y está internado La Tecla Patagonia",
           "published_at": "2026-08-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Seis empresas interesadas en construir el Centro Deportivo Comunitario en San Patricio del Chañar - Neuquen Informa",
@@ -2599,7 +2781,9 @@
           "summary": "Seis empresas interesadas en construir el Centro Deportivo Comunitario en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-08-26T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: seis empresas pujan por construir el Centro Deportivo Comunitario - Alerta Digital",
@@ -2626,7 +2810,9 @@
           "summary": "San Patricio del Chañar: seis empresas pujan por construir el Centro Deportivo Comunitario Alerta Digital",
           "published_at": "2026-08-26T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Dolor por la muerte de una querida y reconocida vecina de San Patricio del Chañar - Lmneuquen.com",
@@ -2653,7 +2839,9 @@
           "summary": "Dolor por la muerte de una querida y reconocida vecina de San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-08-25T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Así funciona la huerta hidropónica de San Patricio del Chañar que transforma la educación técnica en Neuquén - Diario Río Negro",
@@ -2680,7 +2868,9 @@
           "summary": "Así funciona la huerta hidropónica de San Patricio del Chañar que transforma la educación técnica en Neuquén Diario Río Negro",
           "published_at": "2026-08-14T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "El Club San Patricio del Chañar se fortalece con obras del programa Clubes Sociales - Neuquen Informa",
@@ -2707,7 +2897,9 @@
           "summary": "El Club San Patricio del Chañar se fortalece con obras del programa Clubes Sociales Neuquen Informa",
           "published_at": "2026-08-03T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La Provincia construirá un nuevo Centro Deportivo Comunitario en San Patricio del Chañar - Neuquen Informa",
@@ -2734,7 +2926,9 @@
           "summary": "Provincia adjudicó la construcción de un nuevo Centro Deportivo Comunitario en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-10-09T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La actividad productiva de una bodega de San Patricio del Chañar - Clarin.com",
@@ -2761,7 +2955,9 @@
           "summary": "La actividad productiva de una bodega de San Patricio del Chañar Clarin.com",
           "published_at": "2026-07-27T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "“Huellas con Ritmo” llega a San Patricio del Chañar para fortalecer el bienestar y promover derechos - Neuquen Informa",
@@ -2788,7 +2984,9 @@
           "summary": "“Huellas con Ritmo” llega a San Patricio del Chañar para fortalecer el bienestar y promover derechos Neuquen Informa",
           "published_at": "2026-07-22T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Salud Mental: comenzó la obra del Centro de Día en San Patricio del Chañar - Lmneuquen.com",
@@ -2815,7 +3013,9 @@
           "summary": "Salud Mental: comenzó la obra del Centro de Día en San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-07-20T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar celebró su primera Feria Regional de Turismo - Neuquen Informa",
@@ -2849,7 +3049,9 @@
           "summary": "San Patricio del Chañar celebró \"Sabores y amigos\", su primera Feria Regional de Turismo Neuquén Al Instante",
           "published_at": "2026-07-13T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar celebró \"Sabores y amigos\", su primera Feria Regional de Turismo - Neuquén Al Instante",
@@ -2883,7 +3085,9 @@
           "summary": "San Patricio del Chañar celebró \"Sabores y amigos\", su primera Feria Regional de Turismo Neuquén Al Instante",
           "published_at": "2026-07-13T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "En San Patricio del Chañar, jóvenes abrieron un espacio propio para compartir entre pares - Neuquen Informa",
@@ -2910,7 +3114,9 @@
           "summary": "En San Patricio del Chañar, jóvenes abrieron un espacio propio para compartir entre pares Neuquen Informa",
           "published_at": "2026-07-11T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar realizará la primera Feria Regional de Turismo “Sabores y Amigos” - Neuquen Informa",
@@ -2944,7 +3150,9 @@
           "summary": "San Patricio del Chañar celebró \"Sabores y amigos\", su primera Feria Regional de Turismo Neuquén Al Instante",
           "published_at": "2026-07-13T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "San Patricio del Chañar celebrará la primera Feria Regional de Turismo \"¡Sabores y Amigos!\" - Neuquén Al Instante",
@@ -2971,7 +3179,9 @@
           "summary": "San Patricio del Chañar celebrará la primera Feria Regional de Turismo \"¡Sabores y Amigos!\" Neuquén Al Instante",
           "published_at": "2026-07-07T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 - Lmneuquen.com",
@@ -2998,7 +3208,9 @@
           "summary": "San Patricio del Chañar inauguró su primera Casa de Turismo en la Ruta 7 Lmneuquen.com",
           "published_at": "2026-07-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar - Neuquen Informa",
@@ -3025,7 +3237,9 @@
           "summary": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-06-25T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Piden precaución al circular por rutas 7 y 8 en San Patricio del Chañar - Neuquen Informa",
@@ -3059,7 +3273,9 @@
           "summary": "Piden precaución al circular por rutas 7 y 8 en San Patricio del Chañar Neuquén Al Instante",
           "published_at": "2026-06-25T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Piden precaución al circular por rutas 7 y 8 en San Patricio del Chañar - Neuquén Al Instante",
@@ -3093,7 +3309,9 @@
           "summary": "Piden precaución al circular por rutas 7 y 8 en San Patricio del Chañar Neuquén Al Instante",
           "published_at": "2026-06-25T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Radar del tiempo de San Patricio del Chañar, Neuquén, Argentina - AccuWeather",
@@ -3120,7 +3338,9 @@
           "summary": "Radar del tiempo de San Patricio del Chañar, Neuquén, Argentina AccuWeather",
           "published_at": "2026-06-12T03:36:16+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Llega la red de gas para 347 lotes de San Patricio del Chañar: \"Esperaban la obra hace mucho tiempo\" - Lmneuquen.com",
@@ -3147,7 +3367,9 @@
           "summary": "Llega la red de gas para 347 lotes de San Patricio del Chañar: \"Esperaban la obra hace mucho tiempo\" Lmneuquen.com",
           "published_at": "2026-05-29T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar celebró su 53° aniversario con anuncios de obras y proyectos. - Alerta Digital",
@@ -3174,7 +3396,9 @@
           "summary": "San Patricio del Chañar celebró su 53° aniversario con anuncios de obras y proyectos. Alerta Digital",
           "published_at": "2026-05-23T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: el desafío de expandirse sin resignar su perfil verde y productivo - Diario Río Negro",
@@ -3201,7 +3425,9 @@
           "summary": "Aniversario de San Patricio del Chañar: el desafío de expandirse sin resignar su perfil verde y productivo Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: “Mi vida cambió”, la historia detrás de una fábrica que apuesta al trabajo local - Diario Río Negro",
@@ -3228,7 +3454,9 @@
           "summary": "Aniversario de San Patricio del Chañar: “Mi vida cambió”, la historia detrás de una fábrica que apuesta al trabajo local Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar celebra su aniversario consolidado como capital del vino y protagonista de una vendimia histórica - Diario Río Negro",
@@ -3255,7 +3483,9 @@
           "summary": "San Patricio del Chañar celebra su aniversario consolidado como capital del vino y protagonista de una vendimia histórica Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: casi la mitad de sus habitantes llegó desde otras provincias - Diario Río Negro",
@@ -3282,7 +3512,9 @@
           "summary": "Aniversario de San Patricio del Chañar: casi la mitad de sus habitantes llegó desde otras provincias Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: la obra que permitirá convertir frutas y hortalizas en productos con sello local - Diario Río Negro",
@@ -3309,7 +3541,9 @@
           "summary": "Aniversario de San Patricio del Chañar: la obra que permitirá convertir frutas y hortalizas en productos con sello local Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: la educación suma nuevos edificios - Diario Río Negro",
@@ -3336,7 +3570,9 @@
           "summary": "Aniversario de San Patricio del Chañar: la educación suma nuevos edificios Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Aniversario de San Patricio del Chañar: el nuevo espacio sobre la Ruta 7 que busca atraer a más visitantes - Diario Río Negro",
@@ -3363,7 +3599,9 @@
           "summary": "Aniversario de San Patricio del Chañar: el nuevo espacio sobre la Ruta 7 que busca atraer a más visitantes Diario Río Negro",
           "published_at": "2026-05-21T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Compromiso ambiental: el Hospital de San Patricio del Chañar mejora la gestión de sus residuos - Neuquen Informa",
@@ -3390,7 +3628,9 @@
           "summary": "Compromiso ambiental: el Hospital de San Patricio del Chañar mejora la gestión de sus residuos Neuquen Informa",
           "published_at": "2026-04-24T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar será sede de una jornada clave para la formación de funcionarios y concejales - Lmneuquen.com",
@@ -3417,7 +3657,9 @@
           "summary": "San Patricio del Chañar será sede de una jornada clave para la formación de funcionarios y concejales Lmneuquen.com",
           "published_at": "2026-04-20T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Estelares alza la copa de vino en San Patricio del Chañar para celebrar sus treinta años de música - Diario Río Negro",
@@ -3444,7 +3686,9 @@
           "summary": "Estelares alza la copa de vino en San Patricio del Chañar para celebrar sus treinta años de música Diario Río Negro",
           "published_at": "2026-04-05T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar - Neuquen Informa",
@@ -3471,7 +3715,9 @@
           "summary": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-04-03T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Finalizarán las obras del cuartel de bomberos de San Patricio del Chañar - Neuquen Informa",
@@ -3498,7 +3744,9 @@
           "summary": "Finalizarán las obras del cuartel de bomberos de San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-04-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: gracias a Phoenix Global Resources, bomberos terminarán el cuartel - Lmneuquen.com",
@@ -3525,7 +3773,9 @@
           "summary": "San Patricio del Chañar: gracias a Phoenix Global Resources, bomberos terminarán el cuartel Lmneuquen.com",
           "published_at": "2026-04-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Phoenix Global Resources financia el primer cuartel de Bomberos en San Patricio del Chañar - Mejor Energía",
@@ -3552,7 +3802,9 @@
           "summary": "Phoenix Global Resources financia el primer cuartel de Bomberos en San Patricio del Chañar Mejor Energía",
           "published_at": "2026-04-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar - Neuquen Informa",
@@ -3579,7 +3831,9 @@
           "summary": "Cierre de lujo para el ciclo Sunsets en San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-04-01T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Shell realiza una donación millonaria para Bomberos Voluntarios de San Patricio del Chañar - Diario Río Negro",
@@ -3606,7 +3860,9 @@
           "summary": "Shell realiza una donación millonaria para Bomberos Voluntarios de San Patricio del Chañar Diario Río Negro",
           "published_at": "2026-03-31T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar modernizó la gestión con el primer chatbot del interior - Diario Río Negro",
@@ -3633,7 +3889,9 @@
           "summary": "San Patricio del Chañar modernizó la gestión con el primer chatbot del interior Diario Río Negro",
           "published_at": "2026-03-27T07:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Se inauguró el nuevo edificio de la Escuela N° 364 de San Patricio del Chañar - Neuquen Informa",
@@ -3660,7 +3918,9 @@
           "summary": "Se inauguró el nuevo edificio de la Escuela N° 364 de San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-03-06T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Ya tiene edificio propio la Escuela 364 de San Patricio del Chañar - Lmneuquen.com",
@@ -3687,7 +3947,9 @@
           "summary": "Ya tiene edificio propio la Escuela 364 de San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-03-06T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Inauguraron el nuevo edificio de la Escuela 364 en San Patricio del Chañar - Patagonia Press",
@@ -3714,7 +3976,9 @@
           "summary": "Inauguraron el nuevo edificio de la Escuela 364 en San Patricio del Chañar Patagonia Press",
           "published_at": "2026-03-06T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Tras años de funcionamiento en espacios cedidos, se inauguró el nuevo edificio de la Escuela Primaria N° 364 en San Patricio del Chañar - Alerta Digital",
@@ -3741,7 +4005,9 @@
           "summary": "Tras años de funcionamiento en espacios cedidos, se inauguró el nuevo edificio de la Escuela Primaria N° 364 en San Patricio del Chañar Alerta Digital",
           "published_at": "2026-03-06T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Alerta social en San Patricio del Chañar por una seguidilla de suicidios - AMCUMBRE 1400",
@@ -3768,7 +4034,9 @@
           "summary": "Alerta social en San Patricio del Chañar por una seguidilla de suicidios AMCUMBRE 1400",
           "published_at": "2026-02-19T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Cuatro muertes por suicidios en San Patricio del Chañar y una comunidad en alerta: \"Estamos conmovidos hace bastante\" - Lmneuquen.com",
@@ -3795,7 +4063,9 @@
           "summary": "Cuatro muertes por suicidios en San Patricio del Chañar y una comunidad en alerta: \"Estamos conmovidos hace bastante\" Lmneuquen.com",
           "published_at": "2026-02-18T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "De desierto a la fiesta del pelón: La evolución de San Patricio del Chañar y sus tradiciones - Lmneuquen.com",
@@ -3822,7 +4092,9 @@
           "summary": "De desierto a la fiesta del pelón: La evolución de San Patricio del Chañar y sus tradiciones Lmneuquen.com",
           "published_at": "2026-02-14T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Trabajan para fortalecer el sistema eléctrico de San Patricio del Chañar - Neuquen Informa",
@@ -3849,7 +4121,9 @@
           "summary": "Trabajan para fortalecer el sistema eléctrico de San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-02-13T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Fruta en riesgo y pérdidas millonarias por los cortes de energía en San Patricio del Chañar - Lmneuquen.com",
@@ -3876,7 +4150,9 @@
           "summary": "Fruta en riesgo y pérdidas millonarias por los cortes de energía en San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-02-12T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar ya palpita la Fiesta del Pelón para este fin de semana - Alerta Digital",
@@ -3903,7 +4179,9 @@
           "summary": "San Patricio del Chañar ya palpita la Fiesta del Pelón para este fin de semana Alerta Digital",
           "published_at": "2026-02-11T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar se prepara para la Fiesta del Pelón - Neuquen Informa",
@@ -3930,7 +4208,9 @@
           "summary": "San Patricio del Chañar se prepara para la Fiesta del Pelón Neuquen Informa",
           "published_at": "2026-02-10T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Caos y preocupación en San Patricio del Chañar tras casi 24 horas sin luz - Lmneuquen.com",
@@ -3957,7 +4237,9 @@
           "summary": "Caos y preocupación en San Patricio del Chañar tras casi 24 horas sin luz Lmneuquen.com",
           "published_at": "2026-01-31T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "La querían desalojar de una casa en San Patricio del Chañar y amenazó con saltar al vacío - Lmneuquen.com",
@@ -3984,7 +4266,9 @@
           "summary": "La querían desalojar de una casa en San Patricio del Chañar y amenazó con saltar al vacío Lmneuquen.com",
           "published_at": "2026-01-30T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Relevaron trabajos en escuelas de Centenario, San Patricio del Chañar, Añelo y Los Chihuidos - Neuquen Informa",
@@ -4011,7 +4295,9 @@
           "summary": "Relevaron trabajos en escuelas de Centenario, San Patricio del Chañar, Añelo y Los Chihuidos Neuquen Informa",
           "published_at": "2026-01-28T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Donaron equipos de última generación al Hospital de San Patricio del Chañar - Neuquen Informa",
@@ -4038,7 +4324,9 @@
           "summary": "Donaron equipos de última generación al Hospital de San Patricio del Chañar Neuquen Informa",
           "published_at": "2026-01-26T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: crearán un Parque Industrial Sustentable - Vaca Muerta News",
@@ -4065,7 +4353,9 @@
           "summary": "San Patricio del Chañar: crearán un Parque Industrial Sustentable Vaca Muerta News",
           "published_at": "2026-01-20T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar avanza en la creación del primer Parque Industrial Verde de Neuquén - Ambito",
@@ -4092,7 +4382,9 @@
           "summary": "San Patricio del Chañar avanza en la creación del primer Parque Industrial Verde de Neuquén Ambito",
           "published_at": "2026-01-20T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Con la mirada en Vaca Muerta, San Patricio del Chañar firmó un acuerdo para el avance de un nuevo parque industrial - Diario Río Negro",
@@ -4119,7 +4411,9 @@
           "summary": "Con la mirada en Vaca Muerta, San Patricio del Chañar firmó un acuerdo para el avance de un nuevo parque industrial Diario Río Negro",
           "published_at": "2026-01-19T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar: crearán un Parque Industrial Sustentable - Lmneuquen.com",
@@ -4146,7 +4440,9 @@
           "summary": "San Patricio del Chañar: crearán un Parque Industrial Sustentable Lmneuquen.com",
           "published_at": "2026-01-19T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley - Neuquen Informa",
@@ -4173,7 +4469,9 @@
           "summary": "San Patricio del Chañar será sede de una clínica y un torneo de beach vóley Neuquen Informa",
           "published_at": "2026-01-14T08:00:00+00:00"
         }
-      ]
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     }
   ]
 }
