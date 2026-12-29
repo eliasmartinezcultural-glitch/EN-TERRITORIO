@@ -12,7 +12,14 @@ function coverageBlock(item){
  const rows=sources.map(s=>'<li><div><strong>'+escapeHTML(s.source||'Publicación')+'</strong><small>'+escapeHTML(s.title||'Cobertura del tema')+'</small>'+(s.summary?'<p>'+escapeHTML(s.summary.slice(0,190))+'</p>':'')+'</div><a href="'+escapeHTML(safeUrl(s.url))+'" target="_blank" rel="noopener noreferrer">ABRIR ↗</a></li>').join('');
  return '<details class="coverage-details"><summary><span>↗</span> '+sources.length+' publicaciones sobre este tema <b>VER COBERTURAS</b></summary><ol>'+rows+'</ol><p class="coverage-caveat">Mide circulación de la información. No significa que todas las publicaciones hayan verificado el hecho de forma independiente.</p></details>';
 }
-function articleCard(item){const url=safeUrl(item.url);const summary=item.summary?escapeHTML(item.summary):'Consultá la publicación original para conocer el contenido completo.';return '<article class="story"><div class="story-meta"><span>'+escapeHTML(item.category||'Actualidad local')+'</span><span>'+escapeHTML(safeDate(item.published_at))+'</span></div><h3>'+escapeHTML(item.title)+'</h3><p>'+summary+'</p>'+coverageBlock(item)+'<div class="story-bottom"><span class="story-source">'+escapeHTML(item.source||'Fuente original')+'</span><a href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">FUENTE ORIGINAL ↗</a></div></article>';}
+function articleCard(item){
+ const url=safeUrl(item.url);
+ const summary=item.summary?escapeHTML(item.summary):'Consultá la publicación para conocer el contenido completo.';
+ const sourceLabel=item.link_provider==='agregador'?'ABRIR PUBLICACIÓN ↗':'FUENTE ORIGINAL ↗';
+ const coverage=item.coverage_count>1?'<span class="coverage-pill">'+Number(item.coverage_count)+' PUBLICACIONES</span>':'';
+ const editorial='<small class="editorial-status">REFERENCIA AUTOMÁTICA · NO VERIFICADA</small>';
+ return '<article class="story"><div class="story-meta"><span>'+escapeHTML(item.category||'Actualidad local')+'</span><span>'+escapeHTML(safeDate(item.published_at))+'</span></div><h3>'+escapeHTML(item.title)+'</h3><p>'+summary+'</p>'+coverageBlock(item)+editorial+'<div class="story-bottom"><span class="story-source">'+escapeHTML(item.source||'Fuente consultada')+'</span><a href="'+escapeHTML(url)+'" target="_blank" rel="noopener noreferrer">'+sourceLabel+'</a></div></article>';
+}
 
 function weatherInfo(code){
  const map={0:["Despejado","☀"],1:["Mayormente despejado","🌤"],2:["Parcialmente nublado","⛅"],3:["Nublado","☁"],45:["Niebla","🌫"],48:["Niebla engelante","🌫"],51:["Llovizna débil","🌦"],53:["Llovizna","🌦"],55:["Llovizna intensa","🌧"],56:["Llovizna helada","🌧"],57:["Llovizna helada intensa","🌧"],61:["Lluvia débil","🌧"],63:["Lluvia","🌧"],65:["Lluvia intensa","🌧"],66:["Lluvia helada","🌧"],67:["Lluvia helada intensa","🌧"],71:["Nieve débil","🌨"],73:["Nevada","🌨"],75:["Nieve intensa","❄"],77:["Granizo pequeño","🌨"],80:["Chaparrones débiles","🌦"],81:["Chaparrones","🌧"],82:["Chaparrones fuertes","⛈"],85:["Nieve y chaparrones","🌨"],86:["Nevada intensa","❄"],95:["Tormenta","⛈"],96:["Tormenta con granizo","⛈"],99:["Tormenta fuerte con granizo","⛈"]};
