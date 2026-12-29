@@ -15,5 +15,5 @@
   "regional_terms": ["Añelo", "Vista Alegre", "Centenario", "Neuquén"],
   "regional_enabled": false,
   "max_items": 120,
-  "request_timeout_seconds": 18
+  "request_timeout_seconds": 10
 }
