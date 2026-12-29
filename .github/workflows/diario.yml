@@ -31,6 +31,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Ejecutar pruebas de calidad
+        run: python -m unittest discover -s tests -v
+
       - name: Recopilar información local
         run: python scripts/collect.py
 
