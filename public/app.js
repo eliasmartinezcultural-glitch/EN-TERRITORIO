@@ -29,6 +29,8 @@ function renderWeather(data){
  $('#weather-wind').textContent=Math.round(current.wind_speed_10m)+' km/h';
  $('#weather-rain').textContent=(daily.precipitation_probability_max?.[0]??'—')+'% prob.';
  $('#weather-uv').textContent=daily.uv_index_max?.[0]??'—';
+ $('#weather-sunrise').textContent=daily.sunrise?.[0]?new Intl.DateTimeFormat('es-AR',{hour:'2-digit',minute:'2-digit'}).format(new Date(daily.sunrise[0])):'—';
+ $('#weather-sunset').textContent=daily.sunset?.[0]?new Intl.DateTimeFormat('es-AR',{hour:'2-digit',minute:'2-digit'}).format(new Date(daily.sunset[0])):'—';
  $('#weather-updated').textContent='Actualizado '+safeDate(current.time,{hour:'2-digit',minute:'2-digit'});
  const days=(daily.time||[]).map((date,i)=>{
   const day=new Intl.DateTimeFormat('es-AR',{weekday:'short',day:'2-digit'}).format(new Date(date+'T12:00:00'));
@@ -39,17 +41,26 @@ function renderWeather(data){
  $('#weather-forecast').innerHTML=days||'<span>Pronóstico extendido no disponible.</span>';
 }
 async function loadWeather(){
- const url='https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max&timezone=America%2FArgentina%2FSalta&forecast_days=5';
+ const url='https://api.open-meteo.com/v1/forecast?latitude=-38.625782&longitude=-68.298646&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,sunrise,sunset&timezone=America%2FArgentina%2FSalta&forecast_days=5';
  try{
   const response=await fetch(url,{cache:'no-store'});
   if(!response.ok)throw new Error('Pronóstico no disponible');
   const data=await response.json();
   if(!data.current||!data.daily)throw new Error('Datos meteorológicos incompletos');
   renderWeather(data);
+  try{localStorage.setItem('et_weather_cache',JSON.stringify({saved_at:Date.now(),data}));}catch(e){}
  }catch(error){
-  $('#weather-description').textContent='Clima temporalmente no disponible';
-  $('#weather-updated').textContent='No se pudo consultar el servicio meteorológico';
-  $('#weather-forecast').innerHTML='<span>Probá nuevamente más tarde o consultá el Servicio Meteorológico Nacional.</span>';
+  let cached=null;
+  try{cached=JSON.parse(localStorage.getItem('et_weather_cache')||'null');}catch(e){}
+  if(cached?.data?.current){
+   renderWeather(cached.data);
+   $('#weather-updated').textContent='Último dato guardado '+safeDate(cached.data.current.time,{hour:'2-digit',minute:'2-digit'});
+   $('#weather-source').textContent='Dato guardado en este dispositivo · puede estar desactualizado';
+  }else{
+   $('#weather-description').textContent='Clima temporalmente no disponible';
+   $('#weather-updated').textContent='No se pudo consultar el servicio meteorológico';
+   $('#weather-forecast').innerHTML='<span>Probá nuevamente más tarde o consultá el Servicio Meteorológico Nacional.</span>';
+  }
  }
 }
 function renderTopicRadar(){
