@@ -30,7 +30,7 @@ class SiteTests(unittest.TestCase):
     def test_page_has_no_duplicate_html_ids(self):
         import re
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
-        ids = re.findall(r'\\bid="([^"]+)"', page)
+        ids = re.findall(r'\bid="([^"]+)"', page)
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_daily_newspaper_sections_are_present(self):
