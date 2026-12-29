@@ -79,3 +79,4 @@ window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();ins
 $('#install-button').addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install-button').hidden=true;});
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
 loadEdition();
+setInterval(()=>{if(document.visibilityState==='visible'&&navigator.onLine)loadEdition();},300000);
