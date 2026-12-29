@@ -22,7 +22,10 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 3. El recopilador consulta Google News RSS y GDELT mediante endpoints públicos.
 4. Se normalizan fechas y enlaces, se filtra por mención explícita de San Patricio del Chañar y se agrupan duplicados.
 5. Se generan indicadores de estado, conteos y errores por proveedor.
-6. Se valida JSON, sintaxis JavaScript, manifiesto y recursos offline.\n7. El JSON y el sitio se publican juntos en GitHub Pages.
+6. Se integra la edición al archivo histórico de hasta 365 días y 2.000 referencias.
+7. Se validan los JSON, la sintaxis JavaScript, el manifiesto y los recursos offline.
+8. Los datos se guardan en la rama principal con rebase y reintentos ante cambios concurrentes.
+9. El sitio y sus datos se publican juntos en GitHub Pages.
 
 La persistencia del archivo histórico requiere guardar los dos JSON de datos en `main`. El flujo limita los cambios a esos archivos, los excluye de los disparadores recursivos y reintenta el push mediante rebase si la rama avanzó durante la ejecución.
 
@@ -36,8 +39,15 @@ La persistencia del archivo histórico requiere guardar los dos JSON de datos en
 - Los fallos de un proveedor se registran sin cancelar las consultas restantes.
 - La frecuencia programada es una intención operativa de GitHub Actions, no una garantía de ejecución exacta al minuto.
 
-## Experiencia móvil y disponibilidad\n\n- El sitio incluye manifiesto instalable y diseño adaptable a pantallas pequeñas.\n- Un service worker conserva recursos esenciales y la última edición disponible para consultas sin conexión, cuando el navegador permite almacenamiento.\n- La instalación depende del navegador y del dispositivo; no todos muestran el mismo aviso.\n- El modo offline puede mostrar una edición anterior: la fecha de actualización siempre debe consultarse.
-- El archivo histórico conserva hasta 365 días y 2.000 referencias, sujeto a los resultados que hayan sido detectados por las fuentes.\n\n## Activación y control
+## Experiencia móvil y disponibilidad
+
+- El sitio incluye manifiesto instalable y diseño adaptable a pantallas pequeñas.
+- Un service worker conserva recursos esenciales y la última edición disponible para consultas sin conexión, cuando el navegador permite almacenamiento.
+- La instalación depende del navegador y del dispositivo; no todos muestran el mismo aviso.
+- El modo offline puede mostrar una edición anterior: la fecha de actualización siempre debe consultarse.
+- El archivo histórico conserva hasta 365 días y 2.000 referencias, sujeto a los resultados que hayan sido detectados por las fuentes.
+
+## Activación y control
 
 1. En GitHub, abrir **Settings → Pages → Build and deployment** y seleccionar **GitHub Actions** como fuente, si todavía no está configurado.
 2. Abrir la pestaña **Actions** y revisar el resultado del flujo.
