@@ -1,34 +1,62 @@
 # EN TERRITORIO
 
-Diario digital automatizado con foco inicial exclusivo en San Patricio del Chañar, Neuquén.
+Diario digital automatizado con foco inicial exclusivo en **San Patricio del Chañar, Neuquén**.
 
-## Arquitectura inicial
-- `public/`: sitio estático publicado en GitHub Pages.
-- `scripts/collect.py`: recopilación programada desde fuentes públicas.
-- `config/sources.json`: consultas y fuentes configurables.
-- `.github/workflows/diario.yml`: actualización y publicación programadas.
+## Estado del proyecto
 
-## Funcionamiento
-GitHub Actions ejecuta el recopilador cada 30 minutos. El sistema consulta Google News RSS y GDELT, aplica filtros geográficos conservadores, elimina duplicados y genera `public/data/news.json`. La portada muestra titulares, fecha, fuente y enlace al contenido original.
+Plataforma en desarrollo y validación. El objetivo es detectar referencias públicas, organizarlas y publicarlas con trazabilidad. La automatización no equivale a una redacción periodística ni a una verificación independiente.
+
+## Arquitectura
+
+- `public/`: sitio estático responsive y datos de la edición publicada.
+- `scripts/collect.py`: motor de consulta, normalización, clasificación, deduplicación y generación de datos.
+- `config/sources.json`: consultas y límites territoriales.
+- `tests/`: pruebas automatizadas del motor.
+- `.github/workflows/diario.yml`: pruebas, recopilación y despliegue.
+- `docs/ARQUITECTURA.md`: diseño técnico, criterios de datos y hoja de ruta.
+
+## Ciclo automático
+
+1. GitHub Actions inicia el ciclo cada 30 minutos o por ejecución manual.
+2. Se ejecutan las pruebas automáticas.
+3. El recopilador consulta Google News RSS y GDELT mediante endpoints públicos.
+4. Se normalizan fechas y enlaces, se filtra por mención explícita de San Patricio del Chañar y se agrupan duplicados.
+5. Se generan indicadores de estado, conteos y errores por proveedor.
+6. El JSON y el sitio se validan y se publican juntos en GitHub Pages.
+
+El ciclo ya no necesita escribir los resultados en la rama `main`: los datos generados viajan directamente en el artefacto de publicación. Esto evita conflictos entre commits del robot y cambios de código.
 
 ## Criterios editoriales y técnicos
-- No se inventan noticias ni se reescriben titulares como si fueran hechos.
-- Cada elemento conserva el enlace y la fuente original.
-- La coincidencia geográfica es obligatoria para la primera etapa local.
-- Las noticias repetidas se agrupan por URL/título.
-- Los resultados son una recopilación automatizada, no una verificación periodística independiente.
-- Los errores de una fuente no deben impedir procesar las demás.
 
-## Activación
-1. Habilitar GitHub Pages en Settings → Pages → Build and deployment → GitHub Actions.
-2. Revisar la pestaña Actions y ejecutar el workflow manualmente una vez.
-3. El workflow también corre automáticamente cada 30 minutos.
+- El foco territorial local es obligatorio en esta etapa.
+- La expansión regional permanece desactivada.
+- Se conserva el enlace original y el dominio de cada publicación.
+- No se inventan titulares, fechas ni fuentes.
+- Los resultados son referencias encontradas automáticamente; no constituyen verificación periodística independiente.
+- Los fallos de un proveedor se registran sin cancelar las consultas restantes.
+- La frecuencia programada es una intención operativa de GitHub Actions, no una garantía de ejecución exacta al minuto.
+
+## Activación y control
+
+1. En GitHub, abrir **Settings → Pages → Build and deployment** y seleccionar **GitHub Actions** como fuente, si todavía no está configurado.
+2. Abrir la pestaña **Actions** y revisar el resultado del flujo.
+3. Confirmar que la publicación de Pages finalice correctamente.
+4. Comparar el estado de la portada con el JSON generado y con las fuentes originales.
+
+## Límites conocidos
+
+- Google News RSS y GDELT no representan todas las publicaciones existentes.
+- Una noticia puede ser local aunque no incluya el nombre completo del pueblo; el filtro conservador puede dejarla afuera.
+- Una mención local no demuestra por sí sola que todo el contenido trate sobre la localidad.
+- No se rastrean sitios indiscriminadamente ni se eluden controles de acceso.
+- Los indicadores de relevancia y categoría son reglas automáticas, no juicio editorial humano.
 
 ## Próximas etapas
-1. Auditoría de fuentes locales y regionales.
-2. Ampliación de fuentes oficiales y RSS directos.
-3. Mejoras de relevancia, detección de duplicados y trazabilidad.
-4. Expansión regional sin perder prioridad local.
-5. Panel público de estado del sistema y métricas de actualización.
 
-No requiere claves API ni servicios pagos para esta primera versión. La disponibilidad y frecuencia real de los resultados dependen de las fuentes consultadas y de GitHub Actions.
+1. Incorporar un catálogo curado de RSS y fuentes oficiales directas.
+2. Medir cobertura, frescura, duplicados y fallos por proveedor.
+3. Mejorar la detección de contexto local sin incorporar falsos positivos.
+4. Crear archivo histórico y páginas por tema.
+5. Habilitar la región solo con reglas territoriales separadas y prioridad local explícita.
+
+No requiere claves API ni servicios pagos para la arquitectura actual. La disponibilidad y frecuencia de los resultados dependen de los proveedores públicos y de GitHub Actions.
