@@ -36,5 +36,16 @@ class SiteTests(unittest.TestCase):
         self.assertIn("items", data)
         self.assertEqual(data["retention_days"], 365)
 
+    def test_archive_view_is_exposed(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn("archive-toggle", page)
+        self.assertIn("./data/archive.json", app)
+
+    def test_service_worker_caches_archive_separately(self):
+        worker = (PUBLIC / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("data/archive.json", worker)
+        self.assertIn("cacheUrl", worker)
+
 if __name__ == "__main__":
     unittest.main()
