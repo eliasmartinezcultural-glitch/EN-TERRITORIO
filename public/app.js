@@ -112,7 +112,7 @@ function render(){
  const showLead=viewMode==='latest'&&activeFilter==='Todas'&&!term&&visible.length>0;
  if(showLead){
    const lead=visible[0];
-   featuredSlot.innerHTML='<article class="featured"><div class="featured-copy"><span class="featured-label">✦ DESTACADO EN LA EDICIÓN</span><h3>'+escapeHTML(lead.title)+'</h3><p>'+escapeHTML(lead.summary||'Una referencia local detectada por el sistema. Ingresá a la fuente para consultar la publicación completa.')+'</p>'+coverageBlock(lead)+'<a href="'+escapeHTML(safeUrl(lead.url))+'" target="_blank" rel="noopener noreferrer">LEER EN LA FUENTE ORIGINAL ↗</a></div><div class="featured-side"><span>'+escapeHTML(lead.category||'ACTUALIDAD LOCAL')+'</span><strong>'+escapeHTML(ageLabel(lead.published_at))+'</strong></div></article>';
+   featuredSlot.innerHTML='<article class="featured"><div class="featured-copy"><span class="featured-label">✦ DESTACADO EN LA EDICIÓN</span><h3>'+escapeHTML(lead.title)+'</h3><p>'+escapeHTML(lead.summary||'Una referencia local detectada por el sistema. Ingresá a la fuente para consultar la publicación completa.')+'</p>'+coverageBlock(lead)+'<a href="'+escapeHTML(safeUrl(lead.url))+'" target="_blank" rel="noopener noreferrer">'+(lead.link_provider==='agregador'?'ABRIR PUBLICACIÓN ↗':'LEER EN LA FUENTE ORIGINAL ↗')+'</a></div><div class="featured-side"><span>'+escapeHTML(lead.category||'ACTUALIDAD LOCAL')+'</span><strong>'+escapeHTML(ageLabel(lead.published_at))+'</strong></div></article>';
    grid.innerHTML=visible.slice(1).map(articleCard).join('');
  }else{
    featuredSlot.innerHTML='';
