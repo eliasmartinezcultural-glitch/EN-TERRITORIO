@@ -31,5 +31,10 @@ class SiteTests(unittest.TestCase):
         data = json.loads((PUBLIC / "data/news.json").read_text(encoding="utf-8"))
         self.assertIn("items", data)
 
+    def test_archive_file_is_valid_json(self):
+        data = json.loads((PUBLIC / "data/archive.json").read_text(encoding="utf-8"))
+        self.assertIn("items", data)
+        self.assertEqual(data["retention_days"], 365)
+
 if __name__ == "__main__":
     unittest.main()
