@@ -6,3 +6,6 @@ main{max-width:1200px;margin:auto;padding:0 24px}.edition-line{display:flex;alig
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 @media(max-width:600px){.main-nav{padding-right:88px}.install-button{display:block!important;right:8px;padding:7px 8px;font-size:7px}}
+
+.edition-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px 17px}.edition-actions span{font-size:8px;letter-spacing:1.3px;color:var(--rust);font-weight:bold}.edition-actions button{border:1px solid #c9b9a8;background:transparent;color:var(--navy);padding:9px 12px;font-size:8px;letter-spacing:.8px;font-weight:bold;cursor:pointer}.edition-actions button:hover{background:var(--navy);color:#fff}.edition-actions button:disabled{opacity:.5;cursor:wait}
+@media(max-width:600px){.edition-actions{align-items:flex-start;flex-direction:column}.edition-actions button{width:100%;padding:12px}}
