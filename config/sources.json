@@ -2,17 +2,31 @@
   "edition": "San Patricio del Chañar",
   "country": "Argentina",
   "province": "Neuquén",
-  "local_terms": ["San Patricio del Chañar", "San Patricio del Chanar"],
+  "local_terms": [
+    "San Patricio del Chañar",
+    "San Patricio del Chanar"
+  ],
   "search_queries": [
     "\"San Patricio del Chañar\"",
     "\"San Patricio del Chanar\" Neuquén",
     "\"San Patricio del Chañar\" producción OR economía OR empleo",
     "\"San Patricio del Chañar\" municipio OR obras OR servicios",
-    "\"San Patricio del Chañar\" escuela OR salud OR comunidad",
+    "\"San Patricio del Chañar\" escuela OR educación OR comunidad",
+    "\"San Patricio del Chañar\" hospital OR salud OR vacunación",
     "\"San Patricio del Chañar\" cultura OR deporte OR turismo",
-    "\"San Patricio del Chañar\" ambiente OR agua OR ruta"
+    "\"San Patricio del Chañar\" ambiente OR agua OR riego",
+    "\"San Patricio del Chañar\" ruta OR tránsito OR transporte",
+    "\"San Patricio del Chañar\" bodega OR chacra OR cosecha OR vendimia",
+    "\"San Patricio del Chañar\" club OR torneo OR campeonato",
+    "\"San Patricio del Chañar\" agenda OR festival OR feria OR taller",
+    "\"San Patricio del Chañar\" barrio OR vecinos OR servicios"
   ],
-  "regional_terms": ["Añelo", "Vista Alegre", "Centenario", "Neuquén"],
+  "regional_terms": [
+    "Añelo",
+    "Vista Alegre",
+    "Centenario",
+    "Neuquén"
+  ],
   "regional_enabled": false,
   "max_items": 120,
   "request_timeout_seconds": 10
