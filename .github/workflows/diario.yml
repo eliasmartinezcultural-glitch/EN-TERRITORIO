@@ -25,7 +25,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v4
