@@ -64,12 +64,20 @@ async function loadWeather(){
   }
  }
 }
+function recentItems(days){
+ const limit=days*24*60*60*1000,now=Date.now();
+ return allItems.filter(item=>{
+  const date=new Date(item.published_at||item.discovered_at||'');
+  return !Number.isNaN(date.getTime())&&now-date.getTime()<=limit&&date.getTime()<=now+60*60*1000;
+ });
+}
 function renderTopicRadar(){
+ const recent=recentItems(14);
  const groups=new Map();
- allItems.forEach(item=>{const id=item.coverage_id||item.id||item.url;if(!groups.has(id))groups.set(id,item);});
+ recent.forEach(item=>{const id=item.coverage_id||item.id||item.url;if(!groups.has(id))groups.set(id,item);});
  const topics=[...groups.values()].filter(item=>(item.coverage_count||0)>1).sort((a,b)=>(b.coverage_count||0)-(a.coverage_count||0)).slice(0,4);
  const categoryCounts=new Map();
- allItems.forEach(item=>{const c=item.category||'Actualidad local';categoryCounts.set(c,(categoryCounts.get(c)||0)+1);});
+ recent.forEach(item=>{const c=item.category||'Actualidad local';categoryCounts.set(c,(categoryCounts.get(c)||0)+1);});
  const categories=[...categoryCounts.entries()].sort((a,b)=>b[1]-a[1]).slice(0,4);
  const topicHtml=topics.map((item,i)=>'<article class="radar-card"><span class="radar-number">0'+(i+1)+' / TEMA EN CIRCULACIÓN</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Tema detectado en publicaciones públicas.')+'</p><div><strong>'+Number(item.coverage_count)+' publicaciones</strong><span>'+escapeHTML(item.category||'Actualidad local')+'</span></div></article>').join('');
  const catHtml=categories.map(([name,count])=>'<div class="radar-category"><span>'+escapeHTML(name)+'</span><b>'+count+'</b></div>').join('');
@@ -77,7 +85,7 @@ function renderTopicRadar(){
 }
 function renderAgenda(){
  const keywords=/agenda|inscrip|convoc|festival|fiesta|encuentro|taller|curso|campeonato|torneo|muestra|recital|presentacion|presentación|celebr|actividad|jornada|feria|evento|cultura|deporte/;
- const rows=allItems.filter(item=>(item.category==='Cultura y agenda'||item.category==='Deportes'||keywords.test((item.title||'')+' '+(item.summary||'')))).slice(0,4);
+ const rows=recentItems(30).filter(item=>(item.category==='Cultura y agenda'||item.category==='Deportes'||keywords.test((item.title||'')+' '+(item.summary||'')))).slice(0,4);
  $('#agenda-list').innerHTML=rows.length?rows.map(item=>'<article class="agenda-item"><span>'+escapeHTML(item.category||'ACTIVIDAD LOCAL')+' · '+escapeHTML(safeDate(item.published_at))+'</span><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Consultá la publicación para conocer los detalles.')+'</p><a href="'+escapeHTML(safeUrl(item.url))+'" target="_blank" rel="noopener noreferrer">CONSULTAR PUBLICACIÓN ↗</a></article>').join(''):'<div class="radar-empty">No se detectaron convocatorias o actividades recientes en las fuentes consultadas. Esto no significa que no haya eventos: la agenda depende de la información pública disponible.</div>';
 }
 function updateDailyDate(){
