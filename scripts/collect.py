@@ -251,7 +251,7 @@ def main() -> None:
         previous = json.loads(ARCHIVE_OUT.read_text(encoding="utf-8")).get("items", [])
     except (FileNotFoundError, json.JSONDecodeError, AttributeError):
         previous = []
-    archive = build_archive(items, previous, now)
+    archive = build_archive(list(unique.values()), previous, now)
     archive_payload = {
         "schema_version": 1,
         "edition": CONFIG.get("edition", "San Patricio del Chañar"),
