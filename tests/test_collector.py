@@ -17,6 +17,15 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(collect.safe_url("https://EXAMPLE.com/a?utm_source=x&ok=1#frag"), "https://example.com/a?ok=1")
     def test_category(self):
         self.assertEqual(collect.classify("La escuela del barrio organiza un encuentro"), "Comunidad")
+
+    def test_accident_is_not_misclassified_as_environment(self):
+        self.assertEqual(collect.classify("Choque entre dos motos en San Patricio del Chañar"), "Seguridad y tránsito")
+
+    def test_detected_item_declares_link_and_editorial_status(self):
+        item = collect.make_item("Titular local", "https://news.google.com/rss/articles/demo", "Resumen", "Diario Local", "", "Google News RSS")
+        self.assertEqual(item["link_provider"], "agregador")
+        self.assertEqual(item["editorial_status"], "referencia_detectada_no_verificada")
+        self.assertEqual(item["publisher"], "Diario Local")
     def test_archive_merges_duplicates_and_keeps_history(self):
         now = datetime(2026, 12, 29, tzinfo=timezone.utc)
         old = {"id": "abc", "url": "https://example.com/a", "title": "Nota", "summary": "", "published_at": "2026-12-20T00:00:00+00:00"}
@@ -34,6 +43,8 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(grouped[0]["coverage_count"], 2)
         self.assertEqual(grouped[1]["coverage_id"], grouped[0]["coverage_id"])
         self.assertEqual(len(grouped[0]["coverage_sources"]), 2)
+        self.assertEqual(grouped[0]["coverage_level"], "multiple_publications")
+        self.assertIn("no equivale a confirmaciones independientes", grouped[0]["coverage_note"])
 
     def test_coverage_does_not_merge_unrelated_headlines(self):
         rows = [
