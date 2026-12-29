@@ -3,38 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10283b">
-  <meta name="description" content="Actualidad de San Patricio del Chañar, Neuquén. Referencias informativas locales con acceso a sus fuentes originales.">
-  <meta property="og:title" content="EN TERRITORIO | San Patricio del Chañar">
-  <meta property="og:description" content="La actualidad local, reunida en un solo lugar.">
+  <meta name="theme-color" content="#122b3d">
+  <meta name="description" content="EN TERRITORIO: actualidad de San Patricio del Chañar, Neuquén. Noticias, referencias y fuentes originales.">
+  <meta property="og:title" content="EN TERRITORIO | Diario local">
+  <meta property="og:description" content="San Patricio del Chañar: información con origen.">
   <meta property="og:type" content="website">
-  <title>EN TERRITORIO | San Patricio del Chañar</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>EN TERRITORIO — San Patricio del Chañar</title>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="En Territorio, portada">
-      <span class="brand-mark">ET</span>
-      <span><strong>EN TERRITORIO</strong><small>INFORMACIÓN LOCAL · NEUQUÉN</small></span>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <div class="utility-bar"><span>NEUQUÉN · PATAGONIA ARGENTINA</span><span id="edition-date">EDICIÓN LOCAL</span><span id="connection-state"><i></i> CONECTANDO</span></div>
+  <header class="masthead">
+    <a class="brand" href="./" aria-label="EN TERRITORIO, inicio">
+      <span class="brand-symbol">ET<span>·</span></span>
+      <span class="brand-name">EN TERRITORIO<small>EL DIARIO DIGITAL LOCAL</small></span>
     </a>
-    <div class="top-meta"><span class="live-dot"></span><span id="system-status">CONECTANDO CON FUENTES</span></div>
+    <div class="masthead-center"><span>HISTORIAS · COMUNIDAD · TERRITORIO</span><strong>La actualidad empieza acá.</strong></div>
+    <div class="masthead-right"><span class="edition-tag">EDICIÓN</span><strong>CHÁÑAR</strong><small id="updated-at">Actualizando…</small></div>
   </header>
-  <main>
-    <section class="hero">
-      <div class="hero-kicker">EL DIARIO DIGITAL LOCAL</div>
-      <h1>San Patricio<br><em>del Chañar.</em></h1>
-      <p>Lo que sucede en nuestra tierra, reunido en un solo lugar.</p>
-      <div class="hero-foot"><span>NEUQUÉN · ARGENTINA</span><span id="updated-at">Buscando últimas actualizaciones…</span></div>
+  <nav class="main-nav" aria-label="Navegación principal">
+    <a href="#portada">PORTADA</a><a href="#actualidad">ACTUALIDAD</a><a href="#fuentes">FUENTES</a><a href="#acerca">EL PROYECTO</a>
+    <button id="install-button" class="install-button" hidden>INSTALAR <span>＋</span></button>
+  </nav>
+  <main id="contenido">
+    <section class="edition-line"><span class="edition-label">SAN PATRICIO DEL CHAÑAR</span><span class="edition-rule"></span><span class="edition-live"><i></i> EDICIÓN EN ACTUALIZACIÓN</span></section>
+    <section class="lead-area" id="portada">
+      <div class="lead-copy">
+        <div class="kicker"><span class="kicker-line"></span> INFORMACIÓN CON ORIGEN</div>
+        <h1>Un lugar.<br><em>Muchas historias.</em></h1>
+        <p class="lead-intro">La actualidad de San Patricio del Chañar, reunida en un espacio abierto para informarse, descubrir y volver a las fuentes.</p>
+        <div class="lead-meta"><span>UNA MIRADA LOCAL</span><span>·</span><span>NEUQUÉN, ARGENTINA</span></div>
+      </div>
+      <aside class="lead-aside">
+        <div class="aside-index">01 <span>/</span> NUESTRA EDICIÓN</div>
+        <div class="aside-stat"><strong id="news-count">—</strong><span>REFERENCIAS<br>ENCONTRADAS</span></div>
+        <div class="aside-divider"></div>
+        <div class="aside-stat"><strong id="source-count">—</strong><span>CONSULTAS<br>REALIZADAS</span></div>
+        <p id="edition-status" class="status-copy">Verificando el estado de las fuentes…</p>
+      </aside>
     </section>
-    <section class="metrics" aria-label="Estado de la edición">
-      <div><strong id="news-count">—</strong><span>REFERENCIAS LOCALES</span></div>
-      <div><strong id="source-count">—</strong><span>CONSULTAS DE FUENTES</span></div>
-      <div><strong id="edition-status">INICIANDO</strong><span>ESTADO DE EDICIÓN</span></div>
-    </section>
-    <section class="toolbar" aria-label="Filtros de noticias">
-      <div class="section-heading"><span class="eyebrow">01 / ACTUALIDAD</span><h2>En la comunidad</h2></div>
-      <div class="filters">
-        <button class="filter active" data-filter="Todas">Todas</button>
+    <section class="ticker" aria-label="Estado de actualización"><span class="ticker-label">EN TERRITORIO</span><span id="ticker-text">Reuniendo información de fuentes públicas.</span><span class="ticker-arrow">↗</span></section>
+    <section class="content-section" id="actualidad">
+      <div class="section-top"><div><span class="section-index">02 / INFORMACIÓN</span><h2>En la comunidad</h2></div><p>Referencias locales para seguir lo que pasa cerca.</p></div>
+      <div class="filter-row" role="group" aria-label="Filtrar por tema">
+        <button class="filter active" data-filter="Todas">Todo</button>
         <button class="filter" data-filter="Comunidad">Comunidad</button>
         <button class="filter" data-filter="Economía y producción">Producción</button>
         <button class="filter" data-filter="Política y gestión">Gestión</button>
@@ -43,17 +58,25 @@
         <button class="filter" data-filter="Seguridad y tránsito">Tránsito</button>
         <button class="filter" data-filter="Ambiente y territorio">Ambiente</button>
       </div>
-      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar en las noticias…" autocomplete="off"></label>
+      <div class="search-row"><label for="search">⌕</label><input id="search" type="search" placeholder="Buscar noticias, temas o fuentes…" autocomplete="off"><span id="result-count">—</span></div>
+      <div id="featured-slot"></div>
+      <div id="news-grid" class="news-grid" aria-live="polite"><div class="loading"><span class="loader"></span><p>Consultando fuentes informativas…</p></div></div>
+      <div class="archive-note"><span>FIN DE LA EDICIÓN DISPONIBLE</span><span>La información se actualiza automáticamente cuando las fuentes responden.</span></div>
     </section>
-    <section id="news-grid" class="news-grid" aria-live="polite">
-      <div class="loading"><span class="loader"></span><p>Consultando fuentes informativas…</p></div>
+    <section class="source-section" id="fuentes">
+      <div class="section-top"><div><span class="section-index">03 / TRANSPARENCIA</span><h2>Detrás de la información</h2></div><p>Un sistema que busca, organiza y conserva la procedencia.</p></div>
+      <div class="source-panel">
+        <div class="source-panel-intro"><span class="source-orbit">ET</span><div><strong>Monitor de fuentes</strong><p>Estado de las consultas realizadas durante la última actualización.</p></div></div>
+        <div id="source-health" class="source-health"><span>Esperando datos del sistema…</span></div>
+      </div>
+      <p class="editorial-note"><strong>Una aclaración importante.</strong> Esta plataforma reúne referencias encontradas automáticamente en fuentes públicas. La inclusión de un enlace no implica verificación periodística independiente ni reemplaza la lectura de la publicación original.</p>
     </section>
-    <section class="about">
-      <div><span class="eyebrow">02 / TRANSPARENCIA</span><h2>Información con origen.</h2></div>
-      <p>EN TERRITORIO reúne referencias informativas encontradas en fuentes públicas. Cada publicación conserva su procedencia para que puedas consultar el contenido original. La recopilación automática no reemplaza la verificación independiente.</p>
+    <section class="about-section" id="acerca">
+      <span class="section-index">04 / EL PROYECTO</span>
+      <div class="about-grid"><h2>Contar el territorio.<br><em>Conectar sus voces.</em></h2><div><p>EN TERRITORIO nace con una prioridad: acercar la información de San Patricio del Chañar en un formato claro, accesible y abierto.</p><p>El sistema está diseñado para crecer por etapas, sumando fuentes y nuevas coberturas sin perder el foco local.</p><span class="about-signature">EN TERRITORIO <i>·</i> EDICIÓN CHÁÑAR</span></div></div>
     </section>
   </main>
-  <footer><div class="footer-brand">EN TERRITORIO<span>·</span></div><p>San Patricio del Chañar, Neuquén.</p><p class="footer-small">Un espacio digital de información local.</p></footer>
-  <script src="app.js"></script>
+  <footer><div class="footer-top"><span class="footer-mark">ET<span>·</span></span><div><strong>EN TERRITORIO</strong><small>INFORMACIÓN LOCAL · NEUQUÉN</small></div><a href="#contenido">VOLVER ARRIBA ↑</a></div><div class="footer-bottom"><span>San Patricio del Chañar, Neuquén, Argentina.</span><span>Información con origen. Territorio con voz.</span></div></footer>
+  <script src="./app.js"></script>
 </body>
 </html>
