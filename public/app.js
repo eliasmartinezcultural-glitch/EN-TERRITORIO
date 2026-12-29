@@ -59,7 +59,7 @@ $('#archive-toggle').addEventListener('click',toggleArchive);
 async function toggleArchive(){
  const button=$('#archive-toggle');
  if(viewMode==='archive'){
-  viewMode='latest';button.textContent='VER ARCHIVO HISTÓRICO ↗';$('#view-label').textContent='ÚLTIMAS REFERENCIAS';render();return;
+  viewMode='latest';button.textContent='VER ARCHIVO HISTÓRICO ↗';$('#view-label').textContent='ÚLTIMAS REFERENCIAS';$('#news-count').textContent=String(allItems.length);render();return;
  }
  button.disabled=true;button.textContent='CARGANDO ARCHIVO…';
  try{
@@ -68,7 +68,7 @@ async function toggleArchive(){
    if(!response.ok)throw new Error('Archivo no disponible');
    const data=await response.json();archiveItems=Array.isArray(data.items)?data.items:[];
   }
-  viewMode='archive';$('#view-label').textContent='ARCHIVO HISTÓRICO · '+archiveItems.length+' REFERENCIAS';
+  viewMode='archive';$('#news-count').textContent=String(archiveItems.length);$('#view-label').textContent='ARCHIVO HISTÓRICO · '+archiveItems.length+' REFERENCIAS';
   button.textContent='← VOLVER A ÚLTIMAS NOTICIAS';render();
  }catch(error){button.textContent='ARCHIVO NO DISPONIBLE';}
  finally{button.disabled=false;}
