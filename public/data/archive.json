@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "edition": "San Patricio del Chañar",
-  "updated_at": "2026-12-29T16:03:55.524236+00:00",
+  "updated_at": "2026-12-29T16:06:18.461114+00:00",
   "retention_days": 365,
-  "count": 149,
+  "count": 157,
   "items": [
     {
       "title": "San Patricio del Chañar: imputaron a un motociclista por un choque en contramano y fuga en Navidad - Alerta Digital",
@@ -2931,6 +2931,40 @@
       "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
+      "title": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados - Alerta Digital",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3A2WHYwdlFSUHMyNm5VRGJlb0IzYzhjeUdqNHlQOEVCNTVWVU05NEJLbVlNb21vSU44Nmc2SWhvWm95cFM2U2pCS3VuWkVBNmhaS0wwMmlaSzV4cjJVY0lYc1MtVi11dHhUS25RYVd1Mzd3bzBnTnFYQk9oY080bU1JblA2ZlR0MEs4ckJkX1RXRC1JeW9wVk04ZC1HMVluT29Odl9ZOW92NkZMTFIyRExUck9MUkg2VVoydkI2Rm9IOGZSMEI4UTNvQ3VWYUFRZTJKZjNRR0JUQkZXYXfSAeMBQVVfeXFMTV9QTnczTmJMN2Z4bHI4VlF2cFlKTDdJN2h0YnNvVUE3Y081dlY2VnV0dnBUWUNmU2FBTXJSNmI4RlBoZGEyU25VYnVCS1NXSlV3aFFNaW5odzF3aEl6elpLVzZHTE1oVGVlaTJ4R2V6cmdNUjE2SWJuWFJyQ2FkeVRBSVNFblQwb3c4Mm5oWGc2MlUyenZid2tzcFcwalJvTmk0MU5lU09HcW5lRjVtRGdZVElISktKLWg3d3JhdEc4OWV0QjZJZndEU3NJMnIxLVBOVnNEZ3JnTjc4TThQbTBpb2c?oc=5",
+      "summary": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados Alerta Digital",
+      "source": "Alerta Digital",
+      "publisher": "Alerta Digital",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-07-29T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Ambiente y territorio",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "c753c0618184d2b8",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "05b00ec30e98",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Alerta Digital",
+          "title": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados - Alerta Digital",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3A2WHYwdlFSUHMyNm5VRGJlb0IzYzhjeUdqNHlQOEVCNTVWVU05NEJLbVlNb21vSU44Nmc2SWhvWm95cFM2U2pCS3VuWkVBNmhaS0wwMmlaSzV4cjJVY0lYc1MtVi11dHhUS25RYVd1Mzd3bzBnTnFYQk9oY080bU1JblA2ZlR0MEs4ckJkX1RXRC1JeW9wVk04ZC1HMVluT29Odl9ZOW92NkZMTFIyRExUck9MUkg2VVoydkI2Rm9IOGZSMEI4UTNvQ3VWYUFRZTJKZjNRR0JUQkZXYXfSAeMBQVVfeXFMTV9QTnczTmJMN2Z4bHI4VlF2cFlKTDdJN2h0YnNvVUE3Y081dlY2VnV0dnBUWUNmU2FBTXJSNmI4RlBoZGEyU25VYnVCS1NXSlV3aFFNaW5odzF3aEl6elpLVzZHTE1oVGVlaTJ4R2V6cmdNUjE2SWJuWFJyQ2FkeVRBSVNFblQwb3c4Mm5oWGc2MlUyenZid2tzcFcwalJvTmk0MU5lU09HcW5lRjVtRGdZVElISktKLWg3d3JhdEc4OWV0QjZJZndEU3NJMnIxLVBOVnNEZ3JnTjc4TThQbTBpb2c?oc=5",
+          "summary": "Allanamientos en Centenario y San Patricio del Chañar por amenazas con arma: dos demorados Alerta Digital",
+          "published_at": "2026-07-29T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
       "title": "La actividad productiva de una bodega de San Patricio del Chañar - Clarin.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0tTVkxhRGMtVDRMVUJMZndWYURnVEZOaFJyb1llMGpVOUd3T28wOTBZV3hjT1NCSzFRWFFjLVFsNndyXzZsWUJJemdubzZNTncxVzV4SWUyNWpUV19nVEp1bWR1ZFJBWFQ5cXhISDN5QzVuX0s3aFpqVHVYbTZqdW5IMmd0c3YxcW5zckFVWEdqZ1NnZHUxVE9jQW02Qm1sNU9KdDVtZjZQdHFqVHNkU2xBY2NnVXowLUQ0WW5SZVNSN0Vqd2dhMUF6WnJTYmVyeWJnNEdtN0U?oc=5",
       "summary": "La actividad productiva de una bodega de San Patricio del Chañar Clarin.com",
@@ -2953,6 +2987,40 @@
           "title": "La actividad productiva de una bodega de San Patricio del Chañar - Clarin.com",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0tTVkxhRGMtVDRMVUJMZndWYURnVEZOaFJyb1llMGpVOUd3T28wOTBZV3hjT1NCSzFRWFFjLVFsNndyXzZsWUJJemdubzZNTncxVzV4SWUyNWpUV19nVEp1bWR1ZFJBWFQ5cXhISDN5QzVuX0s3aFpqVHVYbTZqdW5IMmd0c3YxcW5zckFVWEdqZ1NnZHUxVE9jQW02Qm1sNU9KdDVtZjZQdHFqVHNkU2xBY2NnVXowLUQ0WW5SZVNSN0Vqd2dhMUF6WnJTYmVyeWJnNEdtN0U?oc=5",
           "summary": "La actividad productiva de una bodega de San Patricio del Chañar Clarin.com",
+          "published_at": "2026-07-27T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante - Cutral Co al Instante",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2NzM3JqRFhsR1p1SGMxTG1DU09lSjNWazR3LU05dUxwWTZhMGNMNTVCM3JmeHBRT1dTUVpvT3lEQU4xd0JKMDlBM0xCbzMxbS1UUnRHWTJCS0xucjRqWE50U1BJN0h0Uk4tMWJVYjN2Nm5SbDBmbUc0YmpwbnBjdFdGZ2JFU1h3bTFBdnJKRlFmNWgxWVZzZURvOXBDbC1Ta0pHYzYxMTdhUnZtRVVGem9BRHgwWjFTMVkyc19UTDNmVUNHM2NEdjhwTFJndzRoVl8tbzVTa3R2SmFHVlBMM1hjWDJtVV9WZC10UHpZN2pxdWpEMzBsc1VR?oc=5",
+      "summary": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante Cutral Co al Instante",
+      "source": "Cutral Co al Instante",
+      "publisher": "Cutral Co al Instante",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-07-27T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Actualidad local",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "06e77cb5c1240726",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "1e3fc1963a32",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Cutral Co al Instante",
+          "title": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante - Cutral Co al Instante",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2NzM3JqRFhsR1p1SGMxTG1DU09lSjNWazR3LU05dUxwWTZhMGNMNTVCM3JmeHBRT1dTUVpvT3lEQU4xd0JKMDlBM0xCbzMxbS1UUnRHWTJCS0xucjRqWE50U1BJN0h0Uk4tMWJVYjN2Nm5SbDBmbUc0YmpwbnBjdFdGZ2JFU1h3bTFBdnJKRlFmNWgxWVZzZURvOXBDbC1Ta0pHYzYxMTdhUnZtRVVGem9BRHgwWjFTMVkyc19UTDNmVUNHM2NEdjhwTFJndzRoVl8tbzVTa3R2SmFHVlBMM1hjWDJtVV9WZC10UHpZN2pxdWpEMzBsc1VR?oc=5",
+          "summary": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante Cutral Co al Instante",
           "published_at": "2026-07-27T07:00:00+00:00"
         }
       ],
@@ -3213,6 +3281,40 @@
       "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
+      "title": "Violencia de género y amenazas: imputado tendrá que irse de San Patricio del Chañar - mpfneuquen",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHY5ZUNEWm1CRUY3aXBGcjJhSnVKMXg1d0Zfa2ZtQWpzR1VacHp3YURpbUg4d2hPT3VGNFY3UGlDZEV0cTFqTGY3T2t4QTViT1dTeDJ3RUxxOXA4NnhPU3JUel9IeWpTUXRQNkc3dldtLXRGTzBKb096UUJ3Q1VUcUJWOUxJLXM0TGtoak05SEhXaFVXVEE4bE4zU0JoUmNsMXN2UTBoU3Z4R00yUEJaZEh3RlhYQVdzZjNOQnhTX2tTTzFFdG1pbEFCeXExYjJuNGpMRDdhTU95elM4aWpycVlOMzhOUXoycUlYbg?oc=5",
+      "summary": "Violencia de género y amenazas: imputado tendrá que irse de San Patricio del Chañar mpfneuquen",
+      "source": "mpfneuquen",
+      "publisher": "mpfneuquen",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-06-29T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Seguridad y tránsito",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "874cce2d08e47fa3",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "51a173c85396",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "mpfneuquen",
+          "title": "Violencia de género y amenazas: imputado tendrá que irse de San Patricio del Chañar - mpfneuquen",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNHY5ZUNEWm1CRUY3aXBGcjJhSnVKMXg1d0Zfa2ZtQWpzR1VacHp3YURpbUg4d2hPT3VGNFY3UGlDZEV0cTFqTGY3T2t4QTViT1dTeDJ3RUxxOXA4NnhPU3JUel9IeWpTUXRQNkc3dldtLXRGTzBKb096UUJ3Q1VUcUJWOUxJLXM0TGtoak05SEhXaFVXVEE4bE4zU0JoUmNsMXN2UTBoU3Z4R00yUEJaZEh3RlhYQVdzZjNOQnhTX2tTTzFFdG1pbEFCeXExYjJuNGpMRDdhTU95elM4aWpycVlOMzhOUXoycUlYbg?oc=5",
+          "summary": "Violencia de género y amenazas: imputado tendrá que irse de San Patricio del Chañar mpfneuquen",
+          "published_at": "2026-06-29T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
       "title": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar - Neuquen Informa",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUs5OFRmZWtMQnN4eU1LVzJobHhISVZRU0VuOEtvZzZlTzhkMV9BRTRXekFoeWE4RW5iNWZvdmpscFJWbDF0QTlrdnB4eE9zbzJEdkVvY3p3NTBpbU45TzYzNnJlRE5MZE96UG5fczJqcnFodkR0LWk3bmdPcklIaVZobjdMQnRfd3BVX19zYWlhdzVhVVJrZWJBd2FXZW10blAzTlBQNmExSFRzNExfbWdIbzVsNGlDSFZ6eWN3RTRjWmY5bTlfck50eVdYVzZwQ1U5dDdIVdIB3AFBVV95cUxQRkkwUlo2dmduVFFTeHRyX2stT1hRUWZjVjhtaWdraHlVTGN5QTlibmp3aVRJdl9UQTAxZTJVZVFDeDNCWU5yYTZ0bzRRd0dhb3lKNU05SGx5X3l6X3VLQkxTTXlHTzdJMDVlYmhLd1FpSE5WLXJaQUhNWlZHcFQxV0FmMUFSTGlNaXY2YXFqaVVzOFZFTV80SWRNdDNINGRFWDRtckpMbTByVFZ2amprd1VfamI3ZnowUWQtY3dkNTZqSGhlaVlFaDJadVYwV0t2TmNCOWdKakpFdVVh?oc=5",
       "summary": "La Provincia financiará la red de gas para 347 lotes en San Patricio del Chañar Neuquen Informa",
@@ -3337,6 +3439,74 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVFzMGVlbnhySkYyeXZQUExxWW8wM1RHZFF3MDcycjd0RXR1eXVKQ0JFdEtoc2EwZWNsbldTaGVieUdINlVqeVFvUmUwZXphQ0xWYm9xandDdDJWZnBDbFB6WDRGczhqTjNLLV9kelZnSFI4VkhyT0hMLWt2N1M5aTM1bThZTTVTcl9aZkhQaVU?oc=5",
           "summary": "Radar del tiempo de San Patricio del Chañar, Neuquén, Argentina AccuWeather",
           "published_at": "2026-06-12T03:36:16+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Gas para los vecinos de Vaca Muerta: San Patricio del Chañar invertirá casi $489 millones para conectar a 347 lotes - Ambito",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWgxYTE1dXdmYndtVHlYbWwxWjBlUl9SejRQbjNEOE1tRDRvZ1ZtWjBJQ1ZGNUtoU0x4TDBJZUxQUV85WTBDUkllaDlNdnFCNWZHV1lSR3ZrYVZJMWNEQWJjTDB4S3pQSlNMbjdFSmpzR1RQR0FaMTkzZVJpbzJMbzd6dGxtY3M2QWs0MXRVR1Z0MU4tbmNlaFhZZmt2RnlvNkpDOHFZSU5uQUlUU1RvNjY3dEJCU2lUMzlzMm1rSkR0LTVQSW42ZXpDS2pQSnhJSFNzStIB2gFBVV95cUxNSjltbWMwWXZIWFpDekNWQmt3QTh1d2ZKSl9zMkRYZHNWcVVkNXY5b0I3VjltSTg0NjFaQXRQeF9mNmZETkhILTFQdlo1VXc4Vm1FZ1BCbjFsNVdSdUVnR1BHemZEVTRfeWV4U3FHbUwxcHJTbFRkSEhmaVI5SVlmSUVmS3Fsakh2YWw3VTUyeWd3UWRZVnJsZDFRLXBKVHF0c2JCMy0tWE04TjE2VDdPZHNFLXkxR184NTlqUDRqN0NHc3A1b2VEZWF5YkJZTFU1Q2l1WVBuTTFodw?oc=5",
+      "summary": "Gas para los vecinos de Vaca Muerta: San Patricio del Chañar invertirá casi $489 millones para conectar a 347 lotes Ambito",
+      "source": "Ambito",
+      "publisher": "Ambito",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-06-03T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Comunidad",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "aa25384fa4f5381f",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "9a64ce9e49d0",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Ambito",
+          "title": "Gas para los vecinos de Vaca Muerta: San Patricio del Chañar invertirá casi $489 millones para conectar a 347 lotes - Ambito",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWgxYTE1dXdmYndtVHlYbWwxWjBlUl9SejRQbjNEOE1tRDRvZ1ZtWjBJQ1ZGNUtoU0x4TDBJZUxQUV85WTBDUkllaDlNdnFCNWZHV1lSR3ZrYVZJMWNEQWJjTDB4S3pQSlNMbjdFSmpzR1RQR0FaMTkzZVJpbzJMbzd6dGxtY3M2QWs0MXRVR1Z0MU4tbmNlaFhZZmt2RnlvNkpDOHFZSU5uQUlUU1RvNjY3dEJCU2lUMzlzMm1rSkR0LTVQSW42ZXpDS2pQSnhJSFNzStIB2gFBVV95cUxNSjltbWMwWXZIWFpDekNWQmt3QTh1d2ZKSl9zMkRYZHNWcVVkNXY5b0I3VjltSTg0NjFaQXRQeF9mNmZETkhILTFQdlo1VXc4Vm1FZ1BCbjFsNVdSdUVnR1BHemZEVTRfeWV4U3FHbUwxcHJTbFRkSEhmaVI5SVlmSUVmS3Fsakh2YWw3VTUyeWd3UWRZVnJsZDFRLXBKVHF0c2JCMy0tWE04TjE2VDdPZHNFLXkxR184NTlqUDRqN0NHc3A1b2VEZWF5YkJZTFU1Q2l1WVBuTTFodw?oc=5",
+          "summary": "Gas para los vecinos de Vaca Muerta: San Patricio del Chañar invertirá casi $489 millones para conectar a 347 lotes Ambito",
+          "published_at": "2026-06-03T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar - Neuquen Informa",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUt2cXh3WDZfSW9YVlVhYldKYjh4VFJEcEE0TlpMRy04ZkhocW9tQlFZZFc5X01ZcHZrOWJwZFd6X3JPeHdmSWFOUVJxRXVNTTdVUFF2M2ZXNnVSeEpPTzF4b25zWDJTR3ZsYWdtWXZTejZ0VmloaHg3VUVsUjB3eFFrVDEtQ25VRjdGOUYzYVRPYTVZYmFzbE1LeUF0UzI3R3hVb1JRNnZuczgtQmJvQ1d3UFJDRG5oRFFReXozMlpUanF1amgtZHNiOXFnMVNfT3pJb2I3QjhodWdKRlNBTdIB5gFBVV95cUxNMHVuZkxEeWI4WEZVaXItTXJsMlg3VW8wdzV3X1RldmxtbS1kLTZVTllPakFIMGpkOG1qNWNzM2NUOHR3OWg5YmJSVnRqQlRveEVhcW5LOUVUQ2FOYWhaTERKSFlwX2FKNjBmNlRLT0JwZldzX2pLa184LWdqV09fNE5qZWx5b01vZ0lGSkNSS3NLWVg0VGhJemxaamo3dEUyZjF4RnlBNDVIUkFFVDNLZHlDUUlEdkZPeGhXdm5NNmdQZW5oa2E1S2w5dkt4Y0RqaWZpVVIza2VEMDJna2hRZWVuOVBBQQ?oc=5",
+      "summary": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar Neuquen Informa",
+      "source": "Neuquen Informa",
+      "publisher": "Neuquen Informa",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-05-30T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Ambiente y territorio",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "671d977ebc102b58",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "b7e6aa17008c",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Neuquen Informa",
+          "title": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar - Neuquen Informa",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUt2cXh3WDZfSW9YVlVhYldKYjh4VFJEcEE0TlpMRy04ZkhocW9tQlFZZFc5X01ZcHZrOWJwZFd6X3JPeHdmSWFOUVJxRXVNTTdVUFF2M2ZXNnVSeEpPTzF4b25zWDJTR3ZsYWdtWXZTejZ0VmloaHg3VUVsUjB3eFFrVDEtQ25VRjdGOUYzYVRPYTVZYmFzbE1LeUF0UzI3R3hVb1JRNnZuczgtQmJvQ1d3UFJDRG5oRFFReXozMlpUanF1amgtZHNiOXFnMVNfT3pJb2I3QjhodWdKRlNBTdIB5gFBVV95cUxNMHVuZkxEeWI4WEZVaXItTXJsMlg3VW8wdzV3X1RldmxtbS1kLTZVTllPakFIMGpkOG1qNWNzM2NUOHR3OWg5YmJSVnRqQlRveEVhcW5LOUVUQ2FOYWhaTERKSFlwX2FKNjBmNlRLT0JwZldzX2pLa184LWdqV09fNE5qZWx5b01vZ0lGSkNSS3NLWVg0VGhJemxaamo3dEUyZjF4RnlBNDVIUkFFVDNLZHlDUUlEdkZPeGhXdm5NNmdQZW5oa2E1S2w5dkt4Y0RqaWZpVVIza2VEMDJna2hRZWVuOVBBQQ?oc=5",
+          "summary": "Golpe al microtráfico: Millonario secuestro de droga en Añelo y San Patricio del Chañar Neuquen Informa",
+          "published_at": "2026-05-30T07:00:00+00:00"
         }
       ],
       "coverage_level": "single_publication",
@@ -3713,6 +3883,108 @@
           "title": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar - Neuquen Informa",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEdlUFJxSDBWYXRMQjBzeDhnbHI2SzZRaVphVngwR000R0c3eXdMVTMxZ1VZZ1UzSVEwQV84bDdyeDY1YzF0OTlqbS1mckdKYUZzYTdMbnNBaUtMd2lLQ016ZlVteVFzZkctemhjYTVWME85TkNDVXk3Y3ZGUmhzWWxDNGw1cDlPdE5seVdNNGNQMjl3MWJaZTVWdFdhN3dYOHNGZHhTeURrdnBPUUZnb3V1aGRSc2JLWlc0MnhPZmxScHNrWGducUtB0gHPAUFVX3lxTE53STkzVzJrS0ZfMmFERTd0UW5kNGlwSF9WYnZXcm1reGNWWXZlUFNyNFk5eEcyVjduaWRZbktNNTVsVW83N3lxUlZmWkIzY2YyWTI2S1V2UVlOckJ3QmpmZURmWTJ6OGxsS2cyZ2xGNEJjRFUwT1J5S2xnNjVDOE1MQi1jd0lLTUIzQ0J4YXFjbUZhM2VSMkhhUHRra25ZSXFkcktKeEN4R0dHYmo0eXBvY2ZBVUtKTmJGXzZyVkkxSzhjOGdVZkY0NHhJRU8tRQ?oc=5",
           "summary": "“El Chical” se suma a la oferta vitivinícola de San Patricio del Chañar Neuquen Informa",
+          "published_at": "2026-04-03T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Copa Provincial: San Patricio del Chañar, nuevamente campeón - Lmneuquen.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMU5WMnBSbEc4b2diamQ5ZlNMQVdoc0VPa3ZtTVd4ZFExdGJnazZRWVhEQUUtRE5zUW9renF5WmUtbEJtcE15THV2UEp5NGZpWldsWHE3VDNLV0hiMWxzTVdkcE16S3NFMGR5WjN6U2ZUeXd0eWxXeXNuLUdtNzZTazluWWxPbEltdnMzZ1VYTGttY1pJckJKcVhDaDFvLTRvb3ZRVdIBqgFBVV95cUxNdEV3a0xmcExBQXoxcWp5eVhJN1RDNWJzQUdZWDZZVHRaU1pQUWhXNldYdzhERV9LVXE1b1BxSUtfVkZiMDNaRnFTWEplbkdiZkhSMG5BeGNQNVRmQzhyYW16b21KblFmYVdIcFQ3eXFia25ybE5KZWloU184OGJmeXBra3ZHWHN2YUVfVlh0TmxleEtuSjkzSDJYVW94b0FmT3IwUC11STFPdw?oc=5",
+      "summary": "Copa Provincial: San Patricio del Chañar, nuevamente campeón Lmneuquen.com",
+      "source": "Lmneuquen.com",
+      "publisher": "Lmneuquen.com",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-04-03T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Actualidad local",
+      "relevance": 90,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "1d9fad8e3cf658e3",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "34cadaf04dd4",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Lmneuquen.com",
+          "title": "Copa Provincial: San Patricio del Chañar, nuevamente campeón - Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMU5WMnBSbEc4b2diamQ5ZlNMQVdoc0VPa3ZtTVd4ZFExdGJnazZRWVhEQUUtRE5zUW9renF5WmUtbEJtcE15THV2UEp5NGZpWldsWHE3VDNLV0hiMWxzTVdkcE16S3NFMGR5WjN6U2ZUeXd0eWxXeXNuLUdtNzZTazluWWxPbEltdnMzZ1VYTGttY1pJckJKcVhDaDFvLTRvb3ZRVdIBqgFBVV95cUxNdEV3a0xmcExBQXoxcWp5eVhJN1RDNWJzQUdZWDZZVHRaU1pQUWhXNldYdzhERV9LVXE1b1BxSUtfVkZiMDNaRnFTWEplbkdiZkhSMG5BeGNQNVRmQzhyYW16b21KblFmYVdIcFQ3eXFia25ybE5KZWloU184OGJmeXBra3ZHWHN2YUVfVlh0TmxleEtuSjkzSDJYVW94b0FmT3IwUC11STFPdw?oc=5",
+          "summary": "Copa Provincial: San Patricio del Chañar, nuevamente campeón Lmneuquen.com",
+          "published_at": "2026-04-03T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Copa Provincial Lifune: Confluencia y San Patricio del Chañar gritaron campeón en Zapala - Diario Río Negro",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHZsTGFoUTNwd1k0WXFsVm9ueExCeFJtbEg2Q0VIcTM5X21pSUtjdG5XQUtvcVZMdE43ODAwQ3lTTTIweU53SXhNRVpwZ0lYS2ZIZkVZUUwwUGM0M2VoRG9Wak9sak1Gd1k1QmFjSUFjR29PNVVFcWJoN1FVcmlOV0tZWUU2d1hfSXlsV09lMnUwVHVldU55OW5kQUI5elpBZEhXSEY1ZGc5QWd4aFB3WGFkX2RTVTJWcUxQTnpkUGt6TTFVdkVzNDhNaXhvTk5TYlBUYmRuVXNnZ9IB4gFBVV95cUxNM2s2M0ljVVc2eWlIRVM3NjA3cHBjNC0wdXFWcDEteDZCOVdycjZxRWFzUTVvSG5mZEx5OXBfT0lBajc3SEpKSm02NGhkSG9MRFAwbmNLMDE0ZlJBMHJtcWxSM21YdFpRN1gzejMtbW83MDV5SWtzZzFZWk5aa3VMZ1BtOFlWQkRRUTllX2ZCbVp0R2pPdGF2ZlY0YmZrZHBpdEdUb1dTTGYxeHVIbTN0SmlnZGoxdC13czgwTm1XalYwN2RkOENrWFZHNHl4M3pzQS1yMUxETEtEQllneXpOSXF3?oc=5",
+      "summary": "Copa Provincial Lifune: Confluencia y San Patricio del Chañar gritaron campeón en Zapala Diario Río Negro",
+      "source": "Diario Río Negro",
+      "publisher": "Diario Río Negro",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-04-03T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Ambiente y territorio",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "bfba959972cbc55d",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "8a2c4982e244",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Diario Río Negro",
+          "title": "Copa Provincial Lifune: Confluencia y San Patricio del Chañar gritaron campeón en Zapala - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHZsTGFoUTNwd1k0WXFsVm9ueExCeFJtbEg2Q0VIcTM5X21pSUtjdG5XQUtvcVZMdE43ODAwQ3lTTTIweU53SXhNRVpwZ0lYS2ZIZkVZUUwwUGM0M2VoRG9Wak9sak1Gd1k1QmFjSUFjR29PNVVFcWJoN1FVcmlOV0tZWUU2d1hfSXlsV09lMnUwVHVldU55OW5kQUI5elpBZEhXSEY1ZGc5QWd4aFB3WGFkX2RTVTJWcUxQTnpkUGt6TTFVdkVzNDhNaXhvTk5TYlBUYmRuVXNnZ9IB4gFBVV95cUxNM2s2M0ljVVc2eWlIRVM3NjA3cHBjNC0wdXFWcDEteDZCOVdycjZxRWFzUTVvSG5mZEx5OXBfT0lBajc3SEpKSm02NGhkSG9MRFAwbmNLMDE0ZlJBMHJtcWxSM21YdFpRN1gzejMtbW83MDV5SWtzZzFZWk5aa3VMZ1BtOFlWQkRRUTllX2ZCbVp0R2pPdGF2ZlY0YmZrZHBpdEdUb1dTTGYxeHVIbTN0SmlnZGoxdC13czgwTm1XalYwN2RkOENrWFZHNHl4M3pzQS1yMUxETEtEQllneXpOSXF3?oc=5",
+          "summary": "Copa Provincial Lifune: Confluencia y San Patricio del Chañar gritaron campeón en Zapala Diario Río Negro",
+          "published_at": "2026-04-03T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "San Patricio del Chañar venció 1-0 a Maronese en Zapala y es bicampeón Copa Provincial 2026 - MejorInformado.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFk1dWVQY3ZBV1lOcmZ2MjczUXBObV9MbFhkN1J3ZUFmcERGbG1BZW94VkNzUzhhRnZSVnk3WWdCeW9vZWpTM2VSTEJZN2hzY2dEN0xXcjhmR2llZU5vS3JIelREMG9iaUtEbDFiS1ZPV2JPak9Sakc3OFotcEJOMl9QTE94eC1YMmM4clBGWkZfLU9QZ1pmMWphVVRxWEZBaEVnU2FMYXRURWxuSjl3OU84N3BUX1FjR1dCRWZrdmhnYTFoNXpB0gHHAUFVX3lxTE5UWTV1ZVBjdkFXWU5yZnYyNzNRcE5tX0xsWGQ3UndlQWZwREZsbUFlb3hWQ3NTOGFGdlJWeTdZZ0J5b29lalMzZVJMQlk3aHNjZ0Q3TFdyOGZHaWVlTm9Lckh6VEQwb2JpS0RsMWJLVk9XYk9qT1JqRzc4Wi1wQk4yX1BMT3h4LVgyYzhyUEZaRl8tT1BnWmYxamFVVHFYRkFoRWdTYUxhdFRFbG5KOXc5Tzg3cFRfUWNHV0JFZmt2aGdhMWg1ekE?oc=5",
+      "summary": "San Patricio del Chañar venció 1-0 a Maronese en Zapala y es bicampeón Copa Provincial 2026 MejorInformado.com",
+      "source": "MejorInformado.com",
+      "publisher": "MejorInformado.com",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-04-03T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Actualidad local",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "110089028c22a4cb",
+      "discovered_at": "2026-12-29T16:06:18.461114+00:00",
+      "freshness": "archivo",
+      "coverage_id": "0760bc982db5",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "MejorInformado.com",
+          "title": "San Patricio del Chañar venció 1-0 a Maronese en Zapala y es bicampeón Copa Provincial 2026 - MejorInformado.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFk1dWVQY3ZBV1lOcmZ2MjczUXBObV9MbFhkN1J3ZUFmcERGbG1BZW94VkNzUzhhRnZSVnk3WWdCeW9vZWpTM2VSTEJZN2hzY2dEN0xXcjhmR2llZU5vS3JIelREMG9iaUtEbDFiS1ZPV2JPak9Sakc3OFotcEJOMl9QTE94eC1YMmM4clBGWkZfLU9QZ1pmMWphVVRxWEZBaEVnU2FMYXRURWxuSjl3OU84N3BUX1FjR1dCRWZrdmhnYTFoNXpB0gHHAUFVX3lxTE5UWTV1ZVBjdkFXWU5yZnYyNzNRcE5tX0xsWGQ3UndlQWZwREZsbUFlb3hWQ3NTOGFGdlJWeTdZZ0J5b29lalMzZVJMQlk3aHNjZ0Q3TFdyOGZHaWVlTm9Lckh6VEQwb2JpS0RsMWJLVk9XYk9qT1JqRzc4Wi1wQk4yX1BMT3h4LVgyYzhyUEZaRl8tT1BnWmYxamFVVHFYRkFoRWdTYUxhdFRFbG5KOXc5Tzg3cFRfUWNHV0JFZmt2aGdhMWg1ekE?oc=5",
+          "summary": "San Patricio del Chañar venció 1-0 a Maronese en Zapala y es bicampeón Copa Provincial 2026 MejorInformado.com",
           "published_at": "2026-04-03T07:00:00+00:00"
         }
       ],
