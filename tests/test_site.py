@@ -27,6 +27,12 @@ class SiteTests(unittest.TestCase):
         for asset in ["./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
             self.assertIn(asset, page)
 
+    def test_page_has_no_duplicate_html_ids(self):
+        import re
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        ids = re.findall(r'\\bid="([^"]+)"', page)
+        self.assertEqual(len(ids), len(set(ids)))
+
     def test_daily_newspaper_sections_are_present(self):
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
         for section in ['id="clima"', 'id="radar"', 'id="agenda"', 'id="actualidad"', 'id="servicios"', 'id="fuentes"']:
