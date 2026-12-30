@@ -83,6 +83,9 @@ const sourceCards = sources.map(source =>
   '</p><a href="' + esc(safeUrl(source.url)) + '" target="_blank" rel="noopener noreferrer">VISITAR FUENTE ↗</a></article>'
 ).join("") || '<div class="source-empty">El directorio se irá completando con fuentes identificadas.</div>';
 
+const localDateParts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Argentina/Buenos_Aires", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+const localToday = ["year", "month", "day"].map(type => localDateParts.find(part => part.type === type)?.value || "").join("-");
+
 const replacements = {
   "<!--ET_PRERENDER_LATEST-->": ticker,
   "<!--ET_PRERENDER_LEAD-->": lead,
@@ -93,11 +96,14 @@ const replacements = {
   "<!--ET_PRERENDER_TOTAL_SOURCES-->": String(sources.length),
   "<!--ET_PRERENDER_DIRECTORY_COUNT-->": String(sources.length),
   "<!--ET_PRERENDER_LATEST_DATE-->": latest ? esc(new Intl.DateTimeFormat("es-AR", { day: "2-digit", month: "short" }).format(new Date(latest.date + "T12:00:00")).toLocaleUpperCase("es-AR")) : "—",
-  "<!--ET_PRERENDER_EDITION_DATE-->": "EDICIÓN · " + esc(formatDate(new Date().toISOString().slice(0, 10)).toLocaleUpperCase("es-AR")),
+  "<!--ET_PRERENDER_EDITION_DATE-->": "EDICIÓN · " + esc(formatDate(localToday).toLocaleUpperCase("es-AR")),
   "<!--ET_PRERENDER_RESULTS_COUNT-->": news.length + (news.length === 1 ? " resultado" : " resultados")
 };
 
 let output = html;
-for (const [marker, value] of Object.entries(replacements)) output = output.replace(marker, value);
+for (const [marker, value] of Object.entries(replacements)) {
+  if (!output.includes(marker)) throw new Error("Falta el marcador de portada: " + marker);
+  output = output.replace(marker, value);
+}
 await writeFile("index.html", output, "utf8");
 console.log("[EN TERRITORIO] Pre-render: " + news.length + " coberturas y " + sources.length + " fuentes incorporadas al HTML.");
