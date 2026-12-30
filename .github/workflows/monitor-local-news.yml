@@ -1,7 +1,5 @@
 name: Monitoreo autónomo de EN TERRITORIO
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
@@ -27,7 +25,7 @@ jobs:
       - name: Configurar Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Validar archivo editorial y fuentes
         run: node scripts/validate-news.mjs
       - name: Comprobar sintaxis
@@ -36,7 +34,7 @@ jobs:
           node --check scripts/collect-inbox.mjs
       - name: Instalar resolvedor de enlaces de Google News
         run: npm install --no-save --no-package-lock @webcrawlerapi/google-news-url-resolver@0.1.0
-      - name: Buscar, verificar enlaces y publicar coincidencias locales
+      - name: Detectar coincidencias territoriales y enlazar las fuentes originales
         run: node scripts/collect-inbox.mjs
       - name: Guardar edición automática
         run: |
