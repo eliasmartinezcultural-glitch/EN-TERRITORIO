@@ -8,7 +8,8 @@
 5. **Resolver el origen:** el enlace debe conducir al dominio del medio identificado; los enlaces agregadores sin resolver se descartan.
 6. **Evitar duplicados:** comparar URL y huella del registro.
 7. **Clasificar:** sugerir una sección por palabras clave. La clasificación automática es orientativa.
-8. **Publicar ficha:** incorporar título, fecha, medio, autoría disponible, localización y enlace original.
+8. **Filtro sensible:** no publicar automáticamente coberturas sobre menores, violencia sexual, suicidio o femicidio; quedan excluidas del proceso automático.
+9. **Publicar ficha:** incorporar título, fecha, medio, autoría disponible, localización y enlace original.
 
 ## Qué significa publicar
 La publicación automática confirma que el registro superó filtros técnicos de fuente, fecha, enlace y coincidencia territorial. **No significa que una persona haya verificado de manera independiente todos los hechos del artículo original.** El sitio debe explicarlo claramente y no usar expresiones como “verificado por la redacción” si no hubo revisión humana.
