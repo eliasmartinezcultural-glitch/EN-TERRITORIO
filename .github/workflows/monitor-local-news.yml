@@ -34,6 +34,8 @@ jobs:
         run: |
           node --check app.js
           node --check scripts/collect-inbox.mjs
+      - name: Instalar resolvedor de enlaces de Google News
+        run: npm install --no-save --no-package-lock @webcrawlerapi/google-news-url-resolver@0.1.0
       - name: Buscar, verificar enlaces y publicar coincidencias locales
         run: node scripts/collect-inbox.mjs
       - name: Guardar edición automática
