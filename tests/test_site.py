@@ -58,6 +58,13 @@ class SiteTests(unittest.TestCase):
         self.assertIn("items", data)
         self.assertEqual(data["retention_days"], 365)
 
+    def test_saved_reading_list_is_exposed(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="saved-toggle"', page)
+        self.assertIn("et_saved_stories", app)
+        self.assertIn("data-save", app)
+
     def test_archive_view_is_exposed(self):
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
         app = (PUBLIC / "app.js").read_text(encoding="utf-8")
