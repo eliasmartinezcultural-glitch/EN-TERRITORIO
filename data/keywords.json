@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "locale": "es-AR",
   "purpose": "Identificar publicaciones que mencionen de forma inequívoca a San Patricio del Chañar o entidades locales confirmadas.",
   "directPhrases": [
@@ -445,6 +445,27 @@
       "campus",
       "educación ambiental",
       "escuela"
+    ],
+    "Región": [
+      "gobierno provincial",
+      "provincia de neuquen",
+      "gobierno nacional",
+      "ley provincial",
+      "ley nacional",
+      "congreso",
+      "vaca muerta",
+      "neuquen capital",
+      "neuquén capital",
+      "añelo",
+      "centenario",
+      "vista alegre",
+      "campo grande",
+      "barda del medio",
+      "rio negro",
+      "cipolletti",
+      "rincon de los sauces",
+      "patagonia",
+      "argentina"
     ]
   }
 }
