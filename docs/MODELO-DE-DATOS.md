@@ -36,3 +36,19 @@ El sitio solo muestra registros publicados que tengan fuente, enlace y vínculo 
   "tags": ["Chañar"]
 }
 ```
+
+
+## Directorio de fuentes: `data/sources.json`
+
+El directorio público solo muestra fuentes con `verified: true` y `status: "active"`. Cada registro debe incluir:
+
+- `id`: identificador único.
+- `name`: nombre oficial del medio, periodista o institución.
+- `type`: categoría (radio, diario, portal, periodista, institución u otra).
+- `url`: sitio o perfil oficial verificable.
+- `status`: `active` o `inactive`.
+- `verified`: booleano. Solo `true` habilita su aparición pública.
+- `coverage`: alcance geográfico o temático conocido.
+- `description`: descripción breve, opcional.
+
+No cargar teléfonos, correos ni personas de contacto sin fuente pública y verificación. No inventar fuentes para completar el directorio.
