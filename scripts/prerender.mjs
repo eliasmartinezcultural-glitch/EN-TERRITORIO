@@ -103,7 +103,37 @@ const replacements = {
 let output = html;
 for (const [marker, value] of Object.entries(replacements)) {
   if (!output.includes(marker)) throw new Error("Falta el marcador de portada: " + marker);
-  output = output.replace(marker, value);
+  output = output.replace(marker, () => value);
 }
 await writeFile("index.html", output, "utf8");
 console.log("[EN TERRITORIO] Pre-render: " + news.length + " coberturas y " + sources.length + " fuentes incorporadas al HTML.");
+
+
+const xmlEsc = value => String(value ?? "").replace(/[&<>"]/g, char => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
+}[char]));
+const feedItems = news.slice(0, 50).map(item => [
+  "    <item>",
+  "      <title>" + xmlEsc(item.title) + "</title>",
+  "      <link>" + xmlEsc(safeUrl(item.sourceUrl)) + "</link>",
+  "      <guid isPermaLink=\"false\">" + xmlEsc(item.id) + "</guid>",
+  "      <pubDate>" + new Date(item.date + "T12:00:00Z").toUTCString() + "</pubDate>",
+  "      <category>" + xmlEsc(item.section) + "</category>",
+  "      <description>" + xmlEsc("Fuente: " + item.sourceName + " · Vínculo local: " + item.localScope) + "</description>",
+  "    </item>"
+].join("\n")).join("\n");
+const feed = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+  "  <channel>",
+  "    <title>EN TERRITORIO · San Patricio del Chañar</title>",
+  "    <link>https://eliasmartinezcultural-glitch.github.io/EN-TERRITORIO/</link>",
+  "    <description>Índice de coberturas periodísticas vinculadas con San Patricio del Chañar. Cada elemento enlaza a su fuente original.</description>",
+  "    <language>es-AR</language>",
+  '    <atom:link href="https://eliasmartinezcultural-glitch.github.io/EN-TERRITORIO/feed.xml" rel="self" type="application/rss+xml" />',
+  "    <lastBuildDate>" + new Date().toUTCString() + "</lastBuildDate>",
+  feedItems,
+  "  </channel>",
+  "</rss>"
+].join("\n") + "\n";
+await writeFile("feed.xml", feed, "utf8");
