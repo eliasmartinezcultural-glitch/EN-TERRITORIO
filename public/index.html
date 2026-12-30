@@ -1,116 +1,75 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#122b3d">
-  <meta name="description" content="EN TERRITORIO: diario digital de San Patricio del Chañar. Noticias, clima, agenda y servicios locales.">
-  <meta property="og:title" content="EN TERRITORIO | Diario local">
-  <meta property="og:description" content="El Chañar al día: noticias, clima, agenda y servicios.">
-  <meta property="og:type" content="website">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20261230">
-  <title>EN TERRITORIO — San Patricio del Chañar</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b3a">
+<meta name="description" content="EN TERRITORIO, diario digital de San Patricio del Chañar. Noticias, comunidad, producción, cultura y servicios.">
+<meta property="og:title" content="EN TERRITORIO | Diario digital">
+<meta property="og:description" content="La actualidad de San Patricio del Chañar y la región.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css?v=20261230-edicion1">
+<title>EN TERRITORIO | Diario digital</title>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Ir al contenido</a>
-  <div class="utility-bar"><span>NEUQUÉN · PATAGONIA ARGENTINA</span><span id="edition-date">EDICIÓN LOCAL</span><span id="connection-state"><i></i> CONECTANDO</span></div>
-  <header class="masthead">
-    <a class="brand" href="./" aria-label="EN TERRITORIO, inicio">
-      <span class="brand-symbol">ET<span>·</span></span>
-      <span class="brand-name">EN TERRITORIO<small>EL DIARIO DIGITAL LOCAL</small></span>
-    </a>
-    <div class="masthead-center"><span>HISTORIAS · COMUNIDAD · TERRITORIO</span><strong>La actualidad empieza acá.</strong></div>
-    <div class="masthead-right"><span class="edition-tag">EDICIÓN</span><strong>CHÁÑAR</strong><small id="updated-at">Actualizando…</small></div>
-  </header>
-  <nav class="main-nav" aria-label="Navegación principal">
-    <a href="#portada">PORTADA</a><a href="#actualidad">NOTICIAS</a><a href="#clima">CLIMA</a><a href="#radar">RADAR</a><a href="#agenda">AGENDA</a><a href="#servicios">SERVICIOS</a><a href="#fuentes">FUENTES</a><a href="#acerca">EL DIARIO</a>
-    <button id="install-button" class="install-button" hidden>INSTALAR <span>＋</span></button>
-  </nav>
-  <main id="contenido">
-    <section class="edition-line"><span class="edition-label">SAN PATRICIO DEL CHAÑAR</span><span class="edition-rule"></span><span class="edition-live"><i></i> EDICIÓN EN ACTUALIZACIÓN</span></section>
-    <section class="lead-area" id="portada">
-      <div class="lead-copy">
-        <div class="kicker"><span class="kicker-line"></span> INFORMACIÓN CON ORIGEN</div>
-        <h1>El Chañar.<br><em>Al día.</em></h1>
-        <p class="lead-intro">La información de nuestra comunidad, reunida en una edición local: actualidad, producción, cultura, servicios y territorio.</p>
-        <div class="lead-meta"><span>UNA MIRADA LOCAL</span><span>·</span><span>NEUQUÉN, ARGENTINA</span></div>
-      </div>
-      <aside class="lead-aside">
-        <div class="aside-index">01 <span>/</span> NUESTRA EDICIÓN</div>
-        <div class="aside-stat"><strong id="news-count">—</strong><span>REFERENCIAS<br>ENCONTRADAS</span></div>
-        <div class="aside-divider"></div>
-        <div class="aside-stat"><strong id="source-count">—</strong><span>CONSULTAS<br>REALIZADAS</span></div>
-        <div class="aside-divider"></div>
-        <div class="aside-stat"><strong id="multi-source-count">—</strong><span>TEMAS EN<br>VARIAS PUBLICACIONES</span></div>
-        <p id="edition-status" class="status-copy">Verificando el estado de las fuentes…</p>
-      </aside>
-    </section>
-    <section class="ticker" aria-label="Estado de actualización"><span class="ticker-label">EN TERRITORIO</span><span id="ticker-text">Reuniendo información de fuentes públicas.</span><span class="ticker-arrow">↗</span></section>
-    <section class="content-section" id="actualidad">
-      <div class="section-top"><div><span class="section-index">02 / ACTUALIDAD</span><h2>En la comunidad</h2></div><p>Referencias locales para seguir lo que pasa cerca.</p></div>
-      <div class="filter-row" role="group" aria-label="Filtrar por tema">
-        <button class="filter active" data-filter="Todas">Todo</button>
-        <button class="filter" data-filter="Comunidad">Comunidad</button>
-        <button class="filter" data-filter="Economía y producción">Producción</button>
-        <button class="filter" data-filter="Política y gestión">Gestión</button>
-        <button class="filter" data-filter="Deportes">Deportes</button>
-        <button class="filter" data-filter="Cultura y agenda">Cultura</button>
-        <button class="filter" data-filter="Seguridad y tránsito">Tránsito</button>
-        <button class="filter" data-filter="Ambiente y territorio">Ambiente</button>
-      </div>
-      <div class="search-row"><label for="search">⌕</label><input id="search" type="search" placeholder="Buscar noticias, temas o fuentes… (tecla /)" autocomplete="off"><button id="clear-search" type="button" aria-label="Limpiar búsqueda y filtros">LIMPIAR</button><label class="sort-label" for="sort-news">ORDENAR</label><select id="sort-news" aria-label="Ordenar noticias"><option value="recent">Más recientes</option><option value="oldest">Más antiguas</option><option value="coverage">Más replicadas</option><option value="source">Por medio</option></select><span id="result-count">—</span></div><div class="edition-actions"><span id="view-label">ÚLTIMAS REFERENCIAS</span><div class="edition-tools"><button id="saved-toggle" type="button">GUARDADAS (0)</button><button id="archive-toggle" type="button">VER ARCHIVO HISTÓRICO ↗</button></div></div>
-      <div id="featured-slot"></div>
-      <div id="news-grid" class="news-grid" aria-live="polite"><div class="loading"><span class="loader"></span><p>Consultando fuentes informativas…</p></div></div><div class="load-more-wrap"><button id="load-more" type="button" hidden>VER MÁS REFERENCIAS ↓</button><span id="pagination-status" aria-live="polite"></span></div>
-      <div class="archive-note"><span>FIN DE LA EDICIÓN DISPONIBLE</span><span>La información se actualiza automáticamente cuando las fuentes responden.</span></div>
-    </section>
-    <section class="daily-section" id="clima">
-      <div class="section-top"><div><span class="section-index">03 / SERVICIO DIARIO</span><h2>El tiempo en el Chañar</h2></div><p>Pronóstico local actualizado automáticamente. Datos meteorológicos de Open-Meteo.</p></div>
-      <div class="daily-grid">
-        <article class="weather-card" aria-live="polite">
-          <div class="weather-head"><div><span class="weather-eyebrow">PRONÓSTICO LOCAL</span><h3>San Patricio del Chañar</h3><p id="weather-updated">Consultando condiciones…</p></div><span class="weather-symbol" id="weather-symbol">☀</span></div>
-          <div class="weather-now"><strong id="weather-temp">—°</strong><div><b id="weather-description">Cargando clima</b><span id="weather-feels">Sensación térmica —</span></div></div>
-          <div class="weather-stats"><div><span>HUMEDAD</span><b id="weather-humidity">—</b></div><div><span>VIENTO</span><b id="weather-wind">—</b></div><div><span>LLUVIA HOY</span><b id="weather-rain">—</b></div><div><span>UV MÁXIMO</span><b id="weather-uv">—</b></div><div><span>AMANECER</span><b id="weather-sunrise">—</b></div><div><span>ATARDECER</span><b id="weather-sunset">—</b></div></div>
-          <div class="forecast-strip" id="weather-forecast"><span>Preparando pronóstico extendido…</span></div>
-          <div class="weather-foot"><span id="weather-source">Datos meteorológicos: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span><span>Pronóstico orientativo · no reemplaza alertas oficiales</span></div>
-        </article>
-        <aside class="daily-side">
-          <div class="date-card"><span>HOY EN EL TERRITORIO</span><strong id="today-date">—</strong><small id="today-weekday">Actualización diaria</small></div>
-          <div class="daily-note"><span class="daily-note-mark">ET / 02</span><h3>Un dato para organizar el día</h3><p>Consultá el pronóstico antes de salir y verificá siempre las alertas oficiales cuando haya condiciones meteorológicas adversas.</p><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener noreferrer">ALERTAS DEL SERVICIO METEOROLÓGICO ↗</a></div>
-        </aside>
-      </div>
-    </section>
-    <section class="radar-section" id="radar">
-      <div class="section-top"><div><span class="section-index">04 / RADAR LOCAL</span><h2>Los temas que se mueven</h2></div><p>Lectura automática de la circulación informativa detectada en las publicaciones.</p></div>
-      <div id="topic-radar" class="topic-radar"><div class="radar-empty">Esperando la próxima edición de noticias.</div></div>
-    </section>
-    <section class="agenda-section" id="agenda">
-      <div class="section-top"><div><span class="section-index">05 / AGENDA Y ACTIVIDAD</span><h2>Qué pasa en la comunidad</h2></div><p>Actividades, encuentros y convocatorias detectadas en las fuentes públicas.</p></div>
-      <div id="agenda-list" class="agenda-list"><div class="radar-empty">Buscando novedades de cultura, deportes y comunidad…</div></div>
-    </section>
-    <section class="service-section" id="servicios"><div class="section-top"><div><span class="section-index">06 / GUÍA LOCAL</span><h2>Información útil</h2></div><p>Accesos directos a información pública del municipio y del territorio.</p></div><div class="service-grid"><a class="service-card" href="https://sanpatricio.gob.ar/" target="_blank" rel="noopener noreferrer"><span>01 / MUNICIPIO</span><strong>Municipalidad</strong><small>Información y canales institucionales ↗</small></a><a class="service-card" href="https://sanpatricio.gob.ar/llegar" target="_blank" rel="noopener noreferrer"><span>02 / UBICACIÓN</span><strong>Cómo llegar</strong><small>Accesos y ubicación de la localidad ↗</small></a><a class="service-card" href="https://sanpatricio.gob.ar/nuestra" target="_blank" rel="noopener noreferrer"><span>03 / CIUDAD</span><strong>Conocé el Chañar</strong><small>Espacios, lugares y referencias locales ↗</small></a><a class="service-card" href="https://www.smn.gob.ar/" target="_blank" rel="noopener noreferrer"><span>04 / METEOROLOGÍA</span><strong>Servicio Meteorológico</strong><small>Información y alertas oficiales ↗</small></a><a class="service-card" href="https://w2.dpvneuquen.gov.ar/estadorutas.php" target="_blank" rel="noopener noreferrer"><span>05 / MOVILIDAD</span><strong>Estado de rutas</strong><small>Parte diario de Vialidad Provincial ↗</small></a></div><p class="service-disclaimer">Los enlaces conducen a sitios externos. EN TERRITORIO no administra esos servicios ni garantiza sus horarios o disponibilidad.</p></section>
-    <section class="source-section" id="fuentes">
-      <div class="section-top"><div><span class="section-index">07 / TRANSPARENCIA</span><h2>Detrás de la información</h2></div><p>Un sistema que busca, organiza y conserva la procedencia.</p></div>
-      <div class="source-panel">
-        <div class="source-panel-intro"><span class="source-orbit">ET</span><div><strong>Monitor de fuentes</strong><p>Estado de las consultas realizadas durante la última actualización.</p></div></div>
-        <div id="source-health" class="source-health"><span>Esperando datos del sistema…</span></div>
-      </div>
-      <p class="editorial-note"><strong>Una aclaración importante.</strong> Esta plataforma reúne referencias encontradas automáticamente en fuentes públicas. La inclusión de un enlace no implica verificación periodística independiente ni reemplaza la lectura de la publicación original.</p>
-    </section>
-    <section class="about-section" id="acerca">
-      <span class="section-index">08 / EL PROYECTO</span>
-      <div class="about-grid"><h2>Contar el territorio.<br><em>Conectar sus voces.</em></h2><div><p>EN TERRITORIO nace con una prioridad: acercar la información de San Patricio del Chañar en un formato claro, accesible y abierto.</p><p>El sistema está diseñado para crecer por etapas, sumando fuentes y nuevas coberturas sin perder el foco local.</p><span class="about-signature">EN TERRITORIO <i>·</i> EDICIÓN CHÁÑAR</span></div></div>
-    </section>
-    
-    
-    
-    
-    
-    
-    
-  </main>
-  <footer><div class="footer-top"><span class="footer-mark">ET<span>·</span></span><div><strong>EN TERRITORIO</strong><small>INFORMACIÓN LOCAL · NEUQUÉN</small></div><a href="#contenido">VOLVER ARRIBA ↑</a></div><div class="footer-bottom"><span>San Patricio del Chañar, Neuquén, Argentina.</span><span>Información con origen. Territorio con voz.</span></div></footer>
-  <script src="./app.js"></script>
-</body>
-</html>
+<a class="skip-link" href="#contenido">Ir al contenido</a>
+<div class="topline"><div class="topline-inner"><span>NEUQUÉN · PATAGONIA ARGENTINA</span><span id="edition-date">EDICIÓN DIGITAL</span><span id="connection-state"><i></i> CONECTANDO</span></div></div>
+<header class="masthead">
+<div class="masthead-inner">
+<a class="brand" href="./" aria-label="EN TERRITORIO, portada"><span class="brand-monogram">ET</span><span class="brand-wordmark">EN TERRITORIO<small>DIARIO DIGITAL · SAN PATRICIO DEL CHAÑAR</small></span></a>
+<div class="masthead-motto"><span>INFORMACIÓN CON ORIGEN</span><strong>El diario de nuestra tierra.</strong></div>
+<div class="masthead-date"><span>EDICIÓN LOCAL</span><strong>CHÁÑAR</strong><small id="updated-at">Actualizando edición…</small></div>
+</div>
+</header>
+<nav class="main-nav" aria-label="Secciones del diario"><div class="nav-inner">
+<a class="nav-home" href="#portada">PORTADA</a>
+<a href="#actualidad">LOCALES</a><a href="#actualidad">REGIÓN</a>
+<a href="#actualidad" class="filter" data-filter="Política y gestión">POLÍTICA</a>
+<a href="#actualidad" class="filter" data-filter="Economía y producción">ECONOMÍA</a>
+<a href="#actualidad" class="filter" data-filter="Comunidad">SOCIEDAD</a>
+<a href="#actualidad" class="filter" data-filter="Cultura y agenda">CULTURA</a>
+<a href="#actualidad" class="filter" data-filter="Deportes">DEPORTES</a>
+<a href="#actualidad" class="filter" data-filter="Ambiente y territorio">AMBIENTE</a>
+<a href="#servicios">SERVICIOS</a><button id="install-button" hidden>INSTALAR</button>
+</div></nav>
+<main id="contenido" class="page-shell">
+<div class="dateline"><strong>SAN PATRICIO DEL CHAÑAR</strong><span class="dateline-rule"></span><span class="dateline-live"><i></i> EDICIÓN EN ACTUALIZACIÓN</span></div>
+<section class="frontpage" id="portada" aria-label="Portada del diario">
+<div class="frontpage-heading"><div><span class="eyebrow">LA INFORMACIÓN DE CERCA</span><h1>El Chañar <em>en primera plana.</em></h1></div><p>Noticias, historias y acontecimientos de nuestra comunidad y la región.</p></div>
+<div class="frontpage-stats"><div><strong id="news-count">—</strong><span>REFERENCIAS EN LA EDICIÓN</span></div><div><strong id="source-count">—</strong><span>CONSULTAS A FUENTES</span></div><div><strong id="multi-source-count">—</strong><span>TEMAS CON COBERTURA MÚLTIPLE</span></div><p id="edition-status">Verificando el estado de las fuentes…</p></div>
+<div class="edition-ticker"><b>EN TERRITORIO</b><span id="ticker-text">Reuniendo información de fuentes públicas.</span><span aria-hidden="true">↗</span></div>
+</section>
+<section class="news-section" id="actualidad">
+<div class="section-heading"><div><span class="section-number">01 / PRIMERA PLANA</span><h2>Noticias y actualidad</h2></div><p>Una lectura local de los temas que importan.</p></div>
+<div class="news-toolbar"><div class="filter-row" role="group" aria-label="Filtrar noticias"><button class="filter active" data-filter="Todas">Todas</button><button class="filter" data-filter="Comunidad">Comunidad</button><button class="filter" data-filter="Economía y producción">Producción</button><button class="filter" data-filter="Política y gestión">Gestión</button><button class="filter" data-filter="Deportes">Deportes</button><button class="filter" data-filter="Cultura y agenda">Cultura</button><button class="filter" data-filter="Seguridad y tránsito">Tránsito</button><button class="filter" data-filter="Ambiente y territorio">Ambiente</button></div>
+<div class="search-row"><label for="search" aria-label="Buscar">⌕</label><input id="search" type="search" placeholder="Buscar noticias, temas o fuentes…" autocomplete="off"><button id="clear-search" type="button">LIMPIAR</button><label class="sort-label" for="sort-news">ORDEN</label><select id="sort-news" aria-label="Ordenar noticias"><option value="recent">Más recientes</option><option value="oldest">Más antiguas</option><option value="coverage">Más replicadas</option><option value="source">Por medio</option></select></div>
+</div>
+<div class="edition-actions"><span id="view-label">ÚLTIMAS PUBLICACIONES</span><div><span id="result-count">—</span><button id="saved-toggle" type="button">GUARDADAS (0)</button><button id="archive-toggle" type="button">ARCHIVO HISTÓRICO ↗</button></div></div>
+<div id="featured-slot"></div>
+<div id="news-grid" class="news-grid" aria-live="polite"><div class="loading"><span class="loader"></span><p>Consultando fuentes informativas…</p></div></div>
+<div class="load-more-wrap"><button id="load-more" type="button" hidden>VER MÁS NOTICIAS ↓</button><span id="pagination-status" aria-live="polite"></span></div>
+<div class="edition-end"><span>FIN DE LA PRIMERA PLANA</span><span>La información se actualiza cuando las fuentes responden.</span></div>
+</section>
+<section class="service-section weather-section" id="clima"><div class="section-heading"><div><span class="section-number">02 / SERVICIO METEOROLÓGICO</span><h2>El tiempo en el Chañar</h2></div><p>Información para organizar la jornada.</p></div>
+<div class="weather-layout"><article class="weather-card"><div class="weather-head"><div><span class="weather-eyebrow">PRONÓSTICO LOCAL</span><h3>San Patricio del Chañar</h3><p id="weather-updated">Consultando condiciones…</p></div><span class="weather-symbol" id="weather-symbol">☀</span></div>
+<div class="weather-now"><strong id="weather-temp">—°</strong><div><b id="weather-description">Cargando clima</b><span id="weather-feels">Sensación térmica —</span></div></div>
+<div class="weather-stats"><div><span>HUMEDAD</span><b id="weather-humidity">—</b></div><div><span>VIENTO</span><b id="weather-wind">—</b></div><div><span>LLUVIA HOY</span><b id="weather-rain">—</b></div><div><span>UV MÁXIMO</span><b id="weather-uv">—</b></div><div><span>AMANECER</span><b id="weather-sunrise">—</b></div><div><span>ATARDECER</span><b id="weather-sunset">—</b></div></div>
+<div class="forecast-strip" id="weather-forecast"><span>Preparando pronóstico extendido…</span></div><div class="weather-foot"><span id="weather-source">Datos meteorológicos: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span><span>Pronóstico orientativo · consultar alertas oficiales</span></div></article>
+<aside class="weather-sidebar"><div class="today-card"><span>HOY EN EL TERRITORIO</span><strong id="today-date">—</strong><small id="today-weekday">Actualización diaria</small></div><div class="weather-advice"><span>INFORMACIÓN OFICIAL</span><h3>Ante condiciones adversas, consultá las alertas.</h3><p>El pronóstico orienta; los avisos oficiales deben ser la referencia ante fenómenos meteorológicos severos.</p><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener noreferrer">ALERTAS DEL SMN ↗</a></div></aside></div>
+</section>
+<section class="service-section radar-section" id="radar"><div class="section-heading"><div><span class="section-number">03 / EN FOCO</span><h2>Temas en circulación</h2></div><p>Seguimiento de asuntos que aparecen en más de una publicación.</p></div><div id="topic-radar" class="topic-radar"><div class="radar-empty">Esperando la próxima edición.</div></div></section>
+<section class="service-section agenda-section" id="agenda"><div class="section-heading"><div><span class="section-number">04 / AGENDA</span><h2>Qué pasa en la comunidad</h2></div><p>Actividades, encuentros y convocatorias publicadas.</p></div><div id="agenda-list" class="agenda-list"><div class="radar-empty">Buscando novedades de cultura, deportes y comunidad…</div></div></section>
+<section class="service-section" id="servicios"><div class="section-heading"><div><span class="section-number">05 / INFORMACIÓN PRÁCTICA</span><h2>Guía de servicios</h2></div><p>Enlaces útiles para la vida cotidiana en el territorio.</p></div><div class="service-grid">
+<a class="service-card" href="https://sanpatricio.gob.ar/" target="_blank" rel="noopener noreferrer"><span>01 / MUNICIPIO</span><strong>Municipalidad</strong><small>Información y canales institucionales ↗</small></a>
+<a class="service-card" href="https://sanpatricio.gob.ar/llegar" target="_blank" rel="noopener noreferrer"><span>02 / UBICACIÓN</span><strong>Cómo llegar</strong><small>Accesos y ubicación ↗</small></a>
+<a class="service-card" href="https://sanpatricio.gob.ar/nuestra" target="_blank" rel="noopener noreferrer"><span>03 / LOCALIDAD</span><strong>Conocé el Chañar</strong><small>Información de la localidad ↗</small></a>
+<a class="service-card" href="https://www.smn.gob.ar/" target="_blank" rel="noopener noreferrer"><span>04 / CLIMA</span><strong>Servicio Meteorológico</strong><small>Pronóstico y alertas oficiales ↗</small></a>
+<a class="service-card" href="https://w2.dpvneuquen.gov.ar/estadorutas.php" target="_blank" rel="noopener noreferrer"><span>05 / RUTAS</span><strong>Estado de rutas</strong><small>Vialidad Provincial ↗</small></a></div><p class="service-disclaimer">Los enlaces conducen a sitios externos. EN TERRITORIO no administra esos servicios ni garantiza su disponibilidad.</p></section>
+<section class="service-section sources-section" id="fuentes"><div class="section-heading"><div><span class="section-number">06 / TRANSPARENCIA</span><h2>Fuentes y metodología</h2></div><p>De dónde viene la información y qué significa.</p></div><div class="source-panel"><div class="source-panel-intro"><span class="source-orbit">ET</span><div><strong>Monitor de fuentes</strong><p>Estado de las consultas realizadas durante la última actualización.</p></div></div><div id="source-health" class="source-health"><span>Esperando datos del sistema…</span></div></div><p class="editorial-note"><strong>Cómo leer esta edición.</strong> La plataforma reúne referencias encontradas automáticamente en fuentes públicas. La inclusión de un enlace no implica verificación periodística independiente. Cuando un tema aparece en varios medios, se informa su circulación, no se presenta como confirmación independiente.</p></section>
+<section class="about-section" id="acerca"><span class="section-number">07 / EL DIARIO</span><div class="about-layout"><h2>Un diario para mirar<br><em>lo que pasa cerca.</em></h2><div><p>EN TERRITORIO busca acercar la información de San Patricio del Chañar y la región en un formato claro, accesible y abierto.</p><p>Una edición local que conecta historias, personas y territorio, con atención al origen de cada publicación.</p><strong class="about-credit">EN TERRITORIO <i>·</i> UN DESARROLLO DE OCARINA PRODUCCIONES</strong></div></div></section>
+</main>
+<footer class="site-footer"><div class="footer-main"><div class="footer-brand"><span>ET</span><div><strong>EN TERRITORIO</strong><small>DIARIO DIGITAL · SAN PATRICIO DEL CHAÑAR</small></div></div><a href="#portada">VOLVER A PORTADA ↑</a></div><div class="footer-bottom"><span>San Patricio del Chañar · Neuquén · Argentina</span><span>Historias, personas y territorio.</span></div></footer>
+<script src="./app.js"></script>
+</body></html>

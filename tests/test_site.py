@@ -24,7 +24,7 @@ class SiteTests(unittest.TestCase):
 
     def test_page_references_local_assets(self):
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
-        for asset in ["./style/style.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
+        for asset in ["./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
             self.assertIn(asset, page)
 
     def test_page_has_no_duplicate_html_ids(self):
