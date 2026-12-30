@@ -257,3 +257,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #b76d
 .save-story{display:inline-flex;margin:4px 0 10px}
 .save-story.is-saved{background:#f4eee7;border-color:#b76d4a;color:#875137}
 @media(max-width:600px){.edition-tools{gap:6px}.edition-tools button{font-size:7px;padding:8px}}
+
+
+/* Acciones rápidas y distribución de referencias */
+#clear-search,.share-story{border:1px solid var(--line);background:transparent;color:var(--navy);padding:9px 11px;font:inherit;font-size:8px;font-weight:700;letter-spacing:.6px;cursor:pointer}
+#clear-search:hover,.share-story:hover{border-color:var(--rust);color:var(--rust)}
+.share-story{display:inline-flex;margin:4px 6px 10px 0}
+@media(max-width:600px){#clear-search{font-size:7px;padding:8px}.share-story{font-size:7px}}

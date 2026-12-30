@@ -65,6 +65,18 @@ class SiteTests(unittest.TestCase):
         self.assertIn("et_saved_stories", app)
         self.assertIn("data-save", app)
 
+    def test_search_reset_and_keyboard_shortcut_are_exposed(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="clear-search"', page)
+        self.assertIn("event.key==='/'", app)
+        self.assertIn("event.key==='Escape'", app)
+
+    def test_story_sharing_is_exposed(self):
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn("function shareStory", app)
+        self.assertIn("data-share", app)
+
     def test_archive_view_is_exposed(self):
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
         app = (PUBLIC / "app.js").read_text(encoding="utf-8")
