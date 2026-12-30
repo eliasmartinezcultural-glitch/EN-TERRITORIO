@@ -6,7 +6,8 @@
     "coverage": "San Patricio del Chañar, Añelo y área de influencia de Vaca Muerta",
     "description": "Medio con base declarada en San Patricio del Chañar y secciones de sociedad, policiales, política, economía y deportes.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "chanar-digital"
   },
   {
     "name": "LM Neuquén",
@@ -15,7 +16,8 @@
     "coverage": "Noticias etiquetadas sobre San Patricio del Chañar",
     "description": "Sección temática para localizar coberturas de la localidad dentro del diario provincial.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "lm-neuquen"
   },
   {
     "name": "NoticiasNQN",
@@ -24,7 +26,8 @@
     "coverage": "Publicaciones etiquetadas San Patricio del Chañar",
     "description": "Archivo temático de noticias vinculadas con la localidad.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "noticiasnqn"
   },
   {
     "name": "ADN Sur",
@@ -33,7 +36,8 @@
     "coverage": "Coberturas etiquetadas San Patricio del Chañar",
     "description": "Cobertura regional con publicaciones relacionadas con la localidad.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "adn-sur"
   },
   {
     "name": "Municipalidad de San Patricio del Chañar",
@@ -42,7 +46,8 @@
     "coverage": "Información oficial municipal, servicios, agenda y comunicados",
     "description": "Fuente primaria institucional. Sus publicaciones deben identificarse como información oficial y no como cobertura periodística independiente.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "municipalidad-chanar"
   },
   {
     "name": "Policía del Neuquén",
@@ -51,7 +56,8 @@
     "coverage": "Comunicados y partes oficiales de seguridad",
     "description": "Fuente primaria para comunicados policiales. Los datos deben atribuirse y contextualizarse; no sustituyen la confirmación judicial.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "policia-neuquen"
   },
   {
     "name": "Radio UNCo CALF",
@@ -60,6 +66,7 @@
     "coverage": "Entrevistas y coberturas periodísticas de interés regional y local",
     "description": "Medio universitario con entrevistas y publicaciones sobre asuntos de San Patricio del Chañar.",
     "verified": true,
-    "status": "active"
+    "status": "active",
+    "id": "radio-unco-calf"
   }
 ]
