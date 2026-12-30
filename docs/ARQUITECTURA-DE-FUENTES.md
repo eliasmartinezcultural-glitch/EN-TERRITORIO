@@ -6,7 +6,7 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 ## Capas operativas
 1. **Directorio — data/sources.json:** identifica fuentes habilitadas. `verified=true` confirma la identidad y URL de la fuente; no certifica la veracidad de cada publicación.
 2. **Monitoreo — data/monitoring.json:** define consultas de descubrimiento mediante Google News RSS. El workflow se ejecuta cada hora y también puede iniciarse manualmente.
-3. **Detección territorial:** se exige una frase directa de la localidad o una entidad local reconocida en el título. Los términos amplios, la mención aislada de Neuquén, Vaca Muerta, Añelo o Chañar no bastan.
+3. **Detección territorial:** se exige una frase directa de la localidad o una entidad local reconocida en el título o extracto RSS. Los términos amplios, la mención aislada de Neuquén, Vaca Muerta, Añelo o Chañar no bastan.
 4. **Resolución del enlace:** se intenta obtener la URL del medio original. Si el enlace no se resuelve en el dominio esperado, se descarta.
 5. **Clasificación:** el algoritmo sugiere una sección a partir del título. Puede equivocarse y no reemplaza el criterio periodístico.
 6. **Publicación automática:** las coincidencias que superan los filtros técnicos se incorporan a data/news.json. La etiqueta automática indica detección algorítmica, no verificación humana independiente.
