@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "edition": "San Patricio del Chañar",
-  "updated_at": "2026-12-30T15:04:30.135813+00:00",
+  "updated_at": "2026-12-30T16:37:38.803808+00:00",
   "retention_days": 365,
-  "count": 162,
+  "count": 163,
   "items": [
     {
       "title": "San Patricio del Chañar: imputaron a un motociclista por un choque en contramano y fuga en Navidad - Alerta Digital",
@@ -806,7 +806,7 @@
       "discovered_at": "2026-12-29T13:32:51.309005+00:00",
       "freshness": "archivo",
       "coverage_id": "1e6daa221bbd",
-      "coverage_count": 1,
+      "coverage_count": 2,
       "coverage_sources": [
         {
           "source": "Lmneuquen.com",
@@ -814,10 +814,58 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5",
           "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar Lmneuquen.com",
           "published_at": "2026-12-02T08:00:00+00:00"
+        },
+        {
+          "source": "www.examedia.com.ar",
+          "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hbVJzSHlHTlZoZ09FMXA4S0hXRzM5TERHUUIwMXhTMVpzS3VBN3FwX3EydV9UOExOR1kxWGxMaGcwUnN5a3FDTjFCcjhQcHl5dGxUVGJtcXdKUE9mcWc?oc=5",
+          "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar www.examedia.com.ar",
+          "published_at": "2026-12-02T08:00:00+00:00"
         }
       ],
-      "coverage_level": "single_publication",
-      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
+    },
+    {
+      "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - www.examedia.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hbVJzSHlHTlZoZ09FMXA4S0hXRzM5TERHUUIwMXhTMVpzS3VBN3FwX3EydV9UOExOR1kxWGxMaGcwUnN5a3FDTjFCcjhQcHl5dGxUVGJtcXdKUE9mcWc?oc=5",
+      "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar www.examedia.com.ar",
+      "source": "www.examedia.com.ar",
+      "publisher": "www.examedia.com.ar",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Política y gestión",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "3240fca9cb1c9b9e",
+      "discovered_at": "2026-12-30T16:37:38.803808+00:00",
+      "freshness": "archivo",
+      "coverage_id": "1e6daa221bbd",
+      "coverage_count": 2,
+      "coverage_sources": [
+        {
+          "source": "Lmneuquen.com",
+          "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - Lmneuquen.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlxWFBqckFSdW5hUGZ3am5mZGc3TEhXOTRvbUxXcVE5bXZfc0RHdTJVTkxoWU9ZSGVTVXhBYTdXZzBVUi1mZnk0MGI3U3NEWGF2ZzVPWjhLelA0Rkd0OWZNcjJURkl4bUJIc3ItU0NRbWVpNHd4NUVZWkp4aDVDVFFVaUlDSmQyVFRBN1JpbzBMN0xvcUJ4dWYxeUwyMml5T1NId09zdko1R1lfWnlnSlI2aERlX0kwQ09HaNIBwgFBVV95cUxQb0F4U0VZV0U2ZG9lUGJzNkREazBZUElLN3UtZlVGTk9OQVFQcmpRME5aLVRUV3VZQnFFMnZnS215VnZkbEVsWHE5MTFHZXVrUGRFZlVhSFNrOE1LclRmdlBsbl9zc2FpRkNlV3k3SUE1WkF2RThCZ3Fzclptc1FDNk4tSVVCVVJoTkxnTnMtVFl0VGJ5X1FOZzZHM2RUYlI1ZmswOTJEMEQyU1JWSDdSR2dNUnZoUVdDTTZHTUxMQzNuZw?oc=5",
+          "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar Lmneuquen.com",
+          "published_at": "2026-12-02T08:00:00+00:00"
+        },
+        {
+          "source": "www.examedia.com.ar",
+          "title": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar - www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hbVJzSHlHTlZoZ09FMXA4S0hXRzM5TERHUUIwMXhTMVpzS3VBN3FwX3EydV9UOExOR1kxWGxMaGcwUnN5a3FDTjFCcjhQcHl5dGxUVGJtcXdKUE9mcWc?oc=5",
+          "summary": "Elecciones 2027: Marcelo Rucci se reunió con el intendente de San Patricio del Chañar www.examedia.com.ar",
+          "published_at": "2026-12-02T08:00:00+00:00"
+        }
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
