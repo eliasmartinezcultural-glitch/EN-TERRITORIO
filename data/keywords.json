@@ -18,6 +18,14 @@
     {
       "phrase": "El Chanar",
       "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "San Patricio de El Chañar",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "San Patricio de Chañar",
+      "scope": "San Patricio del Chañar"
     }
   ],
   "localEntities": [
@@ -48,6 +56,106 @@
     {
       "phrase": "Cervecería HAW",
       "scope": "Cervecería HAW · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Plaza de las Infancias",
+      "scope": "Plaza de las Infancias · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Chacra Municipal Valles del Chañar",
+      "scope": "Chacra Municipal Valles del Chañar"
+    },
+    {
+      "phrase": "Dique Compensador",
+      "scope": "Dique Compensador · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Centro Cultural Erika Barión de Werro",
+      "scope": "Centro Cultural Erika Barión de Werro"
+    },
+    {
+      "phrase": "Estadio Municipal Juan Bautista Jara",
+      "scope": "Estadio Municipal Juan Bautista Jara"
+    },
+    {
+      "phrase": "Parroquia María Auxiliadora",
+      "scope": "Parroquia María Auxiliadora · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Puesto Chañar",
+      "scope": "Puesto Chañar · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Mirador La Virgen",
+      "scope": "Mirador La Virgen · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Establecimiento San Juan",
+      "scope": "Establecimiento San Juan · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Establecimiento Lara",
+      "scope": "Establecimiento Lara · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Fiesta Provincial del Pelón",
+      "scope": "Fiesta Provincial del Pelón · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Bodega Familia Schroeder",
+      "scope": "Bodega Familia Schroeder · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Bodega Schroeder",
+      "scope": "Bodega Schroeder · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Bodega Malma",
+      "scope": "Bodega Malma · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Bodega del Fin del Mundo",
+      "scope": "Bodega del Fin del Mundo · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Secreto Patagónico",
+      "scope": "Secreto Patagónico · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Bodega Patritri",
+      "scope": "Bodega Patritri · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Escuela Primaria N° 364",
+      "scope": "Escuela Primaria N° 364 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Escuela 364",
+      "scope": "Escuela N° 364 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "CPEM 31",
+      "scope": "CPEM 31 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "EPET 26",
+      "scope": "EPET 26 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Centro de Formación Profesional Agropecuaria N° 2",
+      "scope": "CFPA N° 2 · Puesto Chañar"
+    },
+    {
+      "phrase": "CFPA N° 2",
+      "scope": "CFPA N° 2 · Puesto Chañar"
+    },
+    {
+      "phrase": "Sala de Primeros Auxilios de Picada 19",
+      "scope": "Picada 19 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Casa de Turismo de San Patricio del Chañar",
+      "scope": "Casa de Turismo · San Patricio del Chañar"
     }
   ],
   "contextualTerms": [
@@ -63,7 +171,50 @@
     "avenida Ingeniero Gasparri",
     "calle Lago Nahuel Huapi",
     "Ruta Provincial 7",
-    "EPEA 3"
+    "EPEA 3",
+    "Picada 1",
+    "Picada 2",
+    "Picada 3",
+    "Picada 4",
+    "Picada 5",
+    "Picada 6",
+    "Picada 7",
+    "Picada 8",
+    "Picada 9",
+    "Picada 10",
+    "Picada 11",
+    "Picada 12",
+    "Picada 13",
+    "Picada 14",
+    "Picada 15",
+    "Picada 16",
+    "Picada 17",
+    "Picada 18",
+    "Picada 19",
+    "Picada 20",
+    "Picada 21",
+    "Ruta Provincial 8",
+    "Ruta 7 y 8",
+    "Río Neuquén",
+    "Avenida Roberto Gasparri Sur",
+    "Avenida Gasparri Norte",
+    "Calle 11 Norte",
+    "Chos Malal",
+    "Las Lajas",
+    "Complejo Chocón",
+    "Lago Aluminé",
+    "Arroyo Covunco",
+    "Manzana F4",
+    "calle Moquehue",
+    "El Cruce",
+    "Sala de Primeros Auxilios",
+    "Chacra Municipal",
+    "Casa de Turismo",
+    "Balneario Municipal",
+    "Plaza de las Infancias",
+    "Estadio Municipal",
+    "Dique Compensador",
+    "Mirador La Virgen"
   ],
   "rule": "Los términos contextuales no habilitan por sí solos la publicación automática. Deben aparecer junto a una frase directa o entidad local identificada en el título. 'Chañar' aislado, 'Vaca Muerta', 'Neuquén' y 'Añelo' no son identificadores suficientes.",
   "sections": {
