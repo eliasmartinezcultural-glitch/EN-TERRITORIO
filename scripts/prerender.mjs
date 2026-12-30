@@ -1,4 +1,4 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, copyFile } from "node:fs/promises";
 
 const read = path => readFile(path, "utf8");
 const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
@@ -105,8 +105,16 @@ for (const [marker, value] of Object.entries(replacements)) {
   if (!output.includes(marker)) throw new Error("Falta el marcador de portada: " + marker);
   output = output.replace(marker, () => value);
 }
-await writeFile("index.html", output, "utf8");
-console.log("[EN TERRITORIO] Pre-render: " + news.length + " coberturas y " + sources.length + " fuentes incorporadas al HTML.");
+await mkdir("dist/data", { recursive: true });
+await Promise.all([
+  copyFile("styles.css", "dist/styles.css"),
+  copyFile("app.js", "dist/app.js"),
+  copyFile("data/news.json", "dist/data/news.json"),
+  copyFile("data/sources.json", "dist/data/sources.json"),
+  copyFile(".nojekyll", "dist/.nojekyll")
+]);
+await writeFile("dist/index.html", output, "utf8");
+console.log("[EN TERRITORIO] Build público: " + news.length + " coberturas, " + sources.length + " fuentes, portada HTML y feed RSS en dist/.");
 
 
 const xmlEsc = value => String(value ?? "").replace(/[&<>"]/g, char => ({
@@ -136,4 +144,4 @@ const feed = [
   "  </channel>",
   "</rss>"
 ].join("\n") + "\n";
-await writeFile("feed.xml", feed, "utf8");
+await writeFile("dist/feed.xml", feed, "utf8");
