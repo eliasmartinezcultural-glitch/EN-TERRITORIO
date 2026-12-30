@@ -1,40 +1,41 @@
 # EN TERRITORIO · Arquitectura de fuentes y monitoreo
 
 ## Objetivo
-Reunir publicaciones de distintos medios, radios, portales y organismos cuando tengan relación directa y demostrable con San Patricio del Chañar.
+Reunir publicaciones de medios y organismos cuando exista una relación territorial explícita y comprobable con San Patricio del Chañar.
 
-## Capas del sistema
-1. Directorio (data/sources.json): registra identidad, tipo, URL y alcance. verified=true confirma la existencia de la fuente y su URL; no certifica la veracidad de cada noticia.
-2. Monitoreo (data/monitoring.json): contiene consultas de descubrimiento ejecutadas mediante Google News RSS.
-3. Bandeja (data/inbox.json): almacena candidatos con título, medio, enlace original, fecha, consulta y sección sugerida.
-4. Clasificación: el algoritmo propone una sección por palabras clave. Es una sugerencia, nunca una decisión editorial definitiva.
-5. Verificación humana: abrir la publicación original y comprobar existencia, fecha, localidad, contexto, autoría y estado del hecho.
-6. Publicación (data/news.json): solo fichas aprobadas con status="published" aparecen en el diario.
+## Capas operativas
+1. **Directorio — data/sources.json:** identifica fuentes habilitadas. `verified=true` confirma la identidad y URL de la fuente; no certifica la veracidad de cada publicación.
+2. **Monitoreo — data/monitoring.json:** define consultas de descubrimiento mediante Google News RSS. El workflow se ejecuta cada hora y también puede iniciarse manualmente.
+3. **Detección territorial:** se exige una frase directa de la localidad o una entidad local reconocida en el título. Los términos amplios, la mención aislada de Neuquén, Vaca Muerta, Añelo o Chañar no bastan.
+4. **Resolución del enlace:** se intenta obtener la URL del medio original. Si el enlace no se resuelve en el dominio esperado, se descarta.
+5. **Clasificación:** el algoritmo sugiere una sección a partir del título. Puede equivocarse y no reemplaza el criterio periodístico.
+6. **Publicación automática:** las coincidencias que superan los filtros técnicos se incorporan a data/news.json. La etiqueta automática indica detección algorítmica, no verificación humana independiente.
+7. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
 
 ## Secciones
-- Policiales: seguridad, investigaciones, siniestros y actuaciones judiciales. Diferenciar denuncia, sospecha, imputación, procesamiento, condena y absolución.
-- Política: instituciones, elecciones, gestión pública, Concejo Deliberante y decisiones políticas.
-- Economía: producción, empleo, empresas, comercio, energía e inversiones con impacto local.
-- Cultura: patrimonio, arte, música, fiestas, eventos y expresiones culturales.
-- Deportes: clubes, deportistas, competencias y resultados.
-- Sociedad: comunidad, barrios, educación, salud, organizaciones y vida cotidiana.
-- Servicios: cortes, alertas, tránsito, transporte, trámites y avisos útiles.
-- Región: hechos externos con impacto concreto y explicado en San Patricio del Chañar.
-- Actualidad: asuntos locales que no encajan mejor en otra sección.
+- **Policiales:** seguridad, investigaciones, siniestros y actuaciones judiciales. Diferenciar denuncia, sospecha, imputación, procesamiento, condena y absolución.
+- **Política:** instituciones, elecciones, gestión pública, Concejo Deliberante y decisiones políticas.
+- **Economía:** producción, empleo, empresas, comercio, energía e inversiones con impacto local.
+- **Cultura:** patrimonio, arte, música, fiestas, eventos y expresiones culturales.
+- **Deportes:** clubes, deportistas, competencias y resultados.
+- **Sociedad:** comunidad, barrios, educación, salud, organizaciones y vida cotidiana.
+- **Servicios:** cortes, alertas, tránsito, transporte, trámites y avisos útiles.
+- **Región:** hechos externos con impacto concreto y explicado en San Patricio del Chañar.
+- **Actualidad:** asuntos locales que no encajan mejor en otra sección.
 
 ## Reglas editoriales
-- El vínculo local debe ser explícito: el hecho ocurre en Chañar o tiene consecuencias concretas en la localidad.
 - La sección depende del contenido, no del medio.
 - Conservar el título original, medio, autoría si figura, fecha y URL.
-- No redactar bajadas, resúmenes ni versiones propias de las noticias. La ficha solo agrega metadatos: sección, fecha, fuente y localización.
 - No copiar artículos completos ni imágenes protegidas sin autorización.
+- No inventar bajadas, resúmenes, citas, autores ni datos que no estén en la fuente.
 - Identificar los comunicados oficiales como información institucional, no como cobertura independiente.
-- En policiales, usar lenguaje presuntivo y atribuir cada dato a su fuente.
-- Agrupar duplicados sobre un mismo hecho sin borrar coberturas diferentes.
-- Si la publicación desaparece, el enlace falla o no se confirma el vínculo local, no se publica.
+- En policiales, conservar la atribución y el lenguaje presuntivo del medio; proteger especialmente a víctimas, menores y personas vulnerables.
+- Agrupar duplicados sin borrar coberturas diferentes.
+- Corregir o retirar fichas cuando el enlace, la atribución o el vínculo territorial sean incorrectos.
+- La inclusión de una ficha no debe presentarse como confirmación independiente de todos los hechos publicados por terceros.
 
-## Automatización y límites
-El workflow consulta RSS cada tres horas y también puede ejecutarse manualmente. Los resultados son candidatos, no noticias publicadas. Google News RSS no garantiza cobertura exhaustiva, orden cronológico perfecto ni acceso a todos los medios. Se deben sumar fuentes y consultas gradualmente, respetando límites técnicos y condiciones de cada sitio.
+## Límites
+Google News RSS no garantiza cobertura exhaustiva, orden cronológico perfecto ni acceso a todos los medios. La automatización puede omitir noticias o clasificar mal una publicación. La portada debe informar esta limitación y dirigir siempre a la fuente original. Se respetan límites técnicos, condiciones de uso y medidas de acceso de cada sitio.
 
-## Próxima evolución
-Construir un panel privado de revisión para aprobar, corregir sección, marcar duplicados y promover fichas a data/news.json. No exponer un panel de administración público sin autenticación. La portada pública muestra exclusivamente fichas publicadas y conserva los títulos y enlaces originales.
+## Evolución prevista
+Incorporar una bandeja de revisión privada y autenticada para corregir secciones, marcar duplicados, gestionar rectificaciones y distinguir publicaciones revisadas por una persona. No exponer herramientas de administración sin autenticación.
