@@ -3,14 +3,20 @@ import { readFile } from "node:fs/promises";
 const fail = message => { console.error("✖ " + message); process.exitCode = 1; };
 const readJSON = async path => JSON.parse(await readFile(path, "utf8"));
 const allowedStatuses = new Set(["draft", "review", "published", "archived"]);
-const httpURL = value => {
-  try { return ["http:", "https:"].includes(new URL(value).protocol); }
-  catch { return false; }
-};
+const normalize = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es-AR").trim();
+const parseURL = value => { try { return new URL(value); } catch { return null; } };
 const validDate = value => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(value || ""))) return false;
   const date = new Date(value + "T12:00:00Z");
   return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+};
+const hostMatches = (candidate, expected) => candidate === expected || candidate.endsWith("." + expected);
+const canonical = value => {
+  const url = parseURL(value);
+  if (!url) return "";
+  url.hash = "";
+  for (const key of [...url.searchParams.keys()]) if (/^(utm_|fbclid|gclid)/i.test(key)) url.searchParams.delete(key);
+  return url.href;
 };
 
 try {
@@ -24,7 +30,13 @@ try {
   if (!Array.isArray(sources)) throw new Error("data/sources.json debe ser un array.");
 
   const sectionNames = new Set(sections.map(section => section.name));
+  const sourceByName = new Map();
+  for (const source of sources) {
+    for (const name of [source.name, ...(source.aliases || [])]) sourceByName.set(normalize(name), source);
+  }
+
   const newsIds = new Set();
+  const newsUrls = new Set();
   for (const [index, item] of news.entries()) {
     const where = "Cobertura #" + (index + 1);
     for (const field of ["id", "status", "title", "section", "date", "sourceName", "sourceUrl", "localScope"]) {
@@ -35,13 +47,38 @@ try {
     if (item.status && !allowedStatuses.has(item.status)) fail(where + ": estado no permitido.");
     if (item.section && !sectionNames.has(item.section)) fail(where + ": sección inexistente: " + item.section + ".");
     if (item.date && !validDate(item.date)) fail(where + ": date debe ser una fecha real en formato AAAA-MM-DD.");
-    if (item.sourceUrl && !httpURL(item.sourceUrl)) fail(where + ": sourceUrl debe ser HTTP o HTTPS.");
-    if (item.imageUrl && !httpURL(item.imageUrl)) fail(where + ": imageUrl debe ser HTTP o HTTPS.");
-    if (item.status === "published" && (!item.sourceName || !item.sourceUrl || !item.localScope)) {
-      fail(where + ": una cobertura publicada requiere fuente, enlace original y localización comprobable.");
+
+    const url = parseURL(item.sourceUrl);
+    if (item.sourceUrl && (!url || !["http:", "https:"].includes(url.protocol))) {
+      fail(where + ": sourceUrl debe ser HTTP o HTTPS.");
     }
-    if (item.status === "published" && item.summary && item.summary.length > 420) {
-      fail(where + ": summary demasiado extenso; usar una bajada breve y propia.");
+    if (item.imageUrl && !["http:", "https:"].includes(parseURL(item.imageUrl)?.protocol)) {
+      fail(where + ": imageUrl debe ser HTTP o HTTPS.");
+    }
+
+    if (item.status === "published") {
+      if (!item.sourceName || !item.sourceUrl || !item.localScope) {
+        fail(where + ": una ficha publicada requiere fuente, enlace original y vínculo territorial.");
+      }
+      if (url && url.protocol !== "https:") fail(where + ": las publicaciones visibles deben enlazar por HTTPS.");
+      const source = sourceByName.get(normalize(item.sourceName));
+      if (!source) fail(where + ": la fuente no está registrada en data/sources.json.");
+      else {
+        if (source.verified !== true || source.status !== "active") {
+          fail(where + ": la fuente no está verificada y activa en el directorio.");
+        }
+        const expectedHost = parseURL(source.url)?.hostname.toLowerCase().replace(/^www\./, "") || "";
+        const actualHost = url?.hostname.toLowerCase().replace(/^www\./, "") || "";
+        if (!expectedHost || !actualHost || !hostMatches(actualHost, expectedHost)) {
+          fail(where + ": el dominio del enlace no coincide con el dominio registrado de la fuente.");
+        }
+      }
+      const key = canonical(item.sourceUrl);
+      if (key && newsUrls.has(key)) fail(where + ": URL original duplicada.");
+      if (key) newsUrls.add(key);
+      if (item.summary && item.summary.length > 420) {
+        fail(where + ": summary demasiado extenso; usar una bajada breve y propia.");
+      }
     }
   }
 
@@ -53,7 +90,8 @@ try {
     }
     if (source.id && sourceIds.has(source.id)) fail(where + ": ID duplicado " + source.id + ".");
     if (source.id) sourceIds.add(source.id);
-    if (source.url && !httpURL(source.url)) fail(where + ": url debe ser HTTP o HTTPS.");
+    const url = parseURL(source.url);
+    if (source.url && (!url || url.protocol !== "https:")) fail(where + ": la URL de la fuente debe usar HTTPS.");
     if (source.status && !["active", "inactive"].includes(source.status)) fail(where + ": status debe ser active o inactive.");
     if (source.verified !== undefined && typeof source.verified !== "boolean") fail(where + ": verified debe ser booleano.");
     if (source.status === "active" && source.verified !== true) {
@@ -62,7 +100,7 @@ try {
   }
 
   if (process.exitCode) throw new Error("La validación encontró errores.");
-  console.log("✓ Curaduría validada: " + news.length + " fichas y " + sources.length + " fuentes revisadas.");
+  console.log("✓ Curaduría validada: " + news.length + " fichas y " + sources.length + " fuentes; dominios, estados y duplicados revisados.");
 } catch (error) {
   fail(error.message);
 }
