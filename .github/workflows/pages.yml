@@ -2,6 +2,14 @@ name: Publicar EN TERRITORIO en GitHub Pages
 on:
   push:
     branches: [main]
+    paths:
+      - "index.html"
+      - "styles.css"
+      - "app.js"
+      - "data/**"
+      - "assets/**"
+      - ".nojekyll"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 permissions:
   contents: read
