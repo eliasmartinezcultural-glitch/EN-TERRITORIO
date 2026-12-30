@@ -3,7 +3,7 @@
 ## Detección automática
 1. **Consultar:** el monitor ejecuta las búsquedas configuradas cada hora.
 2. **Identificar la fuente:** el medio debe coincidir con una fuente activa del directorio.
-3. **Comprobar territorio:** el título debe incluir una frase local directa o una entidad local registrada. Una mención genérica en el extracto no basta.
+3. **Comprobar territorio:** el título o el extracto RSS deben incluir una frase local directa o una entidad local registrada. Una mención genérica no basta.
 4. **Comprobar fecha:** solo se admiten publicaciones dentro de la ventana de retención configurada.
 5. **Resolver el origen:** el enlace debe conducir al dominio del medio identificado; los enlaces agregadores sin resolver se descartan.
 6. **Evitar duplicados:** comparar URL y huella del registro.
