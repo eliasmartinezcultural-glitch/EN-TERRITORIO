@@ -1,86 +1,31 @@
 (() => {
-  "use strict";
-  const $ = (s, root=document) => root.querySelector(s);
-  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
-  const state = { items: [], filter: "Todas", query: "", loading: true, failed: false };
-  const today = new Date();
-  const dateFormat = new Intl.DateTimeFormat("es-AR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
-  $("#today").textContent = dateFormat.format(today).toLocaleUpperCase("es-AR");
-  $("#editionDate").textContent = "EDICIÓN · " + new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(today).toLocaleUpperCase("es-AR");
-  $("#year").textContent = today.getFullYear();
-
-  const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const safeURL = value => {
-    try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
-    catch { return ""; }
-  };
-  const formatDate = value => {
-    const d = new Date(value + "T12:00:00");
-    return Number.isNaN(d.getTime()) ? "Fecha no informada" : new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(d);
-  };
-  function normalize(item) {
-    if (!item || item.status !== "published") return null;
-    const sourceUrl = safeURL(item.sourceUrl);
-    if (!item.id || !item.title || !item.section || !item.date || !sourceUrl || !item.sourceName || !item.localRelevance) return null;
-    return {
-      id:String(item.id), title:String(item.title), section:String(item.section), date:String(item.date),
-      sourceName:String(item.sourceName), sourceUrl, originalAuthor:String(item.originalAuthor || "Autoría no identificada en la publicación"),
-      summary:String(item.summary || ""), localRelevance:String(item.localRelevance),
-      imageUrl:safeURL(item.imageUrl), tags:Array.isArray(item.tags) ? item.tags.map(String) : [],
-      originalTitle:String(item.originalTitle || item.title)
-    };
-  }
-  function filtered() {
-    const q = state.query.trim().toLocaleLowerCase("es-AR");
-    return state.items.filter(x => state.filter === "Todas" || x.section === state.filter)
-      .filter(x => !q || [x.title,x.summary,x.section,x.sourceName,x.originalAuthor,x.localRelevance,...x.tags].join(" ").toLocaleLowerCase("es-AR").includes(q))
-      .sort((a,b) => b.date.localeCompare(a.date));
-  }
-  function render() {
-    const grid = $("#newsGrid");
-    if (state.loading) { grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>Preparando la selección local.</h3><p>Consultando el archivo de coberturas.</p></div>'; return; }
-    if (state.failed) { grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>No se pudo consultar el archivo.</h3><p>Intentá nuevamente más tarde.</p></div>'; return; }
-    const items = filtered();
-    if (!items.length) {
-      const empty = state.items.length ? "No hay coberturas que coincidan con esos filtros." : "Todavía no hay coberturas incorporadas. Cuando se agreguen publicaciones sobre San Patricio del Chañar, aparecerán acá con el crédito y el enlace a su fuente original.";
-      grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>'+(state.items.length ? "No encontramos resultados." : "La selección local está lista para crecer.")+'</h3><p>'+escapeHTML(empty)+'</p><span>NO CREAMOS NI REEMPLAZAMOS LAS NOTICIAS DE OTROS MEDIOS</span></div>';
-      return;
-    }
-    grid.innerHTML = items.map(item => {
-      const image = item.imageUrl ? '<img class="news-card-image" src="'+escapeHTML(item.imageUrl)+'" alt="" loading="lazy">' : '<div class="news-card-placeholder" aria-hidden="true">ET</div>';
-      return '<article class="news-card" data-id="'+escapeHTML(item.id)+'">'+image+'<div class="news-card-content"><div class="news-card-top"><time datetime="'+escapeHTML(item.date)+'">'+escapeHTML(formatDate(item.date))+'</time><span class="category">'+escapeHTML(item.section)+'</span></div><h3>'+escapeHTML(item.title)+'</h3>'+(item.summary ? '<p>'+escapeHTML(item.summary)+'</p>' : '')+'<p class="local-relevance"><b>Vínculo con Chañar:</b> '+escapeHTML(item.localRelevance)+'</p><div class="credit-line">Publicado originalmente en <b>'+escapeHTML(item.sourceName)+'</b> · Autoría: '+escapeHTML(item.originalAuthor)+'</div><a class="source-link" href="'+escapeHTML(item.sourceUrl)+'" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ORIGINAL ↗</a></div></article>';
-    }).join("");
-  }
-  function setFilter(value) {
-    state.filter = value;
-    $$("[data-filter]").forEach(b => b.classList.toggle("selected",b.dataset.filter === value));
-    $$(".nav-inner [data-section]").forEach(a => a.classList.toggle("active",a.dataset.section === value));
-    render();
-  }
-  const menu = $("#menuToggle"), nav = $(".primary-nav");
-  menu.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menu.setAttribute("aria-expanded",String(open));
-    menu.textContent = open ? "×" : "☰";
-  });
-  $$(".nav-inner a").forEach(a => a.addEventListener("click",() => {
-    if (a.dataset.section) setFilter(a.dataset.section);
-    nav.classList.remove("open"); menu.setAttribute("aria-expanded","false"); menu.textContent="☰";
-  }));
-  $$("[data-filter]").forEach(b => b.addEventListener("click",() => setFilter(b.dataset.filter)));
-  $("#searchInput").addEventListener("input",e => { state.query = e.target.value; render(); });
-  async function init() {
-    try {
-      const response = await fetch("./data/news.json",{cache:"no-store",headers:{Accept:"application/json"}});
-      if (!response.ok) throw new Error("HTTP "+response.status);
-      const raw = await response.json();
-      state.items = (Array.isArray(raw) ? raw : []).map(normalize).filter(Boolean);
-    } catch (error) {
-      console.error("[EN TERRITORIO] Error al cargar coberturas:",error);
-      state.failed = true;
-    } finally {
-      state.loading = false; render();
-    }
-  }
-  init();
+"use strict";
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const state={items:[],sources:[],section:"Todas",query:"",month:"",sort:"newest",loading:true,failed:false};
+const today=new Date(), dateFmt=new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"});
+$("#today").textContent=new Intl.DateTimeFormat("es-AR",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(today).toLocaleUpperCase("es-AR");
+$("#editionDate").textContent="EDICIÓN · "+dateFmt.format(today).toLocaleUpperCase("es-AR");
+$("#year").textContent=today.getFullYear();
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url=v=>{try{const u=new URL(v);return ["https:","http:"].includes(u.protocol)?u.href:""}catch{return ""}};
+const validDate=v=>/^\d{4}-\d{2}-\d{2}$/.test(String(v||""))&&!Number.isNaN(new Date(v+"T12:00:00").getTime());
+const fmt=v=>validDate(v)?dateFmt.format(new Date(v+"T12:00:00")):"Fecha no informada";
+function normalizeNews(x){if(!x||x.status!=="published")return null;const sourceUrl=url(x.sourceUrl);if(!x.id||!x.title||!x.section||!validDate(x.date)||!sourceUrl||!x.sourceName||!x.localRelevance)return null;return {id:String(x.id),title:String(x.title),section:String(x.section),date:String(x.date),sourceName:String(x.sourceName),sourceUrl,originalAuthor:String(x.originalAuthor||"Autoría no identificada en la publicación"),summary:String(x.summary||""),localRelevance:String(x.localRelevance),imageUrl:url(x.imageUrl),tags:Array.isArray(x.tags)?x.tags.map(String):[],originalTitle:String(x.originalTitle||x.title)}}
+function normalizeSource(x){if(!x||x.verified!==true||x.status==="inactive")return null;const href=url(x.url);if(!x.name||!href)return null;return {name:String(x.name),type:String(x.type||"Medio"),url:href,coverage:String(x.coverage||"Cobertura por verificar"),description:String(x.description||"")}}
+function fillMonths(){const select=$("#monthFilter"),months=[...new Set(state.items.map(x=>x.date.slice(0,7)))].sort().reverse();select.innerHTML='<option value="">Todos los meses</option>'+months.map(m=>{const d=new Date(m+"-15T12:00:00");return '<option value="'+m+'">'+esc(new Intl.DateTimeFormat("es-AR",{month:"long",year:"numeric"}).format(d))+'</option>'}).join("")}
+function filtered(){const q=state.query.trim().toLocaleLowerCase("es-AR");return state.items.filter(x=>(state.section==="Todas"||x.section===state.section)&&(!state.month||x.date.startsWith(state.month))&&(!q||[x.title,x.summary,x.section,x.sourceName,x.originalAuthor,x.localRelevance,...x.tags].join(" ").toLocaleLowerCase("es-AR").includes(q))).sort((a,b)=>state.sort==="oldest"?a.date.localeCompare(b.date):b.date.localeCompare(a.date))}
+function renderNews(){const grid=$("#newsGrid");if(state.loading){grid.innerHTML='<div class="empty-state"><div class="empty-emblem">ET</div><h3>Preparando la selección local.</h3><p>Consultando el archivo de coberturas.</p></div>';return}if(state.failed){grid.innerHTML='<div class="empty-state"><div class="empty-emblem">ET</div><h3>No se pudo consultar el archivo.</h3><p>Intentá nuevamente más tarde.</p></div>';return}const items=filtered();$("#resultsCount").textContent=items.length+" "+(items.length===1?"resultado":"resultados");if(!items.length){grid.innerHTML='<div class="empty-state"><div class="empty-emblem">ET</div><h3>'+(state.items.length?"No encontramos resultados.":"La selección local está lista para crecer.")+'</h3><p>'+(state.items.length?"Probá con otra palabra o modificá los filtros.":"Cuando se incorporen coberturas verificadas, vas a encontrarlas acá con su fuente, autoría y enlace original.")+'</p></div>';return}grid.innerHTML=items.map(x=>{const photo=x.imageUrl?'<img class="news-card-image" src="'+esc(x.imageUrl)+'" alt="" loading="lazy">':'<div class="news-card-placeholder" aria-hidden="true">ET</div>';return '<article class="news-card" data-id="'+esc(x.id)+'">'+photo+'<div class="news-card-content"><div class="news-card-top"><time datetime="'+esc(x.date)+'">'+esc(fmt(x.date))+'</time><span class="category">'+esc(x.section)+'</span></div><h3>'+esc(x.title)+'</h3>'+(x.summary?'<p>'+esc(x.summary)+'</p>':'')+'<p class="local-relevance"><b>Vínculo con Chañar:</b> '+esc(x.localRelevance)+'</p><div class="credit-line">Publicado originalmente en <b>'+esc(x.sourceName)+'</b> · Autoría: '+esc(x.originalAuthor)+'</div><a class="source-link" href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ORIGINAL ↗</a></div></article>'}).join("")}
+function renderSources(){const grid=$("#sourcesGrid");$("#directoryCount").textContent=state.sources.length;$("#totalSources").textContent=state.sources.length;if(!state.sources.length){grid.innerHTML='<div class="source-empty">El directorio se irá completando con fuentes verificadas y enlaces oficiales. No mostramos contactos ni medios sin confirmar.</div>';return}grid.innerHTML=state.sources.map(x=>'<article class="source-card"><small>'+esc(x.type.toLocaleUpperCase("es-AR"))+'</small><h3>'+esc(x.name)+'</h3><p>'+esc(x.description||x.coverage)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">VISITAR FUENTE ↗</a></article>').join("")}
+function renderStats(){const items=state.items;$("#totalNews").textContent=items.length;const dates=items.map(x=>x.date).sort();$("#latestDate").textContent=dates.length?new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short"}).format(new Date(dates[dates.length-1]+"T12:00:00")).toLocaleUpperCase("es-AR"):"—"}
+function setSection(v){state.section=v;$$("[data-filter]").forEach(b=>b.classList.toggle("selected",b.dataset.filter===v));$$(".nav-inner [data-section]").forEach(a=>a.classList.toggle("active",a.dataset.section===v));renderNews()}
+const menu=$("#menuToggle"),nav=$(".main-nav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"×":"☰"});
+$$(".nav-inner a").forEach(a=>a.addEventListener("click",()=>{if(a.dataset.section)setSection(a.dataset.section);nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰"}));
+$$("[data-filter]").forEach(b=>b.addEventListener("click",()=>setSection(b.dataset.filter)));
+$("#searchInput").addEventListener("input",e=>{state.query=e.target.value;renderNews()});
+$("#monthFilter").addEventListener("change",e=>{state.month=e.target.value;renderNews()});
+$("#sortOrder").addEventListener("change",e=>{state.sort=e.target.value;renderNews()});
+$("#clearFilters").addEventListener("click",()=>{state.section="Todas";state.query="";state.month="";state.sort="newest";$("#searchInput").value="";$("#monthFilter").value="";$("#sortOrder").value="newest";setSection("Todas")});
+async function getJSON(path){const r=await fetch(path,{cache:"no-store",headers:{Accept:"application/json"}});if(!r.ok)throw new Error(path+" HTTP "+r.status);return r.json()}
+async function init(){try{const [news,sources]=await Promise.all([getJSON("./data/news.json"),getJSON("./data/sources.json")]);state.items=(Array.isArray(news)?news:[]).map(normalizeNews).filter(Boolean);state.sources=(Array.isArray(sources)?sources:[]).map(normalizeSource).filter(Boolean);fillMonths();renderStats();renderSources()}catch(e){console.error("[EN TERRITORIO]",e);state.failed=true}finally{state.loading=false;renderNews()}}
+init();
 })();
