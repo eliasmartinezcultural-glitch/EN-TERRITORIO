@@ -29,7 +29,21 @@
   "retentionDays": 45,
   "maxAutoPublishedPerRun": 12,
   "publicationPolicy": "automatic-high-confidence",
-  "note": "21 consultas por ciclo horario sobre 17 fuentes registradas. Se buscan menciones locales en títulos y extractos RSS. Solo se publica si la fuente está activa, la fecha tiene hasta 45 días, la coincidencia local es inequívoca y la URL original se resuelve.",
+  "note": "21 consultas por ciclo horario sobre fuentes registradas. Se buscan menciones locales en títulos y extractos RSS. Solo se publica si la fuente está activa, la fecha tiene hasta 45 días, la coincidencia local es clara y la URL original se resuelve. Los temas sensibles definidos en manualReviewTerms no se publican automáticamente.",
   "resolveConcurrency": 2,
-  "resolveDelayMs": 500
+  "resolveDelayMs": 500,
+  "manualReviewTerms": [
+    "menor de edad",
+    "menores de edad",
+    "niña",
+    "niño",
+    "adolescente",
+    "abuso sexual",
+    "violación",
+    "violencia sexual",
+    "suicidio",
+    "intento de suicidio",
+    "autolesión",
+    "femicidio"
+  ]
 }
