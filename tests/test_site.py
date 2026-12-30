@@ -106,5 +106,5 @@ if __name__ == "__main__":
         self.assertTrue((PUBLIC / "style" / "style.css").exists())
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
         worker = (PUBLIC / "sw.js").read_text(encoding="utf-8")
-        self.assertIn("./style/style.css", page)
+        self.assertIn("./styles.css?v=20261230", page)
         self.assertIn("./style/style.css", worker)
