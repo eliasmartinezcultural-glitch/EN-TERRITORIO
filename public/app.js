@@ -196,6 +196,6 @@ window.addEventListener('online',()=>{$('#connection-state').innerHTML='<i></i> 
 window.addEventListener('offline',()=>{$('#connection-state').innerHTML='<i></i> MODO SIN CONEXIÓN';});
 window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;$('#install-button').hidden=false;});
 $('#install-button').addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install-button').hidden=true;});
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+if('serviceWorker' in navigator){window.addEventListener('load',async()=>{try{const registrations=await navigator.serviceWorker.getRegistrations();await Promise.all(registrations.map(registration=>registration.unregister()));if('caches' in window){const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith('en-territorio-')).map(key=>caches.delete(key)));}}catch(error){console.warn('No se pudo limpiar la caché anterior.',error);}});}
 loadSaved();updateDailyDate();loadWeather();loadEdition();
 setInterval(()=>{if(document.visibilityState==='visible'&&navigator.onLine){loadEdition();loadWeather();}},1800000);

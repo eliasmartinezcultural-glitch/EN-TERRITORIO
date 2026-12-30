@@ -1,7 +1,7 @@
-const CACHE='en-territorio-v7';
+const CACHE='en-territorio-v8';
 const CORE=['./','./index.html','./styles.css?v=20261230-edicion1','./style/style.css','./app.js','./manifest.webmanifest','./icon.svg','./data/news.json','./data/archive.json'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
-self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('en-territorio-')).map(key=>caches.delete(key)))).then(()=>self.registration.unregister()).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',event=>{
  const request=event.request;
  if(request.method!=='GET')return;
