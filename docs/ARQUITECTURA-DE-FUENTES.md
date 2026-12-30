@@ -25,8 +25,8 @@ Reunir publicaciones de distintos medios, radios, portales y organismos cuando t
 ## Reglas editoriales
 - El vínculo local debe ser explícito: el hecho ocurre en Chañar o tiene consecuencias concretas en la localidad.
 - La sección depende del contenido, no del medio.
-- Conservar título original cuando se lo cite, medio, autoría si figura, fecha y URL.
-- Los resúmenes deben ser propios, breves y no reemplazar el artículo original.
+- Conservar el título original, medio, autoría si figura, fecha y URL.
+- No redactar bajadas, resúmenes ni versiones propias de las noticias. La ficha solo agrega metadatos: sección, fecha, fuente y localización.
 - No copiar artículos completos ni imágenes protegidas sin autorización.
 - Identificar los comunicados oficiales como información institucional, no como cobertura independiente.
 - En policiales, usar lenguaje presuntivo y atribuir cada dato a su fuente.
@@ -37,4 +37,4 @@ Reunir publicaciones de distintos medios, radios, portales y organismos cuando t
 El workflow consulta RSS cada tres horas y también puede ejecutarse manualmente. Los resultados son candidatos, no noticias publicadas. Google News RSS no garantiza cobertura exhaustiva, orden cronológico perfecto ni acceso a todos los medios. Se deben sumar fuentes y consultas gradualmente, respetando límites técnicos y condiciones de cada sitio.
 
 ## Próxima evolución
-Construir un panel privado de revisión para aprobar, corregir sección, marcar duplicados y promover fichas a data/news.json. No exponer un panel de administración público sin autenticación.
+Construir un panel privado de revisión para aprobar, corregir sección, marcar duplicados y promover fichas a data/news.json. No exponer un panel de administración público sin autenticación. La portada pública muestra exclusivamente fichas publicadas y conserva los títulos y enlaces originales.

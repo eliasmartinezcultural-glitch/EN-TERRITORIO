@@ -8,7 +8,11 @@
     "site:chanardigital.com.ar \"San Patricio del Chañar\"",
     "site:lmneuquen.com \"San Patricio del Chañar\"",
     "site:noticiasnqn.com.ar \"San Patricio del Chañar\"",
-    "site:adnsur.com.ar \"San Patricio del Chañar\""
+    "site:adnsur.com.ar \"San Patricio del Chañar\"",
+    "site:rionegro.com.ar \"San Patricio del Chañar\"",
+    "site:neuqueninforma.gob.ar \"San Patricio del Chañar\"",
+    "site:lmcipolletti.com \"San Patricio del Chañar\"",
+    "site:neuquennews.com.ar \"San Patricio del Chañar\""
   ],
   "maxItemsPerQuery": 30,
   "retentionDays": 60,

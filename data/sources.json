@@ -68,5 +68,25 @@
     "verified": true,
     "status": "active",
     "id": "radio-unco-calf"
+  },
+  {
+    "id": "diario-rio-negro",
+    "name": "Diario Río Negro",
+    "type": "Diario regional",
+    "url": "https://www.rionegro.com.ar/",
+    "coverage": "Coberturas sobre San Patricio del Chañar y la región",
+    "description": "Diario regional con publicaciones específicas sobre la localidad.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "neuquen-informa",
+    "name": "Neuquén Informa",
+    "type": "Agencia oficial provincial",
+    "url": "https://www.neuqueninforma.gob.ar/",
+    "coverage": "Comunicados y anuncios oficiales provinciales con impacto local",
+    "description": "Fuente institucional provincial. Sus publicaciones se identifican como información oficial.",
+    "verified": true,
+    "status": "active"
   }
 ]

@@ -24,8 +24,10 @@ jobs:
           node-version: 20
       - name: Validar archivo editorial y fuentes
         run: node scripts/validate-news.mjs
-      - name: Comprobar sintaxis del colector
-        run: node --check scripts/collect-inbox.mjs
+      - name: Comprobar sintaxis de la aplicación y del colector
+        run: |
+          node --check app.js
+          node --check scripts/collect-inbox.mjs
       - name: Buscar publicaciones relacionadas con Chañar
         run: node scripts/collect-inbox.mjs
       - name: Guardar bandeja de revisión
