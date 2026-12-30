@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "edition": "San Patricio del Chañar",
-  "updated_at": "2026-12-30T03:28:25.415299+00:00",
+  "updated_at": "2026-12-30T14:42:57.700102+00:00",
   "retention_days": 365,
-  "count": 160,
+  "count": 162,
   "items": [
     {
       "title": "San Patricio del Chañar: imputaron a un motociclista por un choque en contramano y fuga en Navidad - Alerta Digital",
@@ -107,6 +107,47 @@
       "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
+      "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - www.examedia.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MWTdCWmwxVmktVnR6NlpQTXg5V2FFa1p3c1dzTkQ1M3pZUkNZanMwR1FiTjVfRXVUaEdfenNSQ0FnTEVPN1k2QU9PdHVkdGJ6OU95dEI3anQwWVByMlE?oc=5",
+      "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja www.examedia.com.ar",
+      "source": "www.examedia.com.ar",
+      "publisher": "www.examedia.com.ar",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-12-27T20:19:03+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Seguridad y tránsito",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "4c1eb12906953f98",
+      "discovered_at": "2026-12-30T14:42:57.700102+00:00",
+      "freshness": "reciente",
+      "coverage_id": "10da8065f32b",
+      "coverage_count": 2,
+      "coverage_sources": [
+        {
+          "source": "www.examedia.com.ar",
+          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MWTdCWmwxVmktVnR6NlpQTXg5V2FFa1p3c1dzTkQ1M3pZUkNZanMwR1FiTjVfRXVUaEdfenNSQ0FnTEVPN1k2QU9PdHVkdGJ6OU95dEI3anQwWVByMlE?oc=5",
+          "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja www.examedia.com.ar",
+          "published_at": "2026-12-27T20:19:03+00:00"
+        },
+        {
+          "source": "Diario Río Negro",
+          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
+          "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja Diario Río Negro",
+          "published_at": "2026-12-27T20:13:57+00:00"
+        }
+      ],
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
+    },
+    {
       "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnduVUxlRS1CaUx3NTNvR1Joa2k2ODJ4SDBDOExzcE5NY0hXeFhkS3ptVHpRSHBaX29rN3lLS1JPdjdSZ0l6SXQtWDl2QlRCMU1MTGRkRDhrd2tKZzhDcHZNWU9XRF9NcUpNZEtPVEQ5YUl4a1dBN3NjUjFUSl8wdXBHcWpJZjEtSWJ1bzB4RVlWWkJudXdJVllOVThabWxwaU9qaUNIV3RQT3p3NEpTUC1zZzdMWU9hX3NsN1F5dDJsUlNnUDUxc1R5Z2ZEcTg2VXVidFdyYnVRMks1MjZUeU9nTTRVZ9IB7gFBVV95cUxOT3hGeWdKMkx0MmdSVThCSDlwUUdWV3MxWGU1WUI2TkxwZDBISGxTcnJnWml0N3B5dlVESW5JbjdRVDZjd2FXMGpPSDRqUFZvOGdfR001SkdLQ2ZWT0ZsWVFZcWswZFFBR0pNekJ0NW9DVlYxd2c3QzExa1hMSW91RVVYSDJKbUNnQVlUNTB6Qm00UHM1VTg1aUdRX0VqaFRqdTQyYk5hc3hXakJpMUJvdTRPNkY4T2JxNVctRUpmREZXaXJoYm1LVUIxRVhSRVpoTnVrSnJ6RHNwNlRNVTNyd2pEWWlCR0Y3SU1HRm9B?oc=5",
       "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja Diario Río Negro",
@@ -121,9 +162,16 @@
       "id": "435e2dd94b8ce4c7",
       "discovered_at": "2026-12-29T13:32:51.309005+00:00",
       "freshness": "reciente",
-      "coverage_id": "22fd3a2daadd",
-      "coverage_count": 1,
+      "coverage_id": "10da8065f32b",
+      "coverage_count": 2,
       "coverage_sources": [
+        {
+          "source": "www.examedia.com.ar",
+          "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - www.examedia.com.ar",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MWTdCWmwxVmktVnR6NlpQTXg5V2FFa1p3c1dzTkQ1M3pZUkNZanMwR1FiTjVfRXVUaEdfenNSQ0FnTEVPN1k2QU9PdHVkdGJ6OU95dEI3anQwWVByMlE?oc=5",
+          "summary": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja www.examedia.com.ar",
+          "published_at": "2026-12-27T20:19:03+00:00"
+        },
         {
           "source": "Diario Río Negro",
           "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre acusado de tres ataques a su pareja - Diario Río Negro",
@@ -132,8 +180,8 @@
           "published_at": "2026-12-27T20:13:57+00:00"
         }
       ],
-      "coverage_level": "single_publication",
-      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+      "coverage_level": "multiple_publications",
+      "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
       "title": "Identificaron y detuvieron al motociclista que escapó tras un choque en San Patricio del Chañar - MejorInformado.com",
@@ -1103,6 +1151,40 @@
       ],
       "coverage_level": "multiple_publications",
       "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
+    },
+    {
+      "title": "Gonzalo Nuñez confirmó que buscará la reelección en San Patricio del Chañar y ratificó su identidad peronista pese al acuerdo con Provincia - Neuquén News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1pkRlpiemdYR0ZLSE9EZXZSVTJudUUzUXF2NEZUT2U5ZU5pXy0tb1hqaUpTTFVJeWpkVHp0TnhaeUI2eDF5SUttTVQ0cUs0MXZCcjFrYU50NllxOTNxYjdoTkZhdFFyall0Q1AyZ1dNNmhwOHJxbkdlbWFrSDdjdE8wWGlQY1ZxbFY0V0pXYWZVVkQ2dEtwb2RFSWx3MHRlTk5FUEMxSl9XWU9RNXBMbUMyekVVVXJld2FIQ2pKZDA?oc=5",
+      "summary": "Gonzalo Nuñez confirmó que buscará la reelección en San Patricio del Chañar y ratificó su identidad peronista pese al acuerdo con Provincia Neuquén News",
+      "source": "Neuquén News",
+      "publisher": "Neuquén News",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Actualidad local",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "4989edc6ca2378cc",
+      "discovered_at": "2026-12-30T14:42:57.700102+00:00",
+      "freshness": "archivo",
+      "coverage_id": "55c36acb8f40",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Neuquén News",
+          "title": "Gonzalo Nuñez confirmó que buscará la reelección en San Patricio del Chañar y ratificó su identidad peronista pese al acuerdo con Provincia - Neuquén News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1pkRlpiemdYR0ZLSE9EZXZSVTJudUUzUXF2NEZUT2U5ZU5pXy0tb1hqaUpTTFVJeWpkVHp0TnhaeUI2eDF5SUttTVQ0cUs0MXZCcjFrYU50NllxOTNxYjdoTkZhdFFyall0Q1AyZ1dNNmhwOHJxbkdlbWFrSDdjdE8wWGlQY1ZxbFY0V0pXYWZVVkQ2dEtwb2RFSWx3MHRlTk5FUEMxSl9XWU9RNXBMbUMyekVVVXJld2FIQ2pKZDA?oc=5",
+          "summary": "Gonzalo Nuñez confirmó que buscará la reelección en San Patricio del Chañar y ratificó su identidad peronista pese al acuerdo con Provincia Neuquén News",
+          "published_at": "2026-11-18T08:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
     },
     {
       "title": "Ramón Soto se postula a intendente de San Patricio del Chañar con Primero Neuquén y un plan para crecer con Vaca Muerta - Diario Río Negro",
