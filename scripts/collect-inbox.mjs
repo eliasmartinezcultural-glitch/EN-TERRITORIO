@@ -23,6 +23,14 @@ function classify(text) {
 function normalizeUrl(raw) {
  try { const u = new URL(raw); u.hash = ""; for (const key of [...u.searchParams.keys()]) if (/utm_|gclid|fbclid/i.test(key)) u.searchParams.delete(key); return u.href; } catch { return ""; }
 }
+async function resolveArticleUrl(raw) {
+ const original = normalizeUrl(raw);
+ if (!original) return "";
+ try {
+  const response = await fetch(original, { redirect: "follow", headers: { "User-Agent": "Mozilla/5.0 EN-TERRITORIO news monitor" } });
+  return normalizeUrl(response.url) || original;
+ } catch { return original; }
+}
 function keyFor(x) { return x.title.toLocaleLowerCase("es-AR").replace(/[^\p{L}\p{N}]+/gu, " ").trim() + "|" + x.sourceUrl; }
 const cutoff = Date.now() - config.retentionDays * 86400000;
 inbox = inbox.filter(x => new Date(x.discoveredAt || 0).getTime() >= cutoff);
@@ -37,8 +45,8 @@ for (const query of config.queries) {
   const xml = await response.text();
   const entries = [...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0, config.maxItemsPerQuery || 30);
   for (const [, item] of entries) {
-   const title = tag(item, "title").replace(/ - [^-]+$/, "").trim();
-   const sourceUrl = normalizeUrl(tag(item, "link"));
+   const title = tag(item, "title").trim();
+   const sourceUrl = await resolveArticleUrl(tag(item, "link"));
    const description = tag(item, "description").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
    const sourceName = tag(item, "source") || "Fuente no identificada";
    const pubDate = tag(item, "pubDate");
