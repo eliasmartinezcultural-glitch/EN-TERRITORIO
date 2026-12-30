@@ -16,6 +16,7 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 - `scripts/prerender.mjs` genera el paquete público `dist/` con portada HTML, titulares, secciones, estadísticas, fuentes, CSS, JavaScript y los JSON que necesita el navegador.
 - El pre-renderizado permite que buscadores y lectores sin JavaScript encuentren los enlaces y titulares principales.
 - El mismo proceso genera `feed.xml` en formato RSS 2.0 con título, fecha, sección, fuente y enlace original; no copia el cuerpo de los artículos.
+- También crea `sitemap.xml` y `robots.txt` para facilitar el rastreo de la portada.
 - GitHub Pages publica el resultado estático. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
 
 ## Secciones
