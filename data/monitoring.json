@@ -1,10 +1,11 @@
 {
   "provider": "Google News RSS",
   "language": "es-AR",
+  "schedule": "hourly",
   "queries": [
     "\"San Patricio del Chañar\"",
     "\"San Patricio del Chañar\" Neuquén",
-    "\"El Chañar\" Neuquén noticias",
+    "\"El Chañar\" Neuquén",
     "site:chanardigital.com.ar \"San Patricio del Chañar\"",
     "site:lmneuquen.com \"San Patricio del Chañar\"",
     "site:noticiasnqn.com.ar \"San Patricio del Chañar\"",
@@ -12,10 +13,20 @@
     "site:rionegro.com.ar \"San Patricio del Chañar\"",
     "site:neuqueninforma.gob.ar \"San Patricio del Chañar\"",
     "site:lmcipolletti.com \"San Patricio del Chañar\"",
-    "site:neuquennews.com.ar \"San Patricio del Chañar\""
+    "site:neuquennews.com.ar \"San Patricio del Chañar\"",
+    "site:neuquenalinstante.com.ar \"San Patricio del Chañar\"",
+    "\"Escuela Pehuén\" \"San Patricio del Chañar\"",
+    "\"ATEN Chañar\"",
+    "\"Parque Industrial\" \"San Patricio del Chañar\"",
+    "\"Hospital San Patricio del Chañar\"",
+    "\"Ruta Provincial 7\" \"San Patricio del Chañar\"",
+    "\"balneario municipal\" \"San Patricio del Chañar\"",
+    "\"Loteo Social\" \"San Patricio del Chañar\"",
+    "\"Punta Sierra\" Neuquén Chañar"
   ],
-  "maxItemsPerQuery": 30,
-  "retentionDays": 60,
-  "publicationPolicy": "manual-review-required",
-  "note": "El monitoreo descubre candidatos; no publica noticias automáticamente. Toda coincidencia debe comprobar su vínculo local, fecha, fuente y sección."
+  "maxItemsPerQuery": 20,
+  "retentionDays": 120,
+  "maxAutoPublishedPerRun": 40,
+  "publicationPolicy": "automatic-high-confidence",
+  "note": "Publicación automática únicamente cuando el título contiene una identificación local inequívoca y la fuente está registrada. Se conserva título original, fecha, medio, autoría disponible y enlace canónico. Las coincidencias ambiguas se descartan; no se redactan resúmenes."
 }

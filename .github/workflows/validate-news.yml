@@ -6,6 +6,7 @@ on:
     paths:
       - "data/**"
       - "scripts/validate-news.mjs"
+      - "scripts/collect-inbox.mjs"
       - ".github/workflows/validate-news.yml"
   pull_request:
     branches: [main]
@@ -29,3 +30,5 @@ jobs:
           node-version: 22
       - name: Validar noticias y secciones
         run: node scripts/validate-news.mjs
+      - name: Comprobar sintaxis del monitor autónomo
+        run: node --check scripts/collect-inbox.mjs
