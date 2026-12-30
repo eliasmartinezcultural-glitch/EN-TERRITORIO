@@ -156,6 +156,14 @@
     {
       "phrase": "Casa de Turismo de San Patricio del Chañar",
       "scope": "Casa de Turismo · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Hospital de Chañar",
+      "scope": "Hospital Dra. Alicia Cruz · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Hospital Dra. Alicia Cruz",
+      "scope": "Hospital Dra. Alicia Cruz · San Patricio del Chañar"
     }
   ],
   "contextualTerms": [
