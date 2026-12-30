@@ -21,7 +21,7 @@ function dateOnly(raw){const d=new Date(raw);if(Number.isNaN(d.getTime()))return
 const existingUrls=new Set(news.map(item=>{try{const u=new URL(item.sourceUrl);u.hash="";return u.href;}catch{return"";}}));
 const existingIds=new Set(news.map(item=>item.id)),existingTitleKeys=new Set(news.map(item=>normalize(item.title)+"|"+normalize(item.sourceName)));
 let scanned=0,rejected=0,queryFailures=0,candidatesFound=0,resolutionFailed=0,duplicateSkipped=0,published=0,rateLimited=0;
-const rejectedReasons={title:0,url:0,date:0,local:0,source:0},candidates=[];
+const rejectedReasons={title:0,url:0,date:0,local:0,source:0,sensitive:0},candidates=[];
 for(const query of config.queries){
  const feed=new URL("https://news.google.com/rss/search");feed.searchParams.set("q",query);feed.searchParams.set("hl",config.language||"es-AR");feed.searchParams.set("gl","AR");feed.searchParams.set("ceid","AR:es-419");
  try{
@@ -29,7 +29,7 @@ for(const query of config.queries){
   if(!response.ok)throw new Error("HTTP "+response.status);
   const xml=await response.text(),entries=[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0,config.maxItemsPerQuery||20);
   for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),description=tag(item,"description"),local=localMatch(title+" "+description);
-   if(!title||!rawUrl||!date||!local||!source){rejected++;if(!title)rejectedReasons.title++;if(!rawUrl)rejectedReasons.url++;if(!date)rejectedReasons.date++;if(!local)rejectedReasons.local++;if(!source)rejectedReasons.source++;continue;}
+   if(!title||!rawUrl||!date||!local||!source||sensitive){rejected++;if(!title)rejectedReasons.title++;if(!rawUrl)rejectedReasons.url++;if(!date)rejectedReasons.date++;if(!local)rejectedReasons.local++;if(!source)rejectedReasons.source++;if(sensitive)rejectedReasons.sensitive++;continue;}
    const titleKey=normalize(title)+"|"+normalize(source.name);if(existingTitleKeys.has(titleKey)){duplicateSkipped++;continue;}
    candidates.push({title,rawUrl,date,source,local,sourceHost:hostOf(sourceData.url),titleKey});
   }
