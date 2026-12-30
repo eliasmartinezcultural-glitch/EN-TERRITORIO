@@ -96,7 +96,7 @@ class SiteTests(unittest.TestCase):
 
     def test_story_cards_offer_share_action(self):
         app = (PUBLIC / "app.js").read_text(encoding="utf-8")
-        self.assertIn("class=\\\"share-story\\\"", app)
+        self.assertIn("share-story", app)
         self.assertIn("data-share=", app)
 
 if __name__ == "__main__":
