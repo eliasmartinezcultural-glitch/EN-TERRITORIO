@@ -36,6 +36,18 @@
     "originalTitle": "Una elección inédita: diez candidatos ponen a prueba el mapa político de El Chañar"
   },
   {
+    "id": "neuqueninforma-red-cloacal-2026-12-17",
+    "status": "published",
+    "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar",
+    "section": "Servicios",
+    "date": "2026-12-17",
+    "sourceName": "Neuquén Informa",
+    "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2026/12/17/269011-se-conocieron-ofertas-para-ejecutar-una-red-cloacal-en-san-patricio-del-chanar",
+    "originalAuthor": "Secretaría de Prensa y Comunicación",
+    "localRelevance": "Licitación de infraestructura cloacal para 347 lotes en la localidad.",
+    "originalTitle": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar"
+  },
+  {
     "id": "rionegro-anillo-digital-2026-12-16",
     "status": "published",
     "title": "San Patricio del Chañar pone en marcha un anillo digital con cámaras de IA en las rutas de ingreso",
@@ -60,18 +72,6 @@
     "originalTitle": "De San Patricio del Chañar a la Reserva del Nacional B con tan solo 16 años"
   },
   {
-    "id": "neuqueninforma-red-cloacal-2026-12-17",
-    "status": "published",
-    "title": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar",
-    "section": "Servicios",
-    "date": "2026-12-17",
-    "sourceName": "Neuquén Informa",
-    "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2026/12/17/269011-se-conocieron-ofertas-para-ejecutar-una-red-cloacal-en-san-patricio-del-chanar",
-    "originalAuthor": "Secretaría de Prensa y Comunicación",
-    "localRelevance": "Licitación de infraestructura cloacal para 347 lotes en la localidad.",
-    "originalTitle": "Se conocieron ofertas para ejecutar una red cloacal en San Patricio del Chañar"
-  },
-  {
     "id": "chanardigital-voley-sub16-2026-12-15",
     "status": "published",
     "title": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos",
@@ -82,6 +82,18 @@
     "originalAuthor": "admin",
     "localRelevance": "Resultado deportivo del equipo de San Patricio del Chañar en los Juegos Neuquinos.",
     "originalTitle": "San Patricio del Chañar se consagró campeón provincial de vóley Sub 16 en los Juegos Neuquinos"
+  },
+  {
+    "id": "chanardigital-cerveza-haw-2026-12-09",
+    "status": "published",
+    "title": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica",
+    "section": "Economía",
+    "date": "2026-12-09",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/una-cerveza-de-san-patricio-del-chanar-obtuvo-la-medalla-de-plata-en-la-copa-patagonica.php",
+    "originalAuthor": "admin",
+    "localRelevance": "Reconocimiento a un producto de Cervecería HAW, emprendimiento de San Patricio del Chañar.",
+    "originalTitle": "Una cerveza de San Patricio del Chañar obtuvo la medalla de plata en la Copa Patagónica"
   },
   {
     "id": "chanardigital-posta-policial-2026-12-05",
@@ -106,5 +118,29 @@
     "originalAuthor": "admin",
     "localRelevance": "Posición informada por la seccional local de ATEN.",
     "originalTitle": "ATEN Chañar rechazó la propuesta salarial del Gobierno provincial"
+  },
+  {
+    "id": "chanardigital-gaming-cup-2026-11-18",
+    "status": "published",
+    "title": "Chañar Gaming Cup: los videojuegos tendrán su propio torneo en San Patricio del Chañar",
+    "section": "Cultura",
+    "date": "2026-11-18",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/11/chanar-gaming-cup-los-videojuegos-tendran-su-propio-torneo-en-san-patricio-del-chanar.php",
+    "originalAuthor": "admin",
+    "localRelevance": "Anuncio de un encuentro tecnológico y recreativo organizado en la localidad.",
+    "originalTitle": "Chañar Gaming Cup: los videojuegos tendrán su propio torneo en San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-cuervo-viejo-2026-07-01",
+    "status": "published",
+    "title": "Cuervo Viejo lanza su primer disco y marca un nuevo capítulo en el rock de San Patricio del Chañar",
+    "section": "Cultura",
+    "date": "2026-07-01",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/07/cuervo-viejo-lanza-su-primer-disco-y-marca-un-nuevo-capitulo-en-el-rock-de-san-patricio-del-chanar.php",
+    "originalAuthor": "admin",
+    "localRelevance": "Cobertura sobre una banda de rock de San Patricio del Chañar.",
+    "originalTitle": "Cuervo Viejo lanza su primer disco y marca un nuevo capítulo en el rock de San Patricio del Chañar"
   }
 ]
