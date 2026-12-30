@@ -10,7 +10,8 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 4. **Resolución del enlace:** se intenta obtener la URL del medio original. Si el enlace no se resuelve en el dominio esperado, se descarta.
 5. **Clasificación:** el algoritmo sugiere una sección a partir del título. Puede equivocarse y no reemplaza el criterio periodístico.
 6. **Publicación automática:** las coincidencias que superan los filtros técnicos se incorporan a data/news.json. La etiqueta automática indica detección algorítmica, no verificación humana independiente.
-7. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
+7. **Filtro de sensibilidad:** publicaciones que mencionen menores, violencia sexual, suicidio o femicidio quedan fuera de la publicación automática.
+8. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
 
 ## Publicación web y distribución
 - `scripts/prerender.mjs` genera el paquete público `dist/` con portada HTML, titulares, secciones, estadísticas, fuentes, CSS, JavaScript y los JSON que necesita el navegador.
