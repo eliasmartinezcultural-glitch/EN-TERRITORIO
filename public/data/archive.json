@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "edition": "San Patricio del Chañar",
-  "updated_at": "2026-12-29T20:30:35.652581+00:00",
+  "updated_at": "2026-12-30T01:40:50.307852+00:00",
   "retention_days": 365,
-  "count": 157,
+  "count": 160,
   "items": [
     {
       "title": "San Patricio del Chañar: imputaron a un motociclista por un choque en contramano y fuga en Navidad - Alerta Digital",
@@ -1503,6 +1503,40 @@
       "coverage_note": "La cantidad indica publicaciones detectadas sobre un tema similar; no equivale a confirmaciones independientes."
     },
     {
+      "title": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra - Shale24",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalVsQzU0N09uMW90alBrYmhISlEzMFJSY0hpdjd2X0tMT2xENVZZNXBJVm85M2VmWm5EMjBFVG4wX2V0SFJQZ1ZhbUJqTHBybjZEdlRvY19ZcEtiV3FsWWI4T0psNFY1UlhFNlNTQ0ZoZS1JMjdlWi1DakR3TEJQbGxOdFNDRVNDcGIwZmVwY0ZuSUtfa1EtTUM4WHJPSjZiTVFwNTh2eU9TMEdIM0kteGtESHgwbEJpOTJr0gHAAUFVX3lxTE8wdkZoTjlpcWNZaXJqWkdHdEZveEczQkJjTUlKUHYzbGQ5TTRNN3lNVXY5Mm00X3RxRHN2d0t0a2tQSkd1OFByWjFVZThpblBSa3k5Z1puczl2Y2xpNzFEVkFCWnpJZWpJNDdNVXV4UTZYSGJqQ0FOdFh4aVM3TGVPdXhlVnVmZnR0TU9Hd0t4YjVGZk4teXJxeThFOG9SbVZEYThTM2N3VDJrV0w3ZDRyZFdUTUo3enlPbnVsVE1INA?oc=5",
+      "summary": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra Shale24",
+      "source": "Shale24",
+      "publisher": "Shale24",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Seguridad y tránsito",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "4656f2cfe3a304e4",
+      "discovered_at": "2026-12-30T01:40:50.307852+00:00",
+      "freshness": "archivo",
+      "coverage_id": "f78ad2644c8d",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Shale24",
+          "title": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra - Shale24",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalVsQzU0N09uMW90alBrYmhISlEzMFJSY0hpdjd2X0tMT2xENVZZNXBJVm85M2VmWm5EMjBFVG4wX2V0SFJQZ1ZhbUJqTHBybjZEdlRvY19ZcEtiV3FsWWI4T0psNFY1UlhFNlNTQ0ZoZS1JMjdlWi1DakR3TEJQbGxOdFNDRVNDcGIwZmVwY0ZuSUtfa1EtTUM4WHJPSjZiTVFwNTh2eU9TMEdIM0kteGtESHgwbEJpOTJr0gHAAUFVX3lxTE8wdkZoTjlpcWNZaXJqWkdHdEZveEczQkJjTUlKUHYzbGQ5TTRNN3lNVXY5Mm00X3RxRHN2d0t0a2tQSkd1OFByWjFVZThpblBSa3k5Z1puczl2Y2xpNzFEVkFCWnpJZWpJNDdNVXV4UTZYSGJqQ0FOdFh4aVM3TGVPdXhlVnVmZnR0TU9Hd0t4YjVGZk4teXJxeThFOG9SbVZEYThTM2N3VDJrV0w3ZDRyZFdUTUo3enlPbnVsVE1INA?oc=5",
+          "summary": "San Patricio del Chañar ya tiene cuartel de bomberos: Phoenix aportó los fondos para terminar la obra Shale24",
+          "published_at": "2026-11-13T08:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
       "title": "Bomberos de San Patricio del Chañar estrenan su cuartel tras casi ocho años y suman una autobomba - Minuto Neuquén",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRm5HSmliVVBEZTFaTzNoZnAxWlpnSnU4UG1yaEhWbWEzTHFIOThLRXRqNk1WWV9kV0czNTVvei1uZHpXcTE1SmgxdTZPR0s2d2Mtd0pZUTg2Z2ZKeWZHSG1NNXR5N1pqbm1hM09XMW0tM2ZXMWdQR1RMempDMVZjcWVJMG16WWkyeUkyY3pvTkVFcUJEbTFWSE1saWN5bHRVNWFDOG4ybjBJeGZRU0J1alZ0ZnN1b3MtZnRtUEJsVGFiak5TTVVJRUN5WjQ1M1k4TWxFRFMtUXh1U3BNWm5DNDZpbUdIWG9XVnFSWVMwWQ?oc=5",
       "summary": "Bomberos de San Patricio del Chañar estrenan su cuartel tras casi ocho años y suman una autobomba Minuto Neuquén",
@@ -1851,6 +1885,40 @@
           "title": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar - Minuto Neuquén",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2xNeF9EMnN0TDBBanhCREJZOWd5cGVpeWZZU3NLLVNybWJWV09JOVlOcDJ4Q19Gc1hPRmFBUkZ6b0g5Y01qaGNHSzQyUDRhSVByRkFXU012N2xpQS1QN25UNkR6Z0NlMFlsWVBNRkJFWFAyQ2YxZDNRWlVXZ2FmcExOLXhvOUxQTDNiQU9ONWEySlJqcS1VOEZVOTRGVmxManpBQk00VGtfd3A1V1YxNEx1YjBaSXZHTG5ZUnNJS05WYm9DVVdkMThGYw?oc=5",
           "summary": "Investigan la muerte de un joven de 19 años en San Patricio del Chañar Minuto Neuquén",
+          "published_at": "2026-10-31T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación - Patagonia Press",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGVjUHU4WXhjRGp2REN5bmxicnFHVUt5ek9KaldrbmJYUXlsUVZPZTRveGl5VzlXTTBZRFhUWHoyY3ZYTG1oMktqczVQUGwtUmRpbjJBc25IU1VvMnl5X2xLVHNBTlU1c2RWSXV3a2FlWVF2NDlRRU14VWZ4ZldxaFJaS2ZLbkNleXJrN1lyT2ZHVXpteEFoV2dhTHc2dm82WTU2RjRLWnZreUUxc1k2VlRYUWUwc3Z5ZklGd2dwZXpJYjQ3ZHVLVEdXckJtOHluQ0NTRm5jaTZCZzlvUDRfMVVyS05YQXhxdjJMOA?oc=5",
+      "summary": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación Patagonia Press",
+      "source": "Patagonia Press",
+      "publisher": "Patagonia Press",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-10-31T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Actualidad local",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "0c8574b9b00f12c6",
+      "discovered_at": "2026-12-30T01:40:50.307852+00:00",
+      "freshness": "archivo",
+      "coverage_id": "318c6f48d3fb",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Patagonia Press",
+          "title": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación - Patagonia Press",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGVjUHU4WXhjRGp2REN5bmxicnFHVUt5ek9KaldrbmJYUXlsUVZPZTRveGl5VzlXTTBZRFhUWHoyY3ZYTG1oMktqczVQUGwtUmRpbjJBc25IU1VvMnl5X2xLVHNBTlU1c2RWSXV3a2FlWVF2NDlRRU14VWZ4ZldxaFJaS2ZLbkNleXJrN1lyT2ZHVXpteEFoV2dhTHc2dm82WTU2RjRLWnZreUUxc1k2VlRYUWUwc3Z5ZklGd2dwZXpJYjQ3ZHVLVEdXckJtOHluQ0NTRm5jaTZCZzlvUDRfMVVyS05YQXhxdjJMOA?oc=5",
+          "summary": "La muerte de un joven de 19 años en San Patricio del Chañar despertó nuevamente la preocupación Patagonia Press",
           "published_at": "2026-10-31T07:00:00+00:00"
         }
       ],
@@ -3021,6 +3089,40 @@
           "title": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante - Cutral Co al Instante",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2NzM3JqRFhsR1p1SGMxTG1DU09lSjNWazR3LU05dUxwWTZhMGNMNTVCM3JmeHBRT1dTUVpvT3lEQU4xd0JKMDlBM0xCbzMxbS1UUnRHWTJCS0xucjRqWE50U1BJN0h0Uk4tMWJVYjN2Nm5SbDBmbUc0YmpwbnBjdFdGZ2JFU1h3bTFBdnJKRlFmNWgxWVZzZURvOXBDbC1Ta0pHYzYxMTdhUnZtRVVGem9BRHgwWjFTMVkyc19UTDNmVUNHM2NEdjhwTFJndzRoVl8tbzVTa3R2SmFHVlBMM1hjWDJtVV9WZC10UHpZN2pxdWpEMzBsc1VR?oc=5",
           "summary": "Seis personas quedaron detenidas tras desarticular una organización dedicada al microtráfico en San Patricio del Chañar – Cutral Co al Instante Cutral Co al Instante",
+          "published_at": "2026-07-27T07:00:00+00:00"
+        }
+      ],
+      "coverage_level": "single_publication",
+      "coverage_note": "Se detectó una publicación para este tema en las fuentes consultadas."
+    },
+    {
+      "title": "Desbarataron una banda narco en San Patricio del Chañar: secuestraron cocaína, marihuana y detuvieron a seis personas - Patagonia Press",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVlRLS3hGdXBBaVdQUF9kd01BWlJHOWE3RndpZXpUalRiVURvNVMzbm1KV3oyQWppT1g1S0d6eUtJSmxRb2R5M0lycDhrUVZtUi1FWlJ0eEFtVjhyUVB2VlVoLWl4aHZ6cmM0S1NFbS0tcVV0Y3FXVm9neUhfTzBfMDc2dFVSaEQxS3gtdlM3Z3VJVE9QamxJazN1MEVDc0JPSWhVbExhTkhDRzFFa0owamlfS1VjODZlWVRtU2loNHZFVDNTMWdXNWtFMDlwdDdDNEJXX19kTkR2MEtFTU5tV0ZLN2RTZWt2RnpaY2oyb3ppZw?oc=5",
+      "summary": "Desbarataron una banda narco en San Patricio del Chañar: secuestraron cocaína, marihuana y detuvieron a seis personas Patagonia Press",
+      "source": "Patagonia Press",
+      "publisher": "Patagonia Press",
+      "source_domain": "news.google.com",
+      "publisher_domain": "",
+      "link_provider": "agregador",
+      "published_at": "2026-07-27T07:00:00+00:00",
+      "provider": "Google News RSS",
+      "scope": "local",
+      "location": "San Patricio del Chañar",
+      "category": "Seguridad y tránsito",
+      "relevance": 93,
+      "editorial_status": "referencia_detectada_no_verificada",
+      "locality_match": "mencion_explicita",
+      "id": "d67deb0221110a53",
+      "discovered_at": "2026-12-30T01:40:50.307852+00:00",
+      "freshness": "archivo",
+      "coverage_id": "32967672a71f",
+      "coverage_count": 1,
+      "coverage_sources": [
+        {
+          "source": "Patagonia Press",
+          "title": "Desbarataron una banda narco en San Patricio del Chañar: secuestraron cocaína, marihuana y detuvieron a seis personas - Patagonia Press",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVlRLS3hGdXBBaVdQUF9kd01BWlJHOWE3RndpZXpUalRiVURvNVMzbm1KV3oyQWppT1g1S0d6eUtJSmxRb2R5M0lycDhrUVZtUi1FWlJ0eEFtVjhyUVB2VlVoLWl4aHZ6cmM0S1NFbS0tcVV0Y3FXVm9neUhfTzBfMDc2dFVSaEQxS3gtdlM3Z3VJVE9QamxJazN1MEVDc0JPSWhVbExhTkhDRzFFa0owamlfS1VjODZlWVRtU2loNHZFVDNTMWdXNWtFMDlwdDdDNEJXX19kTkR2MEtFTU5tV0ZLN2RTZWt2RnpaY2oyb3ppZw?oc=5",
+          "summary": "Desbarataron una banda narco en San Patricio del Chañar: secuestraron cocaína, marihuana y detuvieron a seis personas Patagonia Press",
           "published_at": "2026-07-27T07:00:00+00:00"
         }
       ],
