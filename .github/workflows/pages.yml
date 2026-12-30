@@ -6,6 +6,7 @@ on:
       - "index.html"
       - "styles.css"
       - "app.js"
+      - "scripts/prerender.mjs"
       - "data/**"
       - "assets/**"
       - ".nojekyll"
@@ -28,6 +29,8 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Pre-renderizar la edición para buscadores y carga inicial
+        run: node scripts/prerender.mjs
       - name: Preparar sitio
         uses: actions/upload-pages-artifact@v3
         with:
