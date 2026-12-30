@@ -174,5 +174,20 @@
     "description": "Medio sectorial con publicaciones sobre proyectos cercanos a la localidad.",
     "verified": true,
     "status": "active"
+  },
+  {
+    "id": "ministerio-salud-neuquen",
+    "name": "Ministerio de Salud de Neuquén",
+    "aliases": [
+      "Ministerio de Salud de Neuquén",
+      "Salud Neuquén",
+      "Ministerio de Salud"
+    ],
+    "type": "Organismo público provincial",
+    "url": "https://salud.neuquen.gob.ar/",
+    "coverage": "Hospital Dra. Alicia Cruz, campañas sanitarias, atención y servicios de salud en San Patricio del Chañar",
+    "description": "Fuente oficial provincial con información sanitaria que menciona al hospital y a la localidad.",
+    "verified": true,
+    "status": "active"
   }
 ]

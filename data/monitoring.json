@@ -22,13 +22,14 @@
     "site:sanpatricio.gob.ar \"San Patricio del Chañar\"",
     "site:policiadelneuquen.gob.ar \"San Patricio del Chañar\"",
     "site:universidadcalf.com \"San Patricio del Chañar\"",
-    "\"Puesto Chañar\" OR \"Fiesta Provincial del Pelón\" OR \"Chacra Municipal Valles del Chañar\" OR \"Dique El Chañar\""
+    "\"Puesto Chañar\" OR \"Fiesta Provincial del Pelón\" OR \"Chacra Municipal Valles del Chañar\" OR \"Dique El Chañar\"",
+    "site:salud.neuquen.gob.ar \"San Patricio del Chañar\""
   ],
   "maxItemsPerQuery": 20,
-  "retentionDays": 120,
+  "retentionDays": 45,
   "maxAutoPublishedPerRun": 12,
   "publicationPolicy": "automatic-high-confidence",
-  "note": "20 consultas por ciclo horario sobre 16 fuentes registradas. La coincidencia local se busca en el título y el extracto RSS; solo se publica si el enlace canónico del medio se resuelve y la fuente está activa.",
+  "note": "21 consultas por ciclo horario sobre 17 fuentes registradas. Se buscan menciones locales en títulos y extractos RSS. Solo se publica si la fuente está activa, la fecha tiene hasta 45 días, la coincidencia local es inequívoca y la URL original se resuelve.",
   "resolveConcurrency": 2,
   "resolveDelayMs": 500
 }
