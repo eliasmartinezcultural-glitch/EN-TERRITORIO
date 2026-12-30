@@ -145,3 +145,15 @@ const feed = [
   "</rss>"
 ].join("\n") + "\n";
 await writeFile("dist/feed.xml", feed, "utf8");
+
+const siteUrl = "https://eliasmartinezcultural-glitch.github.io/EN-TERRITORIO/";
+const sitemap = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  "  <url><loc>" + siteUrl + "</loc><lastmod>" + localToday + "</lastmod></url>",
+  "</urlset>"
+].join("\n") + "\n";
+await Promise.all([
+  writeFile("dist/sitemap.xml", sitemap, "utf8"),
+  writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + siteUrl + "sitemap.xml\n", "utf8")
+]);
