@@ -1,0 +1,173 @@
+{
+  "version": "1.0",
+  "locale": "es-AR",
+  "purpose": "Identificar publicaciones que mencionen de forma inequívoca a San Patricio del Chañar o entidades locales confirmadas.",
+  "directPhrases": [
+    {
+      "phrase": "San Patricio del Chañar",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "San Patricio del Chanar",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "El Chañar",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "El Chanar",
+      "scope": "San Patricio del Chañar"
+    }
+  ],
+  "localEntities": [
+    {
+      "phrase": "Escuela Pehuén",
+      "scope": "Escuela Pehuén · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Escuela de Fútbol Playa Pehuén",
+      "scope": "Escuela de Fútbol Playa Pehuén · San Patricio del Chañar"
+    },
+    {
+      "phrase": "ATEN Chañar",
+      "scope": "ATEN Chañar"
+    },
+    {
+      "phrase": "Club San Patricio del Chañar",
+      "scope": "Club San Patricio del Chañar"
+    },
+    {
+      "phrase": "Chañar Gaming Cup",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "Cuervo Viejo",
+      "scope": "Proyecto musical local · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Cervecería HAW",
+      "scope": "Cervecería HAW · San Patricio del Chañar"
+    }
+  ],
+  "contextualTerms": [
+    "Parque Industrial",
+    "Picada 3 y Medio",
+    "Picada 5 Norte",
+    "Loteo Social",
+    "Punta Sierra",
+    "balneario municipal",
+    "Comisaría 13",
+    "Hospital Dra. Alicia Cruz",
+    "Hospital San Patricio del Chañar",
+    "avenida Ingeniero Gasparri",
+    "calle Lago Nahuel Huapi",
+    "Ruta Provincial 7",
+    "EPEA 3"
+  ],
+  "rule": "Los términos contextuales no habilitan por sí solos la publicación automática. Deben aparecer junto a una frase directa o entidad local identificada en el título. 'Chañar' aislado, 'Vaca Muerta', 'Neuquén' y 'Añelo' no son identificadores suficientes.",
+  "sections": {
+    "Policiales": [
+      "policía",
+      "comisaría",
+      "fiscalía",
+      "fiscal",
+      "justicia",
+      "detuvieron",
+      "detenido",
+      "demorado",
+      "robo",
+      "asalto",
+      "choque",
+      "siniestro",
+      "accidente",
+      "violencia",
+      "prisión preventiva",
+      "imputado",
+      "allanamiento"
+    ],
+    "Política": [
+      "intendente",
+      "concejo",
+      "concejal",
+      "elecciones",
+      "candidato",
+      "candidata",
+      "municipalidad",
+      "ordenanza",
+      "gestión",
+      "gobierno",
+      "boleta única"
+    ],
+    "Economía": [
+      "producción",
+      "productor",
+      "empresa",
+      "inversión",
+      "empleo",
+      "trabajo",
+      "comercio",
+      "exportación",
+      "industria",
+      "viñedo",
+      "bodega",
+      "fruticultura",
+      "agro"
+    ],
+    "Deportes": [
+      "deporte",
+      "fútbol",
+      "fútbol playa",
+      "club",
+      "torneo",
+      "campeonato",
+      "atleta",
+      "deportista",
+      "vóley",
+      "voley",
+      "rally"
+    ],
+    "Cultura": [
+      "cultura",
+      "música",
+      "artista",
+      "festival",
+      "fiesta",
+      "teatro",
+      "libro",
+      "muestra",
+      "artesanía",
+      "patrimonio",
+      "gaming"
+    ],
+    "Servicios": [
+      "agua",
+      "cloaca",
+      "gas",
+      "electricidad",
+      "corte",
+      "tránsito",
+      "ruta",
+      "hospital",
+      "salud",
+      "escuela",
+      "educación",
+      "alerta",
+      "pronóstico",
+      "recolección"
+    ],
+    "Sociedad": [
+      "vecinos",
+      "comunidad",
+      "barrio",
+      "familia",
+      "inauguró",
+      "obra pública",
+      "vivienda",
+      "reclamo",
+      "servicio",
+      "posta",
+      "agua potable"
+    ]
+  }
+}
