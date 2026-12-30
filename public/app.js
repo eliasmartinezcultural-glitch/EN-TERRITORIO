@@ -1,6 +1,6 @@
 const $=selector=>document.querySelector(selector);
 const grid=$('#news-grid'),featuredSlot=$('#featured-slot'),searchNode=$('#search');
-let allItems=[],archiveItems=null,viewMode='latest',activeFilter='Todas',installPrompt=null;
+let allItems=[],archiveItems=null,viewMode='latest',activeFilter='Todas',installPrompt=null,currentSort='recent',visibleLimit=18;
 const categories=['Todas','Comunidad','Economía y producción','Política y gestión','Deportes','Cultura y agenda','Seguridad y tránsito','Ambiente y territorio'];
 function escapeHTML(value=''){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function safeDate(value,options={dateStyle:'medium'}){if(!value)return 'Fecha no informada';const d=new Date(value);return Number.isNaN(d.getTime())?'Fecha no informada':new Intl.DateTimeFormat('es-AR',options).format(d);}
@@ -104,19 +104,24 @@ function updateDailyDate(){
 function render(){
  const term=searchNode.value.trim().toLocaleLowerCase('es');
  const sourceItems=viewMode==='archive'?(archiveItems||[]):allItems;
- const filtered=sourceItems.filter(item=>(activeFilter==='Todas'||item.category===activeFilter)&&((item.title+' '+(item.summary||'')+' '+(item.source||'')+' '+(item.category||'')).toLocaleLowerCase('es').includes(term)));
+ let filtered=sourceItems.filter(item=>(activeFilter==='Todas'||item.category===activeFilter)&&((item.title+' '+(item.summary||'')+' '+(item.source||'')+' '+(item.category||'')+' '+(item.source_domain||'')).toLocaleLowerCase('es').includes(term));
+ filtered.sort((a,b)=>{if(currentSort==='coverage')return Number(b.coverage_count||1)-Number(a.coverage_count||1)||(b.published_at||'').localeCompare(a.published_at||'');if(currentSort==='oldest')return (a.published_at||'').localeCompare(b.published_at||'');if(currentSort==='source')return String(a.source||'').localeCompare(String(b.source||''),'es')||(b.published_at||'').localeCompare(a.published_at||'');return (b.published_at||'').localeCompare(a.published_at||'');});
  const grouped=[],seenGroups=new Set();
  filtered.forEach(item=>{const key=item.coverage_id||item.id||item.url;if(seenGroups.has(key))return;seenGroups.add(key);grouped.push(item);});
  const visible=grouped;
+ const pageItems=visible.slice(0,visibleLimit);
  $('#result-count').textContent=visible.length+' TEMAS';
+ $('#pagination-status').textContent=visible.length>pageItems.length?'Mostrando '+pageItems.length+' de '+visible.length+' temas':'';
+ $('#load-more').hidden=pageItems.length>=visible.length;
+ $('#load-more').textContent='VER '+Math.min(18,visible.length-pageItems.length)+' MÁS ↓';
  const showLead=viewMode==='latest'&&activeFilter==='Todas'&&!term&&visible.length>0;
  if(showLead){
    const lead=visible[0];
    featuredSlot.innerHTML='<article class="featured"><div class="featured-copy"><span class="featured-label">✦ DESTACADO EN LA EDICIÓN</span><h3>'+escapeHTML(lead.title)+'</h3><p>'+escapeHTML(lead.summary||'Una referencia local detectada por el sistema. Ingresá a la fuente para consultar la publicación completa.')+'</p>'+coverageBlock(lead)+'<a href="'+escapeHTML(safeUrl(lead.url))+'" target="_blank" rel="noopener noreferrer">'+(lead.link_provider==='agregador'?'ABRIR PUBLICACIÓN ↗':'LEER EN LA FUENTE ORIGINAL ↗')+'</a></div><div class="featured-side"><span>'+escapeHTML(lead.category||'ACTUALIDAD LOCAL')+'</span><strong>'+escapeHTML(ageLabel(lead.published_at))+'</strong></div></article>';
-   grid.innerHTML=visible.slice(1).map(articleCard).join('');
+   grid.innerHTML=pageItems.slice(1).map(articleCard).join('');
  }else{
    featuredSlot.innerHTML='';
-   grid.innerHTML=visible.map(articleCard).join('');
+   grid.innerHTML=pageItems.map(articleCard).join('');
  }
  if(!visible.length)grid.innerHTML='<div class="empty">No encontramos referencias para esta búsqueda.<br>Probá con otra palabra o seleccioná otro tema.</div>';
 }
@@ -152,13 +157,15 @@ async function loadEdition(){
   grid.innerHTML='<div class="empty">No pudimos cargar la edición. Si ya visitaste el sitio, puede haber una versión anterior disponible sin conexión.</div>';
  }
 }
-document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;render();}));
-searchNode.addEventListener('input',render);
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;visibleLimit=18;render();}));
+searchNode.addEventListener('input',()=>{visibleLimit=18;render();});
+$('#sort-news').addEventListener('change',event=>{currentSort=event.target.value;visibleLimit=18;render();});
+$('#load-more').addEventListener('click',()=>{visibleLimit+=18;render();});
 $('#archive-toggle').addEventListener('click',toggleArchive);
 async function toggleArchive(){
  const button=$('#archive-toggle');
  if(viewMode==='archive'){
-  viewMode='latest';button.textContent='VER ARCHIVO HISTÓRICO ↗';$('#view-label').textContent='ÚLTIMAS REFERENCIAS';$('#news-count').textContent=String(allItems.length);render();return;
+  viewMode='latest';visibleLimit=18;button.textContent='VER ARCHIVO HISTÓRICO ↗';$('#view-label').textContent='ÚLTIMAS REFERENCIAS';$('#news-count').textContent=String(allItems.length);render();return;
  }
  button.disabled=true;button.textContent='CARGANDO ARCHIVO…';
  try{
@@ -167,7 +174,7 @@ async function toggleArchive(){
    if(!response.ok)throw new Error('Archivo no disponible');
    const data=await response.json();archiveItems=Array.isArray(data.items)?data.items:[];
   }
-  viewMode='archive';$('#news-count').textContent=String(archiveItems.length);$('#view-label').textContent='ARCHIVO HISTÓRICO · '+archiveItems.length+' REFERENCIAS';
+  viewMode='archive';visibleLimit=18;$('#news-count').textContent=String(archiveItems.length);$('#view-label').textContent='ARCHIVO HISTÓRICO · '+archiveItems.length+' REFERENCIAS';
   button.textContent='← VOLVER A ÚLTIMAS NOTICIAS';render();
  }catch(error){button.textContent='ARCHIVO NO DISPONIBLE';}
  finally{button.disabled=false;}
