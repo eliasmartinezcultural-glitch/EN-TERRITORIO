@@ -12,7 +12,7 @@ const tag=(block,name)=>decode(block.match(new RegExp("<"+name+"(?:\\s[^>]*)?>([
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function sourceInfo(block){const match=block.match(/<source\b([^>]*)>([\s\S]*?)<\/source>/i);return{name:decode(match?.[2]||""),url:decode((match?.[1]||"").match(/\burl=["']([^"']+)["']/i)?.[1]||"")};}
 function cleanHeadline(value,sourceName){const suffix=" - "+String(sourceName||"").trim();return suffix.length>3&&normalize(value).endsWith(normalize(suffix))?String(value).slice(0,String(value).lastIndexOf(" - ")).trim():String(value||"").trim();}
-function localMatch(title,sourceName){const text=normalize(title);for(const item of [...keywords.directPhrases,...keywords.localEntities])if(text.includes(normalize(item.phrase)))return item;if(normalize(sourceName)==="chanar digital"&&text.includes("el chanar"))return{phrase:"El Chañar",scope:"San Patricio del Chañar · fuente local"};return null;}
+function localMatch(title){const text=normalize(title);for(const item of [...keywords.directPhrases,...keywords.localEntities])if(text.includes(normalize(item.phrase)))return item;return null;}
 function classify(title){const text=normalize(title);for(const section of ["Policiales","Política","Deportes","Cultura","Economía","Servicios","Sociedad"])if((keywords.sections[section]||[]).some(word=>text.includes(normalize(word))))return section;return"Actualidad";}
 function sourceMatch(name){const target=normalize(name);return sources.find(source=>source.verified===true&&source.status==="active"&&[source.name,...(source.aliases||[])].some(alias=>normalize(alias)===target))||null;}
 const hostOf=value=>{try{return new URL(value).hostname.toLowerCase().replace(/^www\./,"");}catch{return"";}};
@@ -28,7 +28,7 @@ for(const query of config.queries){
   let response;for(let attempt=0;attempt<2;attempt++){response=await fetch(feed,{signal:AbortSignal.timeout(12000),headers:{"User-Agent":"EN-TERRITORIO-local-news-monitor/2.2","Accept":"application/rss+xml, application/xml, text/xml"}});if(response.status!==429||attempt===1)break;await sleep(1800);}
   if(!response.ok)throw new Error("HTTP "+response.status);
   const xml=await response.text(),entries=[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0,config.maxItemsPerQuery||20);
-  for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),description=tag(item,"description"),local=localMatch(title+" "+description,sourceData.name);
+  for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),description=tag(item,"description"),local=localMatch(title);
    if(!title||!rawUrl||!date||!local||!source){rejected++;if(!title)rejectedReasons.title++;if(!rawUrl)rejectedReasons.url++;if(!date)rejectedReasons.date++;if(!local)rejectedReasons.local++;if(!source)rejectedReasons.source++;continue;}
    const titleKey=normalize(title)+"|"+normalize(source.name);if(existingTitleKeys.has(titleKey)){duplicateSkipped++;continue;}
    candidates.push({title,rawUrl,date,source,local,sourceHost:hostOf(sourceData.url),titleKey});
