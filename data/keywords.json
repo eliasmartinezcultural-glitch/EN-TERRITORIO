@@ -168,6 +168,58 @@
     {
       "phrase": "Cementerio de El Chañar",
       "scope": "Cementerio de San Patricio del Chañar"
+    },
+    {
+      "phrase": "Centro de Educación Física N° 10",
+      "scope": "CEF N° 10 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "CEF 10",
+      "scope": "CEF N° 10 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "EPET N° 26",
+      "scope": "EPET 26 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Campus Educativo Municipal",
+      "scope": "Campus Educativo Municipal · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Cuartel Central 31",
+      "scope": "Bomberos Voluntarios · Central 31"
+    },
+    {
+      "phrase": "Central 31",
+      "scope": "Bomberos Voluntarios · Central 31"
+    },
+    {
+      "phrase": "Toma La Costa",
+      "scope": "Toma La Costa · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Parque Industrial Verde",
+      "scope": "Parque Industrial Verde · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Parque Industrial Sustentable",
+      "scope": "Parque Industrial Sustentable · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Picada 16",
+      "scope": "Picada 16 · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Casa de Turismo",
+      "scope": "Casa de Turismo · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Galpón Municipal Lisandro Núñez",
+      "scope": "Galpón Municipal Lisandro Núñez · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Calle Arroyo Covunco",
+      "scope": "Calle Arroyo Covunco · San Patricio del Chañar"
     }
   ],
   "contextualTerms": [
