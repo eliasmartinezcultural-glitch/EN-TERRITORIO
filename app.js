@@ -19,7 +19,8 @@ function renderSources(){const grid=$("#sourcesGrid");$("#directoryCount").textC
 function renderStats(){const items=state.items;$("#totalNews").textContent=items.length;const dates=items.map(x=>x.date).sort();$("#latestDate").textContent=dates.length?new Intl.DateTimeFormat("es-AR",{day:"2-digit",month:"short"}).format(new Date(dates[dates.length-1]+"T12:00:00")).toLocaleUpperCase("es-AR"):"—"}
 function setSection(v){state.section=v;$$("[data-filter]").forEach(b=>b.classList.toggle("selected",b.dataset.filter===v));$$(".nav-inner [data-section]").forEach(a=>a.classList.toggle("active",a.dataset.section===v));renderNews()}
 const menu=$("#menuToggle"),nav=$(".main-nav");menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"×":"☰"});
-$$(".nav-inner a").forEach(a=>a.addEventListener("click",()=>{if(a.dataset.section)setSection(a.dataset.section);nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰"}));
+$(".nav-inner a").forEach(a=>a.addEventListener("click",()=>{if(a.dataset.section)setSection(a.dataset.section);nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰"}));
+$(".deck-card[data-section]").forEach(a=>a.addEventListener("click",()=>setSection(a.dataset.section)));
 $$("[data-filter]").forEach(b=>b.addEventListener("click",()=>setSection(b.dataset.filter)));
 $("#searchInput").addEventListener("input",e=>{state.query=e.target.value;renderNews()});
 $("#monthFilter").addEventListener("change",e=>{state.month=e.target.value;renderNews()});
