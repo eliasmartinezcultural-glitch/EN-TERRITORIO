@@ -247,7 +247,26 @@
       "violencia",
       "prisión preventiva",
       "imputado",
-      "allanamiento"
+      "allanamiento",
+      "pena condicional",
+      "penas condicionales",
+      "vender droga",
+      "droga",
+      "narcotráfico",
+      "tráfico de drogas",
+      "desaparecidos",
+      "búsqueda de desaparecidos",
+      "investigación judicial",
+      "exhumación",
+      "portación",
+      "arma de fuego",
+      "condena",
+      "condenados",
+      "tenencia de armas",
+      "detenidos",
+      "detenida",
+      "acusados",
+      "acusada"
     ],
     "Política": [
       "intendente",
@@ -260,7 +279,19 @@
       "ordenanza",
       "gestión",
       "gobierno",
-      "boleta única"
+      "boleta única",
+      "Silvana Cerda",
+      "Gonzalo Núñez",
+      "Carlos Méndez",
+      "Lucas Werro",
+      "Ramón Soto",
+      "reelección",
+      "reelecto",
+      "propuesta para San Patricio del Chañar",
+      "rematan los restos de un parque automotor",
+      "candidatura",
+      "candidato a intendente",
+      "candidata a intendente"
     ],
     "Economía": [
       "producción",
@@ -275,7 +306,15 @@
       "viñedo",
       "bodega",
       "fruticultura",
-      "agro"
+      "agro",
+      "crece al ritmo de Vaca Muerta",
+      "crecimiento económico",
+      "actividad hidrocarburífera",
+      "hidrocarburos",
+      "actividad petrolera",
+      "parque industrial",
+      "inversión privada",
+      "desarrollo productivo"
     ],
     "Deportes": [
       "deporte",
@@ -301,7 +340,11 @@
       "muestra",
       "artesanía",
       "patrimonio",
-      "gaming"
+      "gaming",
+      "sunset",
+      "gastronomía",
+      "evento",
+      "entre viñedos"
     ],
     "Servicios": [
       "agua",
@@ -314,13 +357,20 @@
       "hospital",
       "salud",
       "escuela",
-      "educación",
       "alerta",
       "pronóstico",
       "recolección",
       "dique",
       "caudal",
-      "erogará"
+      "erogará",
+      "suministro eléctrico",
+      "eléctrico",
+      "eléctrica",
+      "servicio eléctrico",
+      "caudal del río",
+      "red cloacal",
+      "cloacas",
+      "parque automotor municipal"
     ],
     "Sociedad": [
       "vecinos",
@@ -340,7 +390,9 @@
       "capacitación",
       "formación",
       "estudiantes",
-      "campus"
+      "campus",
+      "educación ambiental",
+      "escuela"
     ]
   }
 }
