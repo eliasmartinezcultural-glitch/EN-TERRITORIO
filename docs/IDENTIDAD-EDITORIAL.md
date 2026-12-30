@@ -12,14 +12,14 @@ Una publicación ingresa únicamente si:
 
 Que un tema ocurra en Neuquén o sea de interés general no alcanza. Si no puede explicarse el vínculo local, queda afuera.
 
-## Modelo de publicación
-- Conservar el título original o identificar claramente cualquier adaptación.
-- Identificar medio de origen y autor/a cuando esté disponible.
-- Enlazar directamente a la publicación original.
-- Redactar una bajada breve y propia; no copiar el artículo ni reproducirlo sustancialmente.
-- Explicar por qué la cobertura importa para San Patricio del Chañar.
-- Mostrar fecha de publicación y categoría.
-- Usar imágenes solo con autorización, licencia o permiso de uso verificable. Preferir no usar imagen antes que reutilizar una sin derechos claros.
+## Modelo de publicación actual
+- El monitor detecta coincidencias territoriales y clasifica la publicación de manera automática.
+- Conservar el título original, fecha, medio, autoría disponible, sección y vínculo local.
+- Enlazar directamente a la publicación original y mostrar con claridad quién publicó la cobertura.
+- No copiar el artículo ni reproducir fotografías, videos o audios sin autorización o licencia.
+- No inventar bajadas, resúmenes, citas, autores ni contexto que no esté comprobado.
+- La ficha automática no equivale a una verificación humana independiente del hecho.
+- Si en el futuro se incorporan coberturas propias, deberán identificarse como producción de EN TERRITORIO y separarse de las publicaciones de terceros.
 
 ## Lo que no hacemos
 - No inventamos, reescribimos como propias ni republicamos artículos completos.
