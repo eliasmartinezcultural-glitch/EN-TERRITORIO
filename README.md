@@ -12,6 +12,7 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 - `scripts/collect.py`: motor de consulta, normalización, clasificación, deduplicación y generación de datos.
 - `config/sources.json`: consultas y límites territoriales.
 - `tests/`: pruebas automatizadas del motor.
+- La interfaz incluye búsqueda ampliada, orden cronológico/por circulación/medio y paginación progresiva para evitar cargar cientos de tarjetas de una sola vez.
 - `.github/workflows/diario.yml`: pruebas, recopilación y despliegue.
 - `docs/ARQUITECTURA.md`: diseño técnico, criterios de datos y hoja de ruta.
 
@@ -20,7 +21,7 @@ Plataforma en desarrollo y validación. El objetivo es detectar referencias púb
 1. GitHub Actions inicia el ciclo cada 30 minutos o por ejecución manual.
 2. Se ejecutan las pruebas automáticas.
 3. El recopilador consulta Google News RSS y GDELT mediante endpoints públicos.
-4. Se normalizan fechas y enlaces, se filtra por mención explícita de San Patricio del Chañar y se agrupan duplicados.
+4. Se normalizan fechas y enlaces; los enlaces de Google News intentan resolverse al dominio editorial original y conservan el enlace del agregador como respaldo; se filtra por mención explícita de San Patricio del Chañar y se agrupan duplicados.
 5. Se generan indicadores de estado, conteos y errores por proveedor.
 6. Se integra la edición al archivo histórico de hasta 365 días y 2.000 referencias.
 7. Se validan los JSON, la sintaxis JavaScript, el manifiesto y los recursos offline.
