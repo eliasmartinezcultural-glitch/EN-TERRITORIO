@@ -5,6 +5,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: monitor-local-news
   cancel-in-progress: false
@@ -20,6 +22,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Validar archivo editorial y fuentes
+        run: node scripts/validate-news.mjs
       - name: Comprobar sintaxis del colector
         run: node --check scripts/collect-inbox.mjs
       - name: Buscar publicaciones relacionadas con Chañar
@@ -35,3 +39,15 @@ jobs:
           git add data/inbox.json
           git commit -m "Actualizar bandeja de noticias locales"
           git push
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Preparar sitio actualizado
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publicar bandeja y directorio actualizados
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
