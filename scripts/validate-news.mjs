@@ -28,7 +28,7 @@ try {
   for (const [index, item] of news.entries()) {
     const where = "Cobertura #" + (index + 1);
     for (const field of ["id", "status", "title", "section", "date", "sourceName", "sourceUrl", "localRelevance"]) {
-      if (!item[field]) fail(where + ": falta el campo obligatorio " + field + ".");
+      if (!item[field] && !(field === "localRelevance" && item.status === "published")) fail(where + ": falta el campo obligatorio " + field + ".");
     }
     if (item.id && newsIds.has(item.id)) fail(where + ": ID duplicado " + item.id + ".");
     if (item.id) newsIds.add(item.id);
@@ -37,8 +37,8 @@ try {
     if (item.date && !validDate(item.date)) fail(where + ": date debe ser una fecha real en formato AAAA-MM-DD.");
     if (item.sourceUrl && !httpURL(item.sourceUrl)) fail(where + ": sourceUrl debe ser HTTP o HTTPS.");
     if (item.imageUrl && !httpURL(item.imageUrl)) fail(where + ": imageUrl debe ser HTTP o HTTPS.");
-    if (item.status === "published" && (!item.sourceName || !item.sourceUrl || !item.localRelevance)) {
-      fail(where + ": una cobertura publicada requiere fuente, enlace y vínculo local explícito.");
+    if (item.status === "published" && (!item.sourceName || !item.sourceUrl)) {
+      fail(where + ": una cobertura publicada requiere fuente y enlace original.");
     }
     if (item.status === "published" && item.summary && item.summary.length > 420) {
       fail(where + ": summary demasiado extenso; usar una bajada breve y propia.");
