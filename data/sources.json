@@ -88,5 +88,35 @@
     "description": "Fuente institucional provincial. Sus publicaciones se identifican como información oficial.",
     "verified": true,
     "status": "active"
+  },
+  {
+    "id": "neuquen-al-instante",
+    "name": "Neuquén al instante",
+    "type": "Portal periodístico provincial",
+    "url": "https://www.neuquenalinstante.com.ar/",
+    "coverage": "Coberturas provinciales y publicaciones vinculadas con San Patricio del Chañar",
+    "description": "Portal regional con coberturas sobre instituciones y actividad local.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "vaca-muerta-news",
+    "name": "Vaca Muerta News",
+    "type": "Portal periodístico regional",
+    "url": "https://www.vacamuertanews.com/",
+    "coverage": "Información de Vaca Muerta y localidades de su área de influencia, incluida San Patricio del Chañar",
+    "description": "Medio regional con publicaciones sobre rutas, servicios y actividad productiva local.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "econojournal",
+    "name": "EconoJournal",
+    "type": "Medio especializado en energía y economía",
+    "url": "https://econojournal.com.ar/",
+    "coverage": "Política, economía y actividad energética con impacto directo en San Patricio del Chañar",
+    "description": "Medio especializado con coberturas que mencionan la localidad y su relación con Vaca Muerta.",
+    "verified": true,
+    "status": "active"
   }
 ]
