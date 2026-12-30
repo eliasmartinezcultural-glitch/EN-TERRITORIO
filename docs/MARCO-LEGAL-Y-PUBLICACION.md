@@ -25,9 +25,16 @@ EN TERRITORIO es un índice digital automatizado de publicaciones de terceros vi
 - **Argentina — Ley 25.326 de Protección de Datos Personales.** Aplicar finalidad, pertinencia, calidad, seguridad y confidencialidad. Evitar convertir las noticias en perfiles o bases de datos personales.
 - **Unión Europea — Directiva (UE) 2019/790, artículo 15.** Reconoce derechos específicos de editores de publicaciones de prensa para determinados usos en línea, pero excluye los actos de hiperenlace y el uso de palabras individuales o extractos muy breves dentro de su ámbito. No debe extrapolarse como regla mundial.
 - **Convenio de Berna.** Marco internacional de protección de obras literarias y artísticas, aplicado mediante las legislaciones nacionales. Los alcances y excepciones dependen de cada jurisdicción.
+- **Unión Europea — Reglamento General de Protección de Datos (RGPD/GDPR), Reglamento (UE) 2016/679.** Si el tratamiento entra en su ámbito territorial, aplicar licitud, transparencia, limitación de finalidad, minimización, exactitud, limitación de conservación, seguridad y responsabilidad proactiva.
+- **Estados Unidos — Copyright Act, sección 512 (DMCA).** Puede resultar relevante para servicios alcanzados por la normativa estadounidense y contempla un procedimiento de notificación y retiro de material presuntamente infractor. No es una regla universal ni sustituye el análisis de la ley aplicable.
 
 ## Criterio de automatización
 
 La publicación automática solo se habilita si se cumplen todas estas condiciones: fecha válida y reciente, fuente registrada y activa, título con una identificación local inequívoca, URL canónica del medio de origen y ausencia de duplicado. Si falla una condición, el sistema descarta la coincidencia y conserva las publicaciones ya incorporadas.
 
 Este documento establece reglas de producto. Antes de monetizar, sindicar contenido o incorporar material de terceros, corresponde una revisión jurídica profesional en las jurisdicciones relevantes.
+
+
+## Dependencia técnica de enlaces
+
+El monitor utiliza `@webcrawlerapi/google-news-url-resolver` (versión 0.1.0, licencia MIT) para convertir los enlaces agregadores de Google News en URLs de los medios originales. El resolvedor depende de un mecanismo interno no documentado por Google y puede verse afectado por cambios, límites de frecuencia o bloqueos. Si no obtiene una URL del medio, no publica esa ficha.
