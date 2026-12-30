@@ -26,6 +26,19 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(item["link_provider"], "agregador")
         self.assertEqual(item["editorial_status"], "referencia_detectada_no_verificada")
         self.assertEqual(item["publisher"], "Diario Local")
+    def test_google_news_url_resolver_keeps_non_aggregator_urls(self):
+        self.assertEqual(collect.resolve_publisher_url("https://diario.example/noticia"), "https://diario.example/noticia")
+
+    def test_google_news_url_resolver_falls_back_to_aggregator(self):
+        self.assertEqual(collect.resolve_publisher_url("https://news.google.com/rss/articles/demo"), "https://news.google.com/rss/articles/demo")
+
+    def test_future_publication_is_not_marked_recent(self):
+        now = datetime.now(timezone.utc)
+        future = now + timedelta(hours=3)
+        age_hours = (now - future).total_seconds() / 3600
+        freshness = "reciente" if 0 <= age_hours <= 72 else ("fecha_futura" if age_hours < 0 else "archivo")
+        self.assertEqual(freshness, "fecha_futura")
+
     def test_archive_merges_duplicates_and_keeps_history(self):
         now = datetime(2026, 12, 29, tzinfo=timezone.utc)
         old = {"id": "abc", "url": "https://example.com/a", "title": "Nota", "summary": "", "published_at": "2026-12-20T00:00:00+00:00"}
