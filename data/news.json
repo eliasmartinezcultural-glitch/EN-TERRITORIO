@@ -1,5 +1,29 @@
 [
   {
+    "id": "chanardigital-agua-potable-2026-12-30",
+    "status": "published",
+    "title": "El agua: un problema sin solución en San Patricio del Chañar",
+    "section": "Sociedad",
+    "date": "2026-12-30",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/el-agua-un-proble-sin-solucion-en-san-patricio-del-chanar.php",
+    "originalAuthor": "Editorial",
+    "originalTitle": "El agua: un problema sin solución en San Patricio del Chañar",
+    "localScope": "San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-detuvieron-pedido-captura-2026-12-30",
+    "status": "published",
+    "title": "Detuvieron en San Patricio del Chañar a un hombre con pedido de captura de Tucumán",
+    "section": "Policiales",
+    "date": "2026-12-30",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/detuvieron-en-san-patricio-del-chanar-a-un-hombre-con-pedido-de-captura-de-tucuman.php",
+    "originalAuthor": "admin",
+    "originalTitle": "Detuvieron en San Patricio del Chañar a un hombre con pedido de captura de Tucumán",
+    "localScope": "Parque Industrial · San Patricio del Chañar"
+  },
+  {
     "id": "lmneuquen-violencia-genero-2026-12-27",
     "status": "published",
     "title": "Violencia de género en la Navidad: fue a buscarla a su trabajo y le fracturó la nariz",
@@ -10,6 +34,54 @@
     "originalAuthor": "No informado en la ficha consultada",
     "originalTitle": "Violencia de género en la Navidad: fue a buscarla a su trabajo y le fracturó la nariz",
     "localScope": "San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-escuela-pehuen-futbol-playa-2026-12-26",
+    "status": "published",
+    "title": "La Escuela Pehuén llevó el talento de San Patricio del Chañar a lo más alto del fútbol playa nacional",
+    "section": "Deportes",
+    "date": "2026-12-26",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/la-escuela-pehuen-llevo-el-talento-de-san-patricio-del-chanar-a-lo-mas-alto-del-futbol-playa-nacional.php",
+    "originalAuthor": "admin",
+    "originalTitle": "La Escuela Pehuén llevó el talento de San Patricio del Chañar a lo más alto del fútbol playa nacional",
+    "localScope": "Escuela de Fútbol Playa Pehuén · San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-motociclista-choque-2026-12-26",
+    "status": "published",
+    "title": "Identificaron y detuvieron al motociclista que provocó un choque en San Patricio del Chañar",
+    "section": "Policiales",
+    "date": "2026-12-26",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/identificaron-y-detuvieron-al-motociclista-que-provoco-un-choque-en-san-patricio-del-chanar.php",
+    "originalAuthor": "admin",
+    "originalTitle": "Identificaron y detuvieron al motociclista que provocó un choque en San Patricio del Chañar",
+    "localScope": "Avenida Ingeniero Gasparri Sur y calle Lago Nahuel Huapi · San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-violencia-genero-prision-preventiva-2026-12-26",
+    "status": "published",
+    "title": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre y le dictaron cuatro meses de prisión preventiva",
+    "section": "Policiales",
+    "date": "2026-12-26",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/violencia-de-genero-en-san-patricio-del-chanar-detuvieron-a-un-hombre-y-le-dictaron-cuatro-meses-de-prision-preventiva.php",
+    "originalAuthor": "admin",
+    "originalTitle": "Violencia de género en San Patricio del Chañar: detuvieron a un hombre y le dictaron cuatro meses de prisión preventiva",
+    "localScope": "Picada 5 Norte y Chos Malal · San Patricio del Chañar"
+  },
+  {
+    "id": "chanardigital-futbol-femenino-campeonas-2026-12-23",
+    "status": "published",
+    "title": "¡Campeonas provinciales! San Patricio del Chañar copó el podio del fútbol femenino",
+    "section": "Deportes",
+    "date": "2026-12-23",
+    "sourceName": "Chañar Digital",
+    "sourceUrl": "https://www.chanardigital.com.ar/articulo/2026/12/campeonas-provinciales-san-patricio-del-chanar-copo-el-podio-del-futbol-femenino.php",
+    "originalAuthor": "admin",
+    "originalTitle": "¡Campeonas provinciales! San Patricio del Chañar copó el podio del fútbol femenino",
+    "localScope": "Equipos Las Gavineta y La Unión · San Patricio del Chañar"
   },
   {
     "id": "chanardigital-autovuelco-2026-12-19",
