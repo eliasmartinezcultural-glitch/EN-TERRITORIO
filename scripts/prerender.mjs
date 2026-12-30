@@ -35,11 +35,33 @@ const [html, rawNews, rawSources] = await Promise.all([
   read("data/news.json"),
   read("data/sources.json")
 ]);
-const news = JSON.parse(rawNews)
+let news = JSON.parse(rawNews)
   .filter(item => item?.status === "published" && item.id && item.title &&
     sections.includes(item.section) && validDate(item.date) &&
     safeUrl(item.sourceUrl) && item.sourceName && item.localScope)
   .sort((a, b) => b.date.localeCompare(a.date));
+
+const imageCandidates = news.slice(0, 30);
+await Promise.all(imageCandidates.map(async item => {
+  if (item.imageUrl) return;
+  try {
+    const response = await fetch(item.sourceUrl, {
+      signal: AbortSignal.timeout(7000),
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; EnTerritorio/1.0)", "Accept": "text/html" }
+    });
+    if (!response.ok) return;
+    const page = await response.text();
+    const match = page.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]+content=["']([^"']+)["']/i)
+      || page.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|twitter:image)["']/i);
+    if (!match?.[1]) return;
+    const imageUrl = new URL(match[1], item.sourceUrl);
+    if (imageUrl.protocol !== "https:") return;
+    item.imageUrl = imageUrl.href;
+    item.imageCredit = item.sourceName;
+  } catch {}
+}));
+news = news.map(item => ({ ...item, imageUrl: item.imageUrl || "", imageCredit: item.imageCredit || item.sourceName }));
+
 const sources = JSON.parse(rawSources)
   .filter(item => item?.verified === true && item.status === "active" && item.name && safeUrl(item.url));
 
@@ -50,7 +72,7 @@ const ticker = news.slice(0, 5).map(item =>
 ).join('<i aria-hidden="true">•</i>') || "Todavía no hay coberturas incorporadas.";
 
 const lead = latest
-  ? '<div class="lead-story-main"><div class="lead-story-visual"><span>EN TERRITORIO</span><b>' +
+  ? '<div class="lead-story-main"><div class="lead-story-visual">' + (latest.imageUrl ? '<img src="' + esc(latest.imageUrl) + '" alt="Imagen publicada por ' + esc(latest.sourceName) + '" loading="eager"><span class="image-credit">IMAGEN · ' + esc(latest.sourceName) + '</span>' : '<span class="lead-placeholder">EN TERRITORIO</span>') + '<b>' +
     esc(latest.section.toLocaleUpperCase("es-AR")) + '</b><small>' + esc(formatDate(latest.date)) +
     '</small></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA COBERTURA INCORPORADA</span><h2>' +
     esc(latest.title) + '</h2><p>Publicación original de <b>' + esc(latest.sourceName) +
@@ -66,9 +88,8 @@ const deck = sections.map((name, index) => {
     count + ' ' + (count === 1 ? "cobertura" : "coberturas") + ' →</span></button>';
 }).join("");
 
-const cards = news.slice(0, 9).map(item =>
-  '<article class="news-card"><div class="news-card-placeholder" aria-hidden="true"><span>ET</span><small>' +
-  esc(item.sourceName) + '</small></div><div class="news-card-content"><div class="news-card-top"><time datetime="' +
+const cards = news.slice(0, 12).map(item =>
+  '<article class="news-card">' + (item.imageUrl ? '<div class="news-card-media"><img class="news-card-image" src="' + esc(item.imageUrl) + '" alt="Imagen publicada por ' + esc(item.sourceName) + '" loading="lazy"><small>IMAGEN · ' + esc(item.sourceName) + '</small></div>' : '<div class="news-card-placeholder section-' + esc(item.section.toLowerCase().replace(/[^a-z]+/g, '-')) + '" aria-hidden="true"><span>EN TERRITORIO</span><small>' + esc(item.section) + '</small></div>') + '<div class="news-card-content"><div class="news-card-top"><time datetime="' +
   esc(item.date) + '">' + esc(formatDate(item.date)) + '</time><span class="category">' + esc(item.section) +
   '</span></div><h3>' + esc(item.title) + '</h3><p class="local-relevance"><b>LUGAR:</b> ' +
   esc(item.localScope) + '</p><div class="credit-line">Fuente: <b>' + esc(item.sourceName) +
@@ -109,7 +130,7 @@ await mkdir("dist/data", { recursive: true });
 await Promise.all([
   copyFile("styles.css", "dist/styles.css"),
   copyFile("app.js", "dist/app.js"),
-  copyFile("data/news.json", "dist/data/news.json"),
+  writeFile("dist/data/news.json", JSON.stringify(news, null, 2) + "\n", "utf8"),
   copyFile("data/sources.json", "dist/data/sources.json"),
   copyFile(".nojekyll", "dist/.nojekyll")
 ]);
