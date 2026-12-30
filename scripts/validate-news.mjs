@@ -28,7 +28,7 @@ try {
   for (const [index, item] of news.entries()) {
     const where = "Cobertura #" + (index + 1);
     for (const field of ["id", "status", "title", "section", "date", "sourceName", "sourceUrl", "localScope"]) {
-      if (!item[field] && !(field === "localScope" && item.status === "published")) fail(where + ": falta el campo obligatorio " + field + ".");
+      if (!item[field]) fail(where + ": falta el campo obligatorio " + field + ".");
     }
     if (item.id && newsIds.has(item.id)) fail(where + ": ID duplicado " + item.id + ".");
     if (item.id) newsIds.add(item.id);
