@@ -105,3 +105,24 @@ body{font-family:var(--sans)!important}
 .lead-story-aside>a b{font:700 13px/1.35 var(--serif)}
 @media(max-width:800px){.lead-story{grid-template-columns:1fr;gap:18px}.lead-story-main{grid-template-columns:.8fr 1.2fr}.lead-story-visual{min-height:210px}}
 @media(max-width:600px){.lead-story-main{grid-template-columns:1fr}.lead-story-visual{min-height:105px;padding:14px;flex-direction:row;align-items:center}.lead-story-visual b{font-size:18px}.lead-story-copy{padding:17px}.lead-story-copy h2{font-size:21px}.lead-story-aside>a b{font-size:12px}}
+
+/* EN TERRITORIO · portada modular de diario digital */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;padding-top:12px}
+.news-card{display:flex;flex-direction:column;min-width:0;min-height:100%;background:#faf9f5;border:1px solid #d9d5cc;border-top:3px solid #a9473b;padding:0;gap:0;box-shadow:0 3px 12px #1525360a}
+.news-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px #15253618;border-color:#c8bba8}
+.news-card-image,.news-card-placeholder{width:100%;height:158px;flex:0 0 158px;object-fit:cover}
+.news-card-placeholder{background:linear-gradient(135deg,#172a3b,#536d69 65%,#b28c5e);position:relative;overflow:hidden}
+.news-card-placeholder:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff40;border-radius:50%;right:-65px;bottom:-100px;box-shadow:0 0 0 22px #ffffff10,0 0 0 45px #ffffff08}
+.news-card-content{padding:15px 16px 17px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.news-card-top{width:100%;justify-content:space-between;border-bottom:1px solid #e5e0d7;padding-bottom:9px;margin-bottom:10px}
+.news-card h3{font-size:clamp(16px,1.35vw,20px);line-height:1.32;letter-spacing:-.25px;margin:0 0 10px}
+.news-card .local-relevance{margin-top:auto;padding-top:7px}
+.news-card .credit-line{border-top:1px solid #e5e0d7;padding-top:9px;width:100%;line-height:1.5}
+.news-card .source-link{margin-top:12px}
+.lead-story{padding-top:32px}
+.lead-story-main{box-shadow:0 8px 22px #14263810}
+.latest-strip-inner>strong{color:#a33d33}
+.category-deck-section{padding-top:32px}
+.deck-heading h2{font:700 30px/1.15 var(--serif);margin:0}
+@media(max-width:980px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-card h3{font-size:18px}}
+@media(max-width:600px){.news-grid{grid-template-columns:1fr;gap:12px}.news-card{display:grid;grid-template-columns:104px minmax(0,1fr);min-height:0}.news-card-image,.news-card-placeholder{width:104px;height:100%;min-height:142px;flex-basis:auto}.news-card-content{padding:12px}.news-card h3{font-size:16px}.news-card .local-relevance{padding-top:4px}.news-card .credit-line{font-size:8px}.news-card .source-link{font-size:8px}.lead-story{padding-top:20px}}
