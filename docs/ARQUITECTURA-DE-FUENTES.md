@@ -12,6 +12,12 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 6. **Publicación automática:** las coincidencias que superan los filtros técnicos se incorporan a data/news.json. La etiqueta automática indica detección algorítmica, no verificación humana independiente.
 7. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
 
+## Publicación web y distribución
+- `scripts/prerender.mjs` genera la portada HTML con titulares, secciones, estadísticas y fuentes antes de cada despliegue.
+- El pre-renderizado permite que buscadores y lectores sin JavaScript encuentren los enlaces y titulares principales.
+- El mismo proceso genera `feed.xml` en formato RSS 2.0 con título, fecha, sección, fuente y enlace original; no copia el cuerpo de los artículos.
+- GitHub Pages publica el resultado estático. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
+
 ## Secciones
 - **Policiales:** seguridad, investigaciones, siniestros y actuaciones judiciales. Diferenciar denuncia, sospecha, imputación, procesamiento, condena y absolución.
 - **Política:** instituciones, elecciones, gestión pública, Concejo Deliberante y decisiones políticas.
