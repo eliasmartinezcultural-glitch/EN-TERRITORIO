@@ -88,5 +88,16 @@ class SiteTests(unittest.TestCase):
         self.assertIn("data/archive.json", worker)
         self.assertIn("cacheUrl", worker)
 
+
+    def test_professional_navigation_includes_about_section(self):
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="#acerca"', page)
+        self.assertIn('aria-label="Navegación principal"', page)
+
+    def test_story_cards_offer_share_action(self):
+        app = (PUBLIC / "app.js").read_text(encoding="utf-8")
+        self.assertIn("class=\\\"share-story\\\"", app)
+        self.assertIn("data-share=", app)
+
 if __name__ == "__main__":
     unittest.main()

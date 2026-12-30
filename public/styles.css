@@ -264,3 +264,57 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #b76d
 #clear-search:hover,.share-story:hover{border-color:var(--rust);color:var(--rust)}
 .share-story{display:inline-flex;margin:4px 6px 10px 0}
 @media(max-width:600px){#clear-search{font-size:7px;padding:8px}.share-story{font-size:7px}}
+
+
+/* Identidad editorial profesional · edición visual 2026 */
+:root{--paper:#f5f2eb;--white:#fffefa;--navy:#102b3d;--navy2:#1b3d50;--rust:#b56c49;--line:#ded8cc;--muted:#6d7a80}
+html{scroll-padding-top:76px}
+.main-nav{position:sticky;top:0;z-index:30;background:rgba(245,242,235,.97);backdrop-filter:blur(12px);box-shadow:0 5px 18px #102b3d0a;overflow-x:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{white-space:nowrap;padding:15px 0;position:relative}
+.main-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:8px;height:2px;background:var(--rust);transition:right .2s}
+.main-nav a:hover:after,.main-nav a:focus-visible:after{right:0}
+.masthead{min-height:124px}
+.brand-symbol{font-size:48px}
+.brand-name{font-size:15px}
+.edition-line{margin-top:30px}
+.lead-area{padding-top:58px;padding-bottom:52px}
+.lead-aside{box-shadow:12px 12px 0 #d9d0c2}
+.ticker{border-left:4px solid var(--rust)}
+.content-section,.daily-section,.radar-section,.agenda-section,.service-section,.source-section{padding-top:76px}
+.section-top{padding-bottom:15px;border-bottom:1px solid var(--line)}
+.section-top h2{font-size:clamp(34px,4vw,46px)}
+.section-index{letter-spacing:1.7px}
+.news-grid{gap:16px}
+.story{padding:23px;min-height:250px;box-shadow:0 3px 12px #102b3d08}
+.story h3{font-size:23px;line-height:1.22}
+.story-meta{font-size:8px}
+.story-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:auto}
+.story-actions .save-story,.story-actions .share-story{margin:2px 0 10px}
+.featured{box-shadow:0 8px 24px #102b3d16}
+.featured-copy{padding:36px}
+.featured h3{font-size:clamp(29px,3.7vw,43px)}
+.featured .share-story{color:#f0c6a8;border-color:#ffffff40;background:transparent}
+.featured .save-story{color:#f0c6a8;border-color:#ffffff40;background:transparent}
+.featured .save-story.is-saved{background:#ffffff18}
+#clear-search,#sort-news,#saved-toggle,#archive-toggle,#load-more,.filter,.save-story,.share-story{border-radius:2px}
+#clear-search,.sort-label,#sort-news{min-height:40px}
+.filter{border-color:#e2ddd3;background:#fffefa}
+.filter.active{border-color:var(--navy)}
+.service-card{transition:transform .2s,box-shadow .2s,border-color .2s}
+.service-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #102b3d0d;border-color:#c5a58b}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c88761;outline-offset:3px}
+.editorial-status{display:block;margin:0 0 8px;color:#8a7669;font-size:8px;letter-spacing:.55px}
+@media(max-width:850px){.main-nav{justify-content:flex-start;gap:25px;padding:0 18px}.install-button{position:sticky;right:auto;flex:none}}
+@media(max-width:600px){
+ .main-nav{gap:22px;padding:0 14px;height:46px}
+ .main-nav a{font-size:8px;padding:16px 0}
+ .masthead{min-height:78px}
+ .brand-symbol{font-size:37px}
+ .lead-aside{box-shadow:7px 7px 0 #d9d0c2}
+ .content-section,.daily-section,.radar-section,.agenda-section,.service-section,.source-section{padding-top:52px}
+ .section-top h2{font-size:34px}
+ .story{box-shadow:0 2px 9px #102b3d08}
+ .story-actions{gap:6px}
+ .featured-copy{padding:24px}
+}
