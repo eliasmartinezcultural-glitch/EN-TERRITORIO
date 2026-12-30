@@ -118,5 +118,61 @@
     "description": "Medio especializado con coberturas que mencionan la localidad y su relación con Vaca Muerta.",
     "verified": true,
     "status": "active"
+  },
+  {
+    "id": "diariamente-neuquen",
+    "name": "Diariamente Neuquén",
+    "aliases": [
+      "Diariamente Neuquén",
+      "Diariamente"
+    ],
+    "type": "Portal periodístico provincial",
+    "url": "https://www.diariamenteneuquen.com.ar/",
+    "coverage": "Actualidad, obras, educación, servicios y política provincial con menciones a San Patricio del Chañar",
+    "description": "Medio regional con coberturas verificadas sobre obras y actividad local.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "mejor-energia",
+    "name": "Mejor Energía",
+    "aliases": [
+      "Mejor Energía",
+      "Mejor Energia"
+    ],
+    "type": "Medio especializado en energía",
+    "url": "https://www.mejorenergia.com.ar/",
+    "coverage": "Energía, infraestructura, inversiones y desarrollo productivo con impacto en San Patricio del Chañar",
+    "description": "Medio especializado con publicaciones sobre el parque industrial y el desarrollo local.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "petrolnews",
+    "name": "Petrolnews",
+    "aliases": [
+      "Petrolnews",
+      "Petrolnews.net"
+    ],
+    "type": "Portal especializado en petróleo y gas",
+    "url": "https://www.petrolnews.net/",
+    "coverage": "Actividad hidrocarburífera, logística y desarrollo territorial de localidades de Neuquén",
+    "description": "Portal sectorial con coberturas sobre localidades del corredor petrolero neuquino.",
+    "verified": true,
+    "status": "active"
+  },
+  {
+    "id": "infoenergia",
+    "name": "InfoEnergía",
+    "aliases": [
+      "InfoEnergía",
+      "Info Energia"
+    ],
+    "type": "Medio especializado en energía",
+    "url": "https://infoenergia.info/",
+    "coverage": "Empresas, inversiones y operaciones energéticas en el área de influencia de San Patricio del Chañar",
+    "description": "Medio sectorial con publicaciones sobre proyectos cercanos a la localidad.",
+    "verified": true,
+    "status": "active"
   }
 ]
