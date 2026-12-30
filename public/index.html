@@ -20,6 +20,83 @@
 
 </style>
 <title>EN TERRITORIO | Diario digital</title>
+<style id="ET-EDITORIAL-LAYER-20261230">
+/* EN TERRITORIO · CAPA EDITORIAL 2026 */
+:root{--et-red:#a33e31;--et-ink:#1d292e;--et-paper:#f1eee6;--et-rule:#cfc8bb}
+body{background-color:var(--et-paper);background-image:linear-gradient(90deg,rgba(70,55,35,.018) 1px,transparent 1px);background-size:5px 5px}
+.topline{background:#142a37}
+.masthead{background:#fffefa}
+.masthead-inner{min-height:132px}
+.brand-monogram{font-size:32px;padding:11px 9px;border-width:2px}
+.brand-wordmark{font-size:clamp(28px,3.25vw,42px);letter-spacing:-1.9px}
+.brand-wordmark small{font-size:9px;letter-spacing:1.55px}
+.masthead-motto strong{font-size:22px}
+.main-nav{border-top:4px solid #a33e31}
+.nav-inner>a{font-size:10px;letter-spacing:1px;padding:15px 11px}
+.page-shell{max-width:1240px}
+.dateline{padding-top:22px;padding-bottom:14px}
+.frontpage{padding-top:29px;padding-bottom:28px}
+.frontpage-heading{padding-bottom:23px}
+.frontpage h1{font-size:clamp(40px,5.8vw,68px);letter-spacing:-2.5px;max-width:800px}
+.frontpage-heading>p{font-size:17px;max-width:310px}
+.frontpage-stats{padding:15px 0}
+.frontpage-stats strong{font-size:30px}
+.edition-ticker{border-left:4px solid var(--et-red);background:#e8e0d2;padding:13px 16px}
+.news-section{padding-top:40px}
+.section-heading{border-bottom:3px solid var(--et-ink);padding-bottom:15px;margin-bottom:20px}
+.section-heading h2{font-size:clamp(28px,3.4vw,38px)}
+.featured{grid-template-columns:minmax(0,1fr) 190px;border-top-width:5px;box-shadow:0 8px 25px rgba(35,42,43,.08)}
+.featured-copy{padding:30px 34px}
+.featured-copy h3{font-size:clamp(30px,3.8vw,44px);line-height:1.08;max-width:820px}
+.featured-copy>p{font-size:17px;line-height:1.58}
+.featured-side{padding:24px 20px}
+.news-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 17px}
+.story{padding:19px 19px 16px;border-top-width:3px;box-shadow:0 3px 12px rgba(35,42,43,.035);transition:transform .18s ease,box-shadow .18s ease}
+.story:hover{transform:translateY(-3px);box-shadow:0 9px 22px rgba(35,42,43,.09)}
+.story h3{font-size:22px;line-height:1.2}
+.story>p{font-size:14.5px;line-height:1.55}
+.story-meta{letter-spacing:.8px}
+.filter{border-radius:2px;padding:8px 12px}
+.search-row{background:rgba(255,254,250,.55);padding:10px 12px}
+.edition-actions{padding:11px 0}
+.weather-card{box-shadow:0 8px 22px rgba(20,42,55,.12)}
+.weather-head h3{font-size:26px}
+.weather-now>strong{font-size:68px}
+.radar-card,.agenda-item,.service-card,.source-panel{box-shadow:0 3px 12px rgba(35,42,43,.035)}
+.service-card{min-height:142px;padding:20px}
+.service-card strong{font-size:21px}
+.about-section{padding:32px 0}
+.site-footer{margin-top:12px}
+:focus-visible{outline:3px solid #bd715b;outline-offset:3px}
+@media(min-width:1100px){
+ .news-grid .story:nth-child(3n+1){border-left:3px solid #a33e31}
+ .news-grid .story:nth-child(3n+2){border-left:1px solid var(--et-rule)}
+ .news-grid .story:nth-child(3n){border-left:1px solid var(--et-rule)}
+}
+@media(max-width:800px){
+ .masthead-inner{min-height:105px}
+ .frontpage h1{font-size:clamp(38px,7vw,54px)}
+ .featured-copy{padding:23px}
+}
+@media(max-width:560px){
+ .masthead-inner{min-height:84px}
+ .brand-wordmark{font-size:24px}
+ .frontpage h1{font-size:39px;letter-spacing:-1.4px}
+ .featured-copy{padding:19px}
+ .featured-copy h3{font-size:28px}
+ .news-grid{gap:0}
+ .story{box-shadow:0 2px 9px rgba(35,42,43,.045)}
+ .section-heading{margin-bottom:15px}
+ .service-card{min-height:125px;padding:14px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{
+ .topline,.main-nav,.news-toolbar,.edition-actions button,.load-more-wrap,.site-footer{display:none!important}
+ body{background:#fff;color:#111}
+ .page-shell{max-width:none;padding:0}
+ .story,.featured,.weather-card,.service-card{box-shadow:none;break-inside:avoid}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Ir al contenido</a>
