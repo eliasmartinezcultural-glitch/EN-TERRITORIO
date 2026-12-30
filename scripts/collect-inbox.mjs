@@ -28,7 +28,7 @@ for(const query of config.queries){
   let response;for(let attempt=0;attempt<2;attempt++){response=await fetch(feed,{signal:AbortSignal.timeout(12000),headers:{"User-Agent":"EN-TERRITORIO-local-news-monitor/2.2","Accept":"application/rss+xml, application/xml, text/xml"}});if(response.status!==429||attempt===1)break;await sleep(1800);}
   if(!response.ok)throw new Error("HTTP "+response.status);
   const xml=await response.text(),entries=[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0,config.maxItemsPerQuery||20);
-  for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),description=tag(item,"description"),local=localMatch(title+" "+description);
+  for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),description=tag(item,"description"),local=localMatch(title+" "+description),sensitive=(config.manualReviewTerms||[]).some(term=>normalize(title+" "+description).includes(normalize(term)));
    if(!title||!rawUrl||!date||!local||!source||sensitive){rejected++;if(!title)rejectedReasons.title++;if(!rawUrl)rejectedReasons.url++;if(!date)rejectedReasons.date++;if(!local)rejectedReasons.local++;if(!source)rejectedReasons.source++;if(sensitive)rejectedReasons.sensitive++;continue;}
    const titleKey=normalize(title)+"|"+normalize(source.name);if(existingTitleKeys.has(titleKey)){duplicateSkipped++;continue;}
    candidates.push({title,rawUrl,date,source,local,sourceHost:hostOf(sourceData.url),titleKey});
