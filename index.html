@@ -1,76 +1,64 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#111c2b">
-  <meta name="description" content="EN TERRITORIO reúne y enlaza coberturas periodísticas de otros medios que hablan de San Patricio del Chañar.">
-  <title>EN TERRITORIO — San Patricio del Chañar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101c2b">
+<meta name="description" content="EN TERRITORIO reúne, organiza y enlaza coberturas periodísticas sobre San Patricio del Chañar.">
+<title>EN TERRITORIO | El diario de San Patricio del Chañar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="utility-bar"><div class="shell utility-inner"><span>NEUQUÉN · PATAGONIA ARGENTINA</span><time id="today">SAN PATRICIO DEL CHAÑAR</time><span class="utility-note">UN DIARIO DE INFORMACIÓN HIPERLOCAL</span></div></div>
-  <header class="shell masthead">
-    <a class="wordmark" href="#inicio" aria-label="EN TERRITORIO, inicio"><span class="wordmark-kicker">EL DIARIO DE</span><span class="wordmark-main">EN TERRITORIO<span class="wordmark-period">.</span></span><span class="wordmark-place">SAN PATRICIO DEL CHAÑAR</span></a>
-    <div class="masthead-mission"><span></span><p>Las noticias las hacen los medios.<br><strong>Acá las reunimos cuando hablan de Chañar.</strong></p></div>
-    <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-label="Abrir menú">☰</button>
-  </header>
-  <nav class="primary-nav" aria-label="Secciones">
-    <div class="shell nav-inner" id="navInner">
-      <a href="#inicio" class="active" data-section="Todas">PORTADA</a>
-      <a href="#noticias" data-section="Actualidad">ACTUALIDAD</a>
-      <a href="#noticias" data-section="Política">POLÍTICA</a>
-      <a href="#noticias" data-section="Policiales">POLICIALES</a>
-      <a href="#noticias" data-section="Economía">ECONOMÍA</a>
-      <a href="#noticias" data-section="Cultura">CULTURA</a>
-      <a href="#noticias" data-section="Deportes">DEPORTES</a>
-      <a href="#noticias" data-section="Sociedad">SOCIEDAD</a>
-      <a href="#noticias" data-section="Servicios">SERVICIOS</a>
-      <a href="#criterio">CRITERIO EDITORIAL</a>
-    </div>
-  </nav>
-  <main id="inicio">
-    <section class="shell front-intro">
-      <div><span class="kicker">UN SOLO LUGAR. TODAS LAS MIRADAS SOBRE EL CHAÑAR.</span><h1>El Chañar,<br><em>en las noticias.</em></h1></div>
-      <div class="intro-copy"><p>Reunimos coberturas publicadas por radios, diarios, portales y periodistas. Si la noticia habla de San Patricio del Chañar, tiene lugar acá.</p><span class="edition-date" id="editionDate">EDICIÓN LOCAL</span></div>
-    </section>
-    <section class="shell principle-band">
-      <div class="principle-symbol">ET</div><div><span>QUÉ HACEMOS</span><h2>No reemplazamos a los medios que informan. <em>Les damos un punto de encuentro local.</em></h2></div>
-      <a href="#criterio" class="principle-link">CONOCÉ EL CRITERIO <b>↗</b></a>
-    </section>
-    <section class="shell lead-layout">
-      <div class="lead-story">
-        <div class="lead-photo"><div class="photo-overlay"></div><span class="photo-tag">SAN PATRICIO DEL CHAÑAR · NEUQUÉN</span><div class="photo-caption">UN TERRITORIO.<br><b>MÚLTIPLES VOCES.</b></div></div>
-        <div class="lead-text"><span class="kicker">UNA MIRADA HIPERLOCAL</span><h2>La actualidad de Chañar, contada por quienes la cubren.</h2><p>Una selección organizada de publicaciones ajenas, con sus autores y medios reconocidos, y un enlace para leer cada cobertura en su lugar de origen.</p></div>
-      </div>
-      <aside class="editorial-rail">
-        <div class="rail-heading"><span>LA REGLA ES LOCAL</span><i></i></div>
-        <div class="rail-item"><b>01</b><div><strong>Hechos de Chañar</strong><p>Lo que sucede dentro de San Patricio del Chañar.</p></div></div>
-        <div class="rail-item"><b>02</b><div><strong>Impacto directo</strong><p>Noticias externas que afectan de manera concreta a sus habitantes.</p></div></div>
-        <div class="rail-item"><b>03</b><div><strong>Crédito siempre visible</strong><p>Medio, periodista, fecha y acceso a la publicación original.</p></div></div>
-        <div class="rail-item"><b>04</b><div><strong>Sin noticias inventadas</strong><p>Si no hay vínculo local comprobable, no se publica.</p></div></div>
-      </aside>
-    </section>
-    <section class="latest-section" id="noticias">
-      <div class="shell">
-        <div class="section-title-row"><div><span class="kicker">SELECCIÓN DE COBERTURAS</span><h2>Lo que se publicó sobre Chañar</h2><p>Accedé a las noticias en sus medios y sitios originales.</p></div><div class="selection-stamp"><span></span> CONTENIDO DE TERCEROS</div></div>
-        <div class="news-controls"><div class="filter-list" id="filterPills"><button class="filter-chip selected" data-filter="Todas">Todo</button><button class="filter-chip" data-filter="Actualidad">Actualidad</button><button class="filter-chip" data-filter="Política">Política</button><button class="filter-chip" data-filter="Policiales">Policiales</button><button class="filter-chip" data-filter="Economía">Economía</button><button class="filter-chip" data-filter="Cultura">Cultura</button><button class="filter-chip" data-filter="Deportes">Deportes</button><button class="filter-chip" data-filter="Sociedad">Sociedad</button><button class="filter-chip" data-filter="Servicios">Servicios</button></div><label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar tema, medio o palabra…" aria-label="Buscar coberturas"></label></div>
-        <div id="newsGrid" class="news-grid" aria-live="polite"><div class="empty-state"><div class="empty-mark">ET</div><h3>La selección local se está preparando.</h3><p>Cuando incorporemos una cobertura, vas a encontrar acá el título original, el medio, el periodista y el enlace directo. No publicamos noticias inventadas ni copiamos artículos completos.</p><span>EN TERRITORIO · SAN PATRICIO DEL CHAÑAR</span></div></div>
-      </div>
-    </section>
-    <section class="shell source-section">
-      <div class="source-copy"><span class="kicker">RESPETO POR EL TRABAJO PERIODÍSTICO</span><h2>La noticia tiene autor.<br><em>El crédito también.</em></h2><p>EN TERRITORIO funciona como una vidriera de coberturas. Cada ficha identifica al medio y al autor cuando están informados, resume brevemente el tema con redacción propia y dirige al contenido original.</p></div>
-      <div class="source-principles"><div><span>01</span><p><b>Medio de origen</b><small>Nombre y enlace a la publicación original.</small></p></div><div><span>02</span><p><b>Autoría</b><small>Periodista, cronista o equipo responsable, si figura.</small></p></div><div><span>03</span><p><b>Contexto local</b><small>Por qué esa cobertura pertenece a la agenda de Chañar.</small></p></div><div><span>04</span><p><b>Acceso a la fuente</b><small>La lectura completa se realiza en el sitio de origen.</small></p></div></div>
-    </section>
-    <section class="local-scope" id="criterio">
-      <div class="shell scope-inner"><div><span class="kicker light">NUESTRO LÍMITE EDITORIAL</span><h2>Ultra localistas.<br><em>Sin excepciones geográficas.</em></h2><p>Una noticia de Neuquén, del país o del mundo solo entra si su relación con San Patricio del Chañar es directa, concreta y explicable. No somos un resumen general de actualidad.</p></div><div class="scope-checks"><div><i>✓</i> Ocurre en San Patricio del Chañar</div><div><i>✓</i> Afecta directamente a la comunidad local</div><div><i>✓</i> Tiene consecuencias verificables en la localidad</div><div><i>×</i> No alcanza con que sea una noticia de Neuquén</div><div><i>×</i> No se publican temas sin vínculo local</div></div></div>
-    </section>
-    <section class="shell about-strip"><div><span class="kicker">EN TERRITORIO</span><h2>Un punto de encuentro para la información local.</h2><p>Una iniciativa digital independiente de selección y difusión de coberturas periodísticas sobre San Patricio del Chañar.</p></div><a href="#criterio" class="contact-link" id="contactLink">VER CRITERIO EDITORIAL <span>↗</span></a></section>
-  </main>
-  <footer class="footer"><div class="shell footer-main"><div class="footer-logo">EN TERRITORIO<span>.</span><small>SAN PATRICIO DEL CHAÑAR</small></div><div><b>IDENTIDAD</b><p>Diario digital ultra localista.<br>Selección de noticias de terceros.</p></div><div><b>PRINCIPIO</b><p>Dar visibilidad a las coberturas<br>que hablan de nuestra comunidad.</p></div><div><b>CRÉDITOS</b><p>Diseño y desarrollo:<br>Elías Martínez.</p></div></div><div class="shell footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>LAS FUENTES ORIGINALES SIEMPRE SON RECONOCIDAS</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
-  <script src="app.js"></script>
-</body>
-</html>
+<div class="topline"><div class="wrap top-line-inner"><span>NEUQUÉN · PATAGONIA ARGENTINA</span><span id="today">SAN PATRICIO DEL CHAÑAR</span><span class="top-note">INFORMACIÓN CON RAÍZ LOCAL</span></div></div>
+<header class="masthead wrap" id="inicio">
+<a class="brand" href="#inicio" aria-label="EN TERRITORIO, portada"><span class="brand-overline">EL DIARIO DE</span><span class="brand-name">EN TERRITORIO<span>.</span></span><span class="brand-place">SAN PATRICIO DEL CHAÑAR</span></a>
+<div class="masthead-note"><span class="note-rule"></span><p>Las noticias las hacen los medios.<br><b>Acá las reunimos cuando hablan de Chañar.</b></p></div>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir navegación" aria-expanded="false">☰</button>
+</header>
+<nav class="main-nav" aria-label="Navegación principal"><div class="wrap nav-inner" id="navInner">
+<a href="#inicio" class="nav-link active" data-section="Todas">PORTADA</a>
+<a href="#noticias" class="nav-link" data-section="Actualidad">ACTUALIDAD</a>
+<a href="#noticias" class="nav-link" data-section="Política">POLÍTICA</a>
+<a href="#noticias" class="nav-link" data-section="Policiales">POLICIALES</a>
+<a href="#noticias" class="nav-link" data-section="Economía">ECONOMÍA</a>
+<a href="#noticias" class="nav-link" data-section="Cultura">CULTURA</a>
+<a href="#noticias" class="nav-link" data-section="Deportes">DEPORTES</a>
+<a href="#noticias" class="nav-link" data-section="Sociedad">SOCIEDAD</a>
+<a href="#noticias" class="nav-link" data-section="Servicios">SERVICIOS</a>
+<a href="#fuentes">FUENTES</a>
+</div></nav>
+<main>
+<section class="wrap opening">
+<div class="opening-copy"><span class="eyebrow">UN TERRITORIO · MUCHAS VOCES</span><h1>El Chañar,<br><em>en las noticias.</em></h1><p>Un punto de encuentro para acceder a las coberturas periodísticas que hablan de San Patricio del Chañar.</p><div class="opening-meta"><span class="live-dot"></span> EDICIÓN LOCAL <b id="editionDate">—</b></div></div>
+<div class="landscape" role="img" aria-label="Ilustración abstracta del paisaje de meseta y valle del territorio"><div class="sun"></div><div class="ridge ridge-back"></div><div class="ridge ridge-mid"></div><div class="ridge ridge-front"></div><div class="river"></div><div class="landscape-label">36°59′ S · 68°26′ O <span>VALLE · MESETA · COMUNIDAD</span></div></div>
+</section>
+<section class="wrap principle">
+<div class="principle-mark">ET</div><div class="principle-copy"><span>QUÉ HACEMOS</span><h2>No reemplazamos a los medios que informan. <em>Les damos un punto de encuentro local.</em></h2></div><a href="#criterio" class="text-link">NUESTRO CRITERIO <b>↗</b></a>
+</section>
+<section class="wrap pulse" aria-label="Estado de la selección local">
+<div><span class="pulse-number" id="totalNews">0</span><span class="pulse-label">COBERTURAS REUNIDAS</span></div>
+<div><span class="pulse-number" id="totalSources">0</span><span class="pulse-label">FUENTES IDENTIFICADAS</span></div>
+<div><span class="pulse-number" id="latestDate">—</span><span class="pulse-label">ÚLTIMA PUBLICACIÓN</span></div>
+<div class="pulse-caption"><span class="live-dot"></span> DATOS DEL ARCHIVO EDITORIAL</div>
+</section>
+<section class="feature wrap">
+<div class="feature-main"><div class="feature-image"><span class="image-kicker">SAN PATRICIO DEL CHAÑAR · NEUQUÉN</span><div class="feature-graphic"><span>UN TERRITORIO.</span><b>MÚLTIPLES<br>VOCES.</b></div><span class="image-coordinate">EN TERRITORIO / 01</span></div><div class="feature-text"><span class="eyebrow">UNA MIRADA HIPERLOCAL</span><h2>La actualidad de Chañar, contada por quienes la cubren.</h2><p>Seleccionamos y organizamos publicaciones de radios, diarios, portales y periodistas. Cada ficha conserva el crédito y te lleva a la cobertura original.</p></div></div>
+<aside class="editorial-aside"><div class="aside-title">LA REGLA ES LOCAL <span></span></div><div class="aside-row"><b>01</b><div><strong>Hechos de Chañar</strong><p>Lo que sucede dentro de la localidad.</p></div></div><div class="aside-row"><b>02</b><div><strong>Impacto directo</strong><p>Noticias externas con consecuencias concretas acá.</p></div></div><div class="aside-row"><b>03</b><div><strong>Crédito siempre visible</strong><p>Medio, autoría y publicación original.</p></div></div><div class="aside-row"><b>04</b><div><strong>Sin contenido inventado</strong><p>Si no hay vínculo local, no se publica.</p></div></div></aside>
+</section>
+<section class="news-section" id="noticias"><div class="wrap">
+<div class="section-heading"><div><span class="eyebrow">SELECCIÓN DE COBERTURAS</span><h2>Lo que se publicó sobre Chañar</h2><p>La lectura completa sucede en el medio que hizo la cobertura.</p></div><div class="third-party"><span></span> PUBLICACIONES DE TERCEROS</div></div>
+<div class="toolbar"><div class="filter-list" id="filterPills"><button class="filter-chip selected" data-filter="Todas">Todo</button><button class="filter-chip" data-filter="Actualidad">Actualidad</button><button class="filter-chip" data-filter="Política">Política</button><button class="filter-chip" data-filter="Policiales">Policiales</button><button class="filter-chip" data-filter="Economía">Economía</button><button class="filter-chip" data-filter="Cultura">Cultura</button><button class="filter-chip" data-filter="Deportes">Deportes</button><button class="filter-chip" data-filter="Sociedad">Sociedad</button><button class="filter-chip" data-filter="Servicios">Servicios</button></div>
+<div class="search-row"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar tema, medio o palabra…" aria-label="Buscar coberturas"></label><select id="monthFilter" aria-label="Filtrar por mes"><option value="">Todos los meses</option></select><select id="sortOrder" aria-label="Ordenar coberturas"><option value="newest">Más recientes</option><option value="oldest">Más antiguas</option></select></div></div>
+<div class="results-line"><span id="resultsCount">0 resultados</span><button id="clearFilters" type="button">LIMPIAR FILTROS ×</button></div>
+<div id="newsGrid" class="news-grid" aria-live="polite"><div class="empty-state"><div class="empty-emblem">ET</div><h3>La selección local está lista para crecer.</h3><p>Cuando se incorporen coberturas verificadas, vas a encontrarlas acá con su fuente, autoría y enlace original.</p></div></div>
+</div></section>
+<section class="archive-band"><div class="wrap archive-inner"><div><span class="eyebrow light">MEMORIA PERIODÍSTICA LOCAL</span><h2>La actualidad pasa.<br><em>El archivo permanece.</em></h2><p>Consultá las coberturas reunidas por fecha, sección y medio. El archivo se construye con cada publicación incorporada.</p></div><div class="archive-panel"><div class="archive-icon">⌕</div><div><b>EXPLORAR EL ARCHIVO</b><p>Usá los filtros de mes, sección y búsqueda para volver sobre publicaciones anteriores.</p><a href="#noticias">IR A LAS COBERTURAS ↗</a></div></div></div></section>
+<section class="wrap sources-section" id="fuentes"><div class="sources-heading"><div><span class="eyebrow">ECOSISTEMA INFORMATIVO</span><h2>Los medios y las voces.</h2><p>Un directorio de las fuentes que publican información sobre San Patricio del Chañar.</p></div><div class="sources-counter"><b id="directoryCount">0</b><span>FUENTES<br>REGISTRADAS</span></div></div><div id="sourcesGrid" class="sources-grid"><div class="source-empty">El directorio se irá completando con fuentes verificadas y enlaces oficiales.</div></div></section>
+<section class="credit-section"><div class="wrap credit-inner"><div><span class="eyebrow">RESPETO POR EL TRABAJO PERIODÍSTICO</span><h2>La noticia tiene autor.<br><em>El crédito también.</em></h2><p>EN TERRITORIO es una vidriera de coberturas. Identifica al medio y al autor cuando están informados, ofrece contexto local y dirige a la publicación original.</p></div><div class="credit-list"><div><b>01</b><p><strong>Medio de origen</strong><small>Nombre y enlace a la publicación original.</small></p></div><div><b>02</b><p><strong>Autoría</strong><small>Se respeta la firma que figura en la fuente.</small></p></div><div><b>03</b><p><strong>Contexto local</strong><small>Explicamos por qué la cobertura pertenece a Chañar.</small></p></div><div><b>04</b><p><strong>Acceso a la fuente</strong><small>La lectura completa se realiza en el sitio de origen.</small></p></div></div></div></section>
+<section class="scope-section" id="criterio"><div class="wrap scope-inner"><div><span class="eyebrow light">NUESTRO LÍMITE EDITORIAL</span><h2>Ultra localistas.<br><em>Sin excepciones geográficas.</em></h2><p>Una noticia de Neuquén, del país o del mundo solo entra si su relación con San Patricio del Chañar es directa, concreta y explicable. No somos un resumen general de actualidad.</p></div><div class="scope-checks"><div><i>✓</i> El hecho ocurre en San Patricio del Chañar</div><div><i>✓</i> Afecta directamente a la comunidad local</div><div><i>✓</i> Tiene consecuencias verificables en la localidad</div><div><i>×</i> No alcanza con que sea una noticia de Neuquén</div><div><i>×</i> No se publican temas sin vínculo local</div></div></div></section>
+<section class="wrap about-strip"><div><span class="eyebrow">EN TERRITORIO</span><h2>Un punto de encuentro para la información local.</h2><p>Iniciativa digital independiente de selección y difusión de coberturas sobre San Patricio del Chañar.</p></div><a href="#criterio" class="about-link">LEER EL CRITERIO EDITORIAL ↗</a></section>
+</main>
+<footer class="footer"><div class="wrap footer-main"><div class="footer-brand">EN TERRITORIO<span>.</span><small>SAN PATRICIO DEL CHAÑAR</small></div><div><b>IDENTIDAD</b><p>Diario digital ultra localista.<br>Selección de noticias de terceros.</p></div><div><b>PRINCIPIO</b><p>Dar visibilidad a las coberturas<br>que hablan de nuestra comunidad.</p></div><div><b>CRÉDITOS</b><p>Diseño y desarrollo:<br>Elías Martínez.</p></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>LAS FUENTES ORIGINALES SIEMPRE SON RECONOCIDAS</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
+<script src="app.js"></script>
+</body></html>
