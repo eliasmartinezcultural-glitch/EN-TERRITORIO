@@ -1,0 +1,103 @@
+import { readFile, writeFile } from "node:fs/promises";
+
+const read = path => readFile(path, "utf8");
+const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+}[char]));
+const safeUrl = value => {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" ? url.href : "";
+  } catch {
+    return "";
+  }
+};
+const validDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || "")) &&
+  !Number.isNaN(new Date(value + "T12:00:00").getTime());
+const formatDate = value => validDate(value)
+  ? new Intl.DateTimeFormat("es-AR", { day: "numeric", month: "long", year: "numeric" }).format(new Date(value + "T12:00:00"))
+  : "Fecha no informada";
+const sections = ["Actualidad", "Política", "Policiales", "Economía", "Cultura", "Deportes", "Sociedad", "Servicios", "Región"];
+const descriptions = {
+  "Actualidad": "Lo que está pasando",
+  "Política": "Decisiones y gestión",
+  "Policiales": "Seguridad y justicia",
+  "Economía": "Trabajo y producción",
+  "Cultura": "Identidad y comunidad",
+  "Deportes": "Clubes y competencias",
+  "Sociedad": "La vida cotidiana",
+  "Servicios": "Información útil",
+  "Región": "Noticias que nos impactan"
+};
+
+const [html, rawNews, rawSources] = await Promise.all([
+  read("index.html"),
+  read("data/news.json"),
+  read("data/sources.json")
+]);
+const news = JSON.parse(rawNews)
+  .filter(item => item?.status === "published" && item.id && item.title &&
+    sections.includes(item.section) && validDate(item.date) &&
+    safeUrl(item.sourceUrl) && item.sourceName && item.localScope)
+  .sort((a, b) => b.date.localeCompare(a.date));
+const sources = JSON.parse(rawSources)
+  .filter(item => item?.verified === true && item.status === "active" && item.name && safeUrl(item.url));
+
+const latest = news[0];
+const ticker = news.slice(0, 5).map(item =>
+  '<a href="' + esc(safeUrl(item.sourceUrl)) + '" target="_blank" rel="noopener noreferrer"><span>' +
+  esc(item.section) + '</span>' + esc(item.title) + '</a>'
+).join('<i aria-hidden="true">•</i>') || "Todavía no hay coberturas incorporadas.";
+
+const lead = latest
+  ? '<div class="lead-story-main"><div class="lead-story-visual"><span>EN TERRITORIO</span><b>' +
+    esc(latest.section.toLocaleUpperCase("es-AR")) + '</b><small>' + esc(formatDate(latest.date)) +
+    '</small></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA COBERTURA INCORPORADA</span><h2>' +
+    esc(latest.title) + '</h2><p>Publicación original de <b>' + esc(latest.sourceName) +
+    '</b>. Se conserva su título, clasificación y enlace de origen.</p><a href="' + esc(safeUrl(latest.sourceUrl)) +
+    '" target="_blank" rel="noopener noreferrer">ABRIR EN EL MEDIO ORIGINAL ↗</a></div></div>'
+  : '<div class="empty-state"><h3>La portada está preparada.</h3><p>Cuando se incorporen coberturas que cumplan el criterio territorial, aparecerán aquí con su fuente y enlace original.</p></div>';
+
+const deck = sections.map((name, index) => {
+  const count = news.filter(item => item.section === name).length;
+  return '<button class="deck-card" type="button" data-section="' + esc(name) +
+    '"><span class="deck-index">0' + (index + 1) + '</span><span class="deck-name">' + esc(name) +
+    '</span><span class="deck-description">' + esc(descriptions[name]) + '</span><span class="deck-count">' +
+    count + ' ' + (count === 1 ? "cobertura" : "coberturas") + ' →</span></button>';
+}).join("");
+
+const cards = news.slice(0, 9).map(item =>
+  '<article class="news-card"><div class="news-card-placeholder" aria-hidden="true"><span>ET</span><small>' +
+  esc(item.sourceName) + '</small></div><div class="news-card-content"><div class="news-card-top"><time datetime="' +
+  esc(item.date) + '">' + esc(formatDate(item.date)) + '</time><span class="category">' + esc(item.section) +
+  '</span></div><h3>' + esc(item.title) + '</h3><p class="local-relevance"><b>LUGAR:</b> ' +
+  esc(item.localScope) + '</p><div class="credit-line">Fuente: <b>' + esc(item.sourceName) +
+  '</b> · Autoría: ' + esc(item.originalAuthor || "No informada en la publicación") +
+  '</div><div class="card-actions"><a class="source-link" href="' + esc(safeUrl(item.sourceUrl)) +
+  '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ↗</a></div></div></article>'
+).join("") || '<div class="empty-state"><div class="empty-emblem">ET</div><h3>La selección local está lista para crecer.</h3><p>Cuando se incorporen coberturas con fuente y vínculo territorial, vas a encontrarlas acá.</p></div>';
+
+const sourceCards = sources.map(source =>
+  '<article class="source-card"><small>' + esc(String(source.type).toLocaleUpperCase("es-AR")) +
+  '</small><h3>' + esc(source.name) + '</h3><p>' + esc(source.description || source.coverage || "") +
+  '</p><a href="' + esc(safeUrl(source.url)) + '" target="_blank" rel="noopener noreferrer">VISITAR FUENTE ↗</a></article>'
+).join("") || '<div class="source-empty">El directorio se irá completando con fuentes identificadas.</div>';
+
+const replacements = {
+  "<!--ET_PRERENDER_LATEST-->": ticker,
+  "<!--ET_PRERENDER_LEAD-->": lead,
+  "<!--ET_PRERENDER_DECK-->": deck,
+  "<!--ET_PRERENDER_NEWS-->": cards,
+  "<!--ET_PRERENDER_SOURCES-->": sourceCards,
+  "<!--ET_PRERENDER_TOTAL_NEWS-->": String(news.length),
+  "<!--ET_PRERENDER_TOTAL_SOURCES-->": String(sources.length),
+  "<!--ET_PRERENDER_DIRECTORY_COUNT-->": String(sources.length),
+  "<!--ET_PRERENDER_LATEST_DATE-->": latest ? esc(new Intl.DateTimeFormat("es-AR", { day: "2-digit", month: "short" }).format(new Date(latest.date + "T12:00:00")).toLocaleUpperCase("es-AR")) : "—",
+  "<!--ET_PRERENDER_EDITION_DATE-->": "EDICIÓN · " + esc(formatDate(new Date().toISOString().slice(0, 10)).toLocaleUpperCase("es-AR")),
+  "<!--ET_PRERENDER_RESULTS_COUNT-->": news.length + (news.length === 1 ? " resultado" : " resultados")
+};
+
+let output = html;
+for (const [marker, value] of Object.entries(replacements)) output = output.replace(marker, value);
+await writeFile("index.html", output, "utf8");
+console.log("[EN TERRITORIO] Pre-render: " + news.length + " coberturas y " + sources.length + " fuentes incorporadas al HTML.");
