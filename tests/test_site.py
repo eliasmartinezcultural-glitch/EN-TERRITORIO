@@ -24,7 +24,7 @@ class SiteTests(unittest.TestCase):
 
     def test_page_references_local_assets(self):
         page = (PUBLIC / "index.html").read_text(encoding="utf-8")
-        for asset in ["./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
+        for asset in ["./style/style.css", "./app.js", "./manifest.webmanifest", "./icon.svg"]:
             self.assertIn(asset, page)
 
     def test_page_has_no_duplicate_html_ids(self):
@@ -101,3 +101,10 @@ class SiteTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_new_design_system_is_separated_in_style_folder(self):
+        self.assertTrue((PUBLIC / "style" / "style.css").exists())
+        page = (PUBLIC / "index.html").read_text(encoding="utf-8")
+        worker = (PUBLIC / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("./style/style.css", page)
+        self.assertIn("./style/style.css", worker)

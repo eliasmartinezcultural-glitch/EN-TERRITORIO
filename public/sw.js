@@ -1,5 +1,5 @@
-const CACHE='en-territorio-v4';
-const CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./data/news.json','./data/archive.json'];
+const CACHE='en-territorio-v5';
+const CORE=['./','./index.html','./style/style.css','./app.js','./manifest.webmanifest','./icon.svg','./data/news.json','./data/archive.json'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',event=>{
