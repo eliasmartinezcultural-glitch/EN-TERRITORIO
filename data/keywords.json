@@ -12,19 +12,15 @@
       "scope": "San Patricio del Chañar"
     },
     {
-      "phrase": "El Chañar",
-      "scope": "San Patricio del Chañar"
-    },
-    {
-      "phrase": "El Chanar",
-      "scope": "San Patricio del Chañar"
-    },
-    {
       "phrase": "San Patricio de El Chañar",
       "scope": "San Patricio del Chañar"
     },
     {
       "phrase": "San Patricio de Chañar",
+      "scope": "San Patricio del Chañar"
+    },
+    {
+      "phrase": "El Chañar, Neuquén",
       "scope": "San Patricio del Chañar"
     }
   ],
@@ -164,6 +160,14 @@
     {
       "phrase": "Hospital Dra. Alicia Cruz",
       "scope": "Hospital Dra. Alicia Cruz · San Patricio del Chañar"
+    },
+    {
+      "phrase": "Dique El Chañar",
+      "scope": "Dique El Chañar · área de influencia de San Patricio del Chañar"
+    },
+    {
+      "phrase": "Cementerio de El Chañar",
+      "scope": "Cementerio de San Patricio del Chañar"
     }
   ],
   "contextualTerms": [
@@ -313,7 +317,10 @@
       "educación",
       "alerta",
       "pronóstico",
-      "recolección"
+      "recolección",
+      "dique",
+      "caudal",
+      "erogará"
     ],
     "Sociedad": [
       "vecinos",
@@ -326,7 +333,14 @@
       "reclamo",
       "servicio",
       "posta",
-      "agua potable"
+      "agua potable",
+      "educación",
+      "educativo",
+      "educativa",
+      "capacitación",
+      "formación",
+      "estudiantes",
+      "campus"
     ]
   }
 }
