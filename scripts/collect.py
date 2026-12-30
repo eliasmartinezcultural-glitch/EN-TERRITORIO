@@ -150,21 +150,33 @@ def make_item(title: str, url: str, summary: str, source: str, published: str, p
         "locality_match": "mencion_explicita"
     }
 
+URL_RESOLUTION_CACHE: dict[str, str] = {}
+URL_RESOLUTION_ATTEMPTS = 0
+MAX_URL_RESOLUTION_ATTEMPTS = 60
+
+
 def resolve_publisher_url(value: str) -> str:
-    """Intenta resolver enlaces de Google News hacia el medio original; conserva el agregador si falla."""
+    """Resuelve una cantidad acotada de enlaces de Google News; conserva siempre un respaldo."""
+    global URL_RESOLUTION_ATTEMPTS
     original = safe_url(value)
     if domain_of(original) != "news.google.com":
         return original
+    if original in URL_RESOLUTION_CACHE:
+        return URL_RESOLUTION_CACHE[original]
+    if URL_RESOLUTION_ATTEMPTS >= MAX_URL_RESOLUTION_ATTEMPTS:
+        return original
+    URL_RESOLUTION_ATTEMPTS += 1
     request = urllib.request.Request(original, headers={"User-Agent": UA, "Accept": "text/html,*/*;q=0.8"})
+    resolved = original
     try:
         with urllib.request.urlopen(request, timeout=min(TIMEOUT, 8)) as response:
-            resolved = safe_url(response.geturl())
-            if resolved and domain_of(resolved) not in {"news.google.com", "google.com", "www.google.com"}:
-                return resolved
+            candidate = safe_url(response.geturl())
+            if candidate and domain_of(candidate) not in {"news.google.com", "google.com", "www.google.com"}:
+                resolved = candidate
     except (urllib.error.URLError, TimeoutError, OSError, ValueError):
         pass
-    return original
-
+    URL_RESOLUTION_CACHE[original] = resolved
+    return resolved
 
 def google_news(query: str) -> list[dict]:
     params = urllib.parse.urlencode({"q": query, "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"})
