@@ -11,7 +11,8 @@ const decode=value=>String(value||"").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1"
 const tag=(block,name)=>decode(block.match(new RegExp("<"+name+"(?:\\s[^>]*)?>([\\s\\S]*?)<\\/"+name+">","i"))?.[1]||"");
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function sourceInfo(block){const match=block.match(/<source\b([^>]*)>([\s\S]*?)<\/source>/i);return{name:decode(match?.[2]||""),url:decode((match?.[1]||"").match(/\burl=["']([^"']+)["']/i)?.[1]||"")};}
-function localMatch(title){const text=normalize(title);for(const item of [...keywords.directPhrases,...keywords.localEntities])if(text.includes(normalize(item.phrase)))return item;return null;}
+function cleanHeadline(value,sourceName){const suffix=" - "+String(sourceName||"").trim();return suffix.length>3&&normalize(value).endsWith(normalize(suffix))?String(value).slice(0,String(value).lastIndexOf(" - ")).trim():String(value||"").trim();}
+function localMatch(title,sourceName){const text=normalize(title);for(const item of [...keywords.directPhrases,...keywords.localEntities])if(text.includes(normalize(item.phrase)))return item;if(normalize(sourceName)==="chanar digital"&&text.includes("el chanar"))return{phrase:"El Chañar",scope:"San Patricio del Chañar · fuente local"};return null;}
 function classify(title){const text=normalize(title);for(const section of ["Policiales","Política","Economía","Deportes","Cultura","Servicios","Sociedad"])if((keywords.sections[section]||[]).some(word=>text.includes(normalize(word))))return section;return"Actualidad";}
 function sourceMatch(name){const target=normalize(name);return sources.find(source=>source.verified===true&&source.status==="active"&&normalize(source.name)===target)||null;}
 const hostOf=value=>{try{return new URL(value).hostname.toLowerCase().replace(/^www\./,"");}catch{return"";}};
@@ -27,7 +28,7 @@ for(const query of config.queries){
   let response;for(let attempt=0;attempt<2;attempt++){response=await fetch(feed,{signal:AbortSignal.timeout(12000),headers:{"User-Agent":"EN-TERRITORIO-local-news-monitor/2.2","Accept":"application/rss+xml, application/xml, text/xml"}});if(response.status!==429||attempt===1)break;await sleep(1800);}
   if(!response.ok)throw new Error("HTTP "+response.status);
   const xml=await response.text(),entries=[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].slice(0,config.maxItemsPerQuery||20);
-  for(const [,item] of entries){scanned++;const title=tag(item,"title"),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),local=localMatch(title),sourceData=sourceInfo(item),source=sourceMatch(sourceData.name);
+  for(const [,item] of entries){scanned++;const sourceData=sourceInfo(item),source=sourceMatch(sourceData.name),title=cleanHeadline(tag(item,"title"),sourceData.name),rawUrl=tag(item,"link"),date=dateOnly(tag(item,"pubDate")),local=localMatch(title,sourceData.name);
    if(!title||!rawUrl||!date||!local||!source){rejected++;if(!title)rejectedReasons.title++;if(!rawUrl)rejectedReasons.url++;if(!date)rejectedReasons.date++;if(!local)rejectedReasons.local++;if(!source)rejectedReasons.source++;continue;}
    const titleKey=normalize(title)+"|"+normalize(source.name);if(existingTitleKeys.has(titleKey)){duplicateSkipped++;continue;}
    candidates.push({title,rawUrl,date,source,local,sourceHost:hostOf(sourceData.url),titleKey});
@@ -36,7 +37,7 @@ for(const query of config.queries){
  await sleep(300);
 }
 const unique=new Map();for(const item of candidates)unique.set(item.titleKey+"|"+item.rawUrl,item);candidatesFound=unique.size;
-const batch=[...unique.values()].slice(0,config.maxAutoPublishedPerRun||12),google=batch.filter(item=>hostOf(item.rawUrl)==="news.google.com");
+const batch=[...unique.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,config.maxAutoPublishedPerRun||12),google=batch.filter(item=>hostOf(item.rawUrl)==="news.google.com");
 const decoded=await resolveMany(google.map(item=>item.rawUrl),{concurrency:config.resolveConcurrency||2,delayMs:config.resolveDelayMs||500,hl:"es-AR",gl:"AR",ceid:"AR:es-419",timeoutMs:15000});
 const byInput=new Map(decoded.map(result=>[result.input,result]));
 for(const item of batch){
