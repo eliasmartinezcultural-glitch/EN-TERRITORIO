@@ -150,6 +150,22 @@ def make_item(title: str, url: str, summary: str, source: str, published: str, p
         "locality_match": "mencion_explicita"
     }
 
+def resolve_publisher_url(value: str) -> str:
+    """Intenta resolver enlaces de Google News hacia el medio original; conserva el agregador si falla."""
+    original = safe_url(value)
+    if domain_of(original) != "news.google.com":
+        return original
+    request = urllib.request.Request(original, headers={"User-Agent": UA, "Accept": "text/html,*/*;q=0.8"})
+    try:
+        with urllib.request.urlopen(request, timeout=min(TIMEOUT, 8)) as response:
+            resolved = safe_url(response.geturl())
+            if resolved and domain_of(resolved) not in {"news.google.com", "google.com", "www.google.com"}:
+                return resolved
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        pass
+    return original
+
+
 def google_news(query: str) -> list[dict]:
     params = urllib.parse.urlencode({"q": query, "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"})
     root = ET.fromstring(fetch("https://news.google.com/rss/search?" + params))
@@ -162,7 +178,13 @@ def google_news(query: str) -> list[dict]:
         source = clean(source_node.text if source_node is not None else "")
         published = parse_date(node.findtext("pubDate") or "")
         if title and link and local_match(title + " " + summary):
-            items.append(make_item(title, link, summary, source, published, "Google News RSS"))
+            publisher_url = resolve_publisher_url(link)
+            item = make_item(title, publisher_url, summary, source, published, "Google News RSS")
+            if domain_of(publisher_url) != domain_of(link):
+                item["aggregator_url"] = safe_url(link)
+                item["link_provider"] = "publicacion_resuelta"
+                item["publisher_domain"] = domain_of(publisher_url)
+            items.append(item)
     return items
 
 def gdelt_search() -> list[dict]:
@@ -293,7 +315,7 @@ def main() -> None:
         item["discovered_at"] = item.get("discovered_at") or now.isoformat()
         try:
             age_hours = (now - datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))).total_seconds() / 3600
-            item["freshness"] = "reciente" if age_hours <= 72 else "archivo"
+            item["freshness"] = "reciente" if 0 <= age_hours <= 72 else ("fecha_futura" if age_hours < 0 else "archivo")
         except Exception:
             item["freshness"] = "fecha-no-disponible"
     items.sort(key=lambda x: (x.get("published_at") or "", x.get("relevance", 0)), reverse=True)
