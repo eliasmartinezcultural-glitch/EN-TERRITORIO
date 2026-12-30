@@ -1,4 +1,5 @@
 import sys, unittest
+from unittest.mock import patch
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -30,7 +31,9 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(collect.resolve_publisher_url("https://diario.example/noticia"), "https://diario.example/noticia")
 
     def test_google_news_url_resolver_falls_back_to_aggregator(self):
-        self.assertEqual(collect.resolve_publisher_url("https://news.google.com/rss/articles/demo"), "https://news.google.com/rss/articles/demo")
+        url = "https://news.google.com/rss/articles/demo"
+        with patch("collect.urllib.request.urlopen", side_effect=collect.urllib.error.URLError("offline")):
+            self.assertEqual(collect.resolve_publisher_url(url), url)
 
     def test_future_publication_is_not_marked_recent(self):
         now = datetime.now(timezone.utc)
