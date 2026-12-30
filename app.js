@@ -1,184 +1,86 @@
 (() => {
   "use strict";
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  const state = { items: [], filter: "Todas", query: "", loading: true, failed: false };
+  const today = new Date();
+  const dateFormat = new Intl.DateTimeFormat("es-AR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("#today").textContent = dateFormat.format(today).toLocaleUpperCase("es-AR");
+  $("#editionDate").textContent = "EDICIÓN · " + new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(today).toLocaleUpperCase("es-AR");
+  $("#year").textContent = today.getFullYear();
 
-  const CONFIG = Object.freeze({
-    newsUrl: "./data/news.json",
-    sectionsUrl: "./data/sections.json",
-    cache: "no-store",
-    maxResults: 60
-  });
-
-  const $ = (selector, root = document) => root.querySelector(selector);
-  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-  const state = { articles: [], sections: [], filter: "Todas", query: "", loading: true, error: false };
-
-  const date = new Date();
-  const dateNode = $("#today");
-  const yearNode = $("#year");
-  if (dateNode) dateNode.textContent = new Intl.DateTimeFormat("es-AR", {
-    weekday: "long", day: "numeric", month: "long", year: "numeric"
-  }).format(date).toLocaleUpperCase("es-AR");
-  if (yearNode) yearNode.textContent = date.getFullYear();
-
-  function escapeHTML(value = "") {
-    return String(value).replace(/[&<>"']/g, c => ({
-      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-    }[c]));
-  }
-
-  function safeURL(value) {
-    try {
-      const url = new URL(value, location.href);
-      return ["https:", "http:"].includes(url.protocol) ? url.href : "";
-    } catch { return ""; }
-  }
-
-  function formatDate(value) {
-    if (!value) return "Fecha no informada";
-    const parsed = new Date(value + "T12:00:00");
-    if (Number.isNaN(parsed.getTime())) return "Fecha no informada";
-    return new Intl.DateTimeFormat("es-AR", { day: "numeric", month: "long", year: "numeric" }).format(parsed);
-  }
-
-  function normalizeArticle(item) {
-    if (!item || typeof item !== "object") return null;
-    if (item.status !== "published") return null;
-    if (!item.id || !item.title || !item.summary || !item.section || !item.date) return null;
-    const sectionExists = state.sections.some(section => section.name === item.section);
-    if (!sectionExists) return null;
+  const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const safeURL = value => {
+    try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
+    catch { return ""; }
+  };
+  const formatDate = value => {
+    const d = new Date(value + "T12:00:00");
+    return Number.isNaN(d.getTime()) ? "Fecha no informada" : new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(d);
+  };
+  function normalize(item) {
+    if (!item || item.status !== "published") return null;
     const sourceUrl = safeURL(item.sourceUrl);
-    if (!sourceUrl || !item.sourceName) return null;
+    if (!item.id || !item.title || !item.section || !item.date || !sourceUrl || !item.sourceName || !item.localRelevance) return null;
     return {
-      id: String(item.id),
-      title: String(item.title).trim(),
-      summary: String(item.summary).trim(),
-      section: String(item.section),
-      date: String(item.date),
-      updatedAt: item.updatedAt ? String(item.updatedAt) : "",
-      author: item.author ? String(item.author) : "Redacción EN TERRITORIO",
-      sourceName: String(item.sourceName),
-      sourceUrl,
-      articleUrl: safeURL(item.articleUrl),
-      imageUrl: safeURL(item.imageUrl),
-      tags: Array.isArray(item.tags) ? item.tags.map(String) : [],
-      featured: item.featured === true
+      id:String(item.id), title:String(item.title), section:String(item.section), date:String(item.date),
+      sourceName:String(item.sourceName), sourceUrl, originalAuthor:String(item.originalAuthor || "Autoría no identificada en la publicación"),
+      summary:String(item.summary || ""), localRelevance:String(item.localRelevance),
+      imageUrl:safeURL(item.imageUrl), tags:Array.isArray(item.tags) ? item.tags.map(String) : [],
+      originalTitle:String(item.originalTitle || item.title)
     };
   }
-
-  function visibleArticles() {
-    const query = state.query.trim().toLocaleLowerCase("es-AR");
-    return state.articles
-      .filter(item => state.filter === "Todas" || item.section === state.filter)
-      .filter(item => !query || [
-        item.title, item.summary, item.section, item.sourceName, ...item.tags
-      ].join(" ").toLocaleLowerCase("es-AR").includes(query))
-      .sort((a, b) => b.date.localeCompare(a.date))
-      .slice(0, CONFIG.maxResults);
+  function filtered() {
+    const q = state.query.trim().toLocaleLowerCase("es-AR");
+    return state.items.filter(x => state.filter === "Todas" || x.section === state.filter)
+      .filter(x => !q || [x.title,x.summary,x.section,x.sourceName,x.originalAuthor,x.localRelevance,...x.tags].join(" ").toLocaleLowerCase("es-AR").includes(q))
+      .sort((a,b) => b.date.localeCompare(a.date));
   }
-
-  function renderNews() {
+  function render() {
     const grid = $("#newsGrid");
-    if (!grid) return;
-    const items = visibleArticles();
-
-    if (state.loading) {
-      grid.innerHTML = '<div class="empty-news"><div class="empty-symbol">ET</div><h3>Cargando la edición.</h3><p>Estamos consultando el archivo editorial.</p></div>';
-      return;
-    }
-    if (state.error) {
-      grid.innerHTML = '<div class="empty-news"><div class="empty-symbol">ET</div><h3>No pudimos cargar las noticias.</h3><p>La portada sigue disponible. El archivo editorial podrá consultarse nuevamente más tarde.</p><span>ESTADO DE SERVICIO</span></div>';
-      return;
-    }
+    if (state.loading) { grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>Preparando la selección local.</h3><p>Consultando el archivo de coberturas.</p></div>'; return; }
+    if (state.failed) { grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>No se pudo consultar el archivo.</h3><p>Intentá nuevamente más tarde.</p></div>'; return; }
+    const items = filtered();
     if (!items.length) {
-      const message = state.articles.length
-        ? "No encontramos publicaciones que coincidan con tu búsqueda. Probá con otra palabra o sección."
-        : "El espacio está preparado para las publicaciones de la redacción. No mostramos titulares inventados ni información sin verificar.";
-      grid.innerHTML = '<div class="empty-news"><div class="empty-symbol">ET</div><h3>' +
-        (state.articles.length ? "No hay coincidencias." : "La edición está preparada.") +
-        '</h3><p>' + escapeHTML(message) + '</p><span>EN TERRITORIO · INFORMACIÓN LOCAL</span></div>';
+      const empty = state.items.length ? "No hay coberturas que coincidan con esos filtros." : "Todavía no hay coberturas incorporadas. Cuando se agreguen publicaciones sobre San Patricio del Chañar, aparecerán acá con el crédito y el enlace a su fuente original.";
+      grid.innerHTML = '<div class="empty-state"><div class="empty-mark">ET</div><h3>'+(state.items.length ? "No encontramos resultados." : "La selección local está lista para crecer.")+'</h3><p>'+escapeHTML(empty)+'</p><span>NO CREAMOS NI REEMPLAZAMOS LAS NOTICIAS DE OTROS MEDIOS</span></div>';
       return;
     }
-
     grid.innerHTML = items.map(item => {
-      const image = item.imageUrl
-        ? '<img class="news-thumb" src="' + escapeHTML(item.imageUrl) + '" alt="" loading="lazy">'
-        : '<div class="news-thumb news-thumb-placeholder" aria-hidden="true">ET</div>';
-      const articleLink = item.articleUrl
-        ? '<a class="text-link" href="' + escapeHTML(item.articleUrl) + '">LEER NOTA ↗</a>'
-        : "";
-      return '<article class="news-card" data-article-id="' + escapeHTML(item.id) + '">' +
-        image +
-        '<div class="news-card-copy"><time datetime="' + escapeHTML(item.date) + '">' + escapeHTML(formatDate(item.date)) + '</time>' +
-        '<span class="category">' + escapeHTML(item.section) + '</span>' +
-        '<h3>' + escapeHTML(item.title) + '</h3><p>' + escapeHTML(item.summary) + '</p>' +
-        '<div class="news-meta"><span>Fuente: ' + escapeHTML(item.sourceName) + '</span><span>' + escapeHTML(item.author) + '</span></div>' +
-        '<div class="news-actions"><a class="text-link" href="' + escapeHTML(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">FUENTE ORIGINAL ↗</a>' + articleLink + '</div>' +
-        '</div></article>';
+      const image = item.imageUrl ? '<img class="news-card-image" src="'+escapeHTML(item.imageUrl)+'" alt="" loading="lazy">' : '<div class="news-card-placeholder" aria-hidden="true">ET</div>';
+      return '<article class="news-card" data-id="'+escapeHTML(item.id)+'">'+image+'<div class="news-card-content"><div class="news-card-top"><time datetime="'+escapeHTML(item.date)+'">'+escapeHTML(formatDate(item.date))+'</time><span class="category">'+escapeHTML(item.section)+'</span></div><h3>'+escapeHTML(item.title)+'</h3>'+(item.summary ? '<p>'+escapeHTML(item.summary)+'</p>' : '')+'<p class="local-relevance"><b>Vínculo con Chañar:</b> '+escapeHTML(item.localRelevance)+'</p><div class="credit-line">Publicado originalmente en <b>'+escapeHTML(item.sourceName)+'</b> · Autoría: '+escapeHTML(item.originalAuthor)+'</div><a class="source-link" href="'+escapeHTML(item.sourceUrl)+'" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ORIGINAL ↗</a></div></article>';
     }).join("");
   }
-
   function setFilter(value) {
-    state.filter = value || "Todas";
-    $$("[data-filter]").forEach(button => button.classList.toggle("selected", button.dataset.filter === state.filter));
-    $$(".nav-inner [data-section]").forEach(link => link.classList.toggle("active", link.dataset.section === state.filter));
-    renderNews();
+    state.filter = value;
+    $$("[data-filter]").forEach(b => b.classList.toggle("selected",b.dataset.filter === value));
+    $$(".nav-inner [data-section]").forEach(a => a.classList.toggle("active",a.dataset.section === value));
+    render();
   }
-
-  function bindNavigation() {
-    const menuToggle = $("#menuToggle");
-    const navShell = $(".main-nav");
-    const nav = $("#navInner");
-    if (menuToggle && navShell) {
-      menuToggle.addEventListener("click", () => {
-        const opened = navShell.classList.toggle("open");
-        menuToggle.setAttribute("aria-expanded", String(opened));
-        menuToggle.setAttribute("aria-label", opened ? "Cerrar menú" : "Abrir menú");
-        menuToggle.textContent = opened ? "×" : "☰";
-      });
-      $$("a", nav).forEach(link => link.addEventListener("click", () => {
-        navShell.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
-      }));
-    }
-
-    $$("[data-filter]").forEach(button => button.addEventListener("click", () => setFilter(button.dataset.filter)));
-    $$(".nav-inner [data-section]").forEach(link => link.addEventListener("click", () => setFilter(link.dataset.section)));
-    $$("[data-card-section]").forEach(card => card.addEventListener("click", () => setFilter(card.dataset.cardSection)));
-
-    const search = $("#searchInput");
-    search?.addEventListener("input", () => {
-      state.query = search.value;
-      renderNews();
-    });
-  }
-
-  async function loadJSON(url) {
-    const response = await fetch(url, { cache: CONFIG.cache, headers: { Accept: "application/json" } });
-    if (!response.ok) throw new Error("HTTP " + response.status + " al cargar " + url);
-    return response.json();
-  }
-
+  const menu = $("#menuToggle"), nav = $(".primary-nav");
+  menu.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menu.setAttribute("aria-expanded",String(open));
+    menu.textContent = open ? "×" : "☰";
+  });
+  $$(".nav-inner a").forEach(a => a.addEventListener("click",() => {
+    if (a.dataset.section) setFilter(a.dataset.section);
+    nav.classList.remove("open"); menu.setAttribute("aria-expanded","false"); menu.textContent="☰";
+  }));
+  $$("[data-filter]").forEach(b => b.addEventListener("click",() => setFilter(b.dataset.filter)));
+  $("#searchInput").addEventListener("input",e => { state.query = e.target.value; render(); });
   async function init() {
-    bindNavigation();
-    renderNews();
     try {
-      const [sections, articles] = await Promise.all([
-        loadJSON(CONFIG.sectionsUrl),
-        loadJSON(CONFIG.newsUrl)
-      ]);
-      state.sections = Array.isArray(sections) ? sections : [];
-      state.articles = (Array.isArray(articles) ? articles : [])
-        .map(normalizeArticle).filter(Boolean);
-      state.error = false;
+      const response = await fetch("./data/news.json",{cache:"no-store",headers:{Accept:"application/json"}});
+      if (!response.ok) throw new Error("HTTP "+response.status);
+      const raw = await response.json();
+      state.items = (Array.isArray(raw) ? raw : []).map(normalize).filter(Boolean);
     } catch (error) {
-      console.error("[EN TERRITORIO] No se pudo cargar el contenido editorial:", error);
-      state.error = true;
+      console.error("[EN TERRITORIO] Error al cargar coberturas:",error);
+      state.failed = true;
     } finally {
-      state.loading = false;
-      renderNews();
+      state.loading = false; render();
     }
   }
-
   init();
 })();
