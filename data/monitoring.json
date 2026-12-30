@@ -1,0 +1,17 @@
+{
+  "provider": "Google News RSS",
+  "language": "es-AR",
+  "queries": [
+    "\"San Patricio del Chañar\"",
+    "\"San Patricio del Chañar\" Neuquén",
+    "\"El Chañar\" Neuquén noticias",
+    "site:chanardigital.com.ar \"San Patricio del Chañar\"",
+    "site:lmneuquen.com \"San Patricio del Chañar\"",
+    "site:noticiasnqn.com.ar \"San Patricio del Chañar\"",
+    "site:adnsur.com.ar \"San Patricio del Chañar\""
+  ],
+  "maxItemsPerQuery": 30,
+  "retentionDays": 60,
+  "publicationPolicy": "manual-review-required",
+  "note": "El monitoreo descubre candidatos; no publica noticias automáticamente. Toda coincidencia debe comprobar su vínculo local, fecha, fuente y sección."
+}
