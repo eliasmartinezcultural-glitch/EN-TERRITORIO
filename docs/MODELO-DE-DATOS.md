@@ -1,42 +1,38 @@
-# Modelo de datos — EN TERRITORIO
+# Modelo de datos de coberturas
 
-## Archivo público
-`data/news.json` es la fuente de publicaciones que consume la portada. Debe ser un array JSON. Se inicia vacío intencionalmente: no se cargan noticias ficticias.
+El archivo público `data/news.json` contiene fichas de curaduría, no artículos propios.
 
-## Campos por noticia
-| Campo | Requisito | Uso |
-|---|---|---|
-| id | obligatorio | Identificador único y estable |
-| status | obligatorio | Solo `published` se muestra |
-| title | obligatorio | Titular |
-| summary | obligatorio | Bajada breve |
-| section | obligatorio | Debe coincidir con `data/sections.json` |
-| date | obligatorio | Fecha ISO `AAAA-MM-DD` |
-| sourceName | obligatorio | Medio, institución o documento de origen |
-| sourceUrl | obligatorio | Enlace HTTP/HTTPS a la fuente |
-| updatedAt | opcional | Última actualización |
-| author | opcional | Firma o redacción |
-| articleUrl | opcional | Enlace a nota completa |
-| imageUrl | opcional | Imagen HTTP/HTTPS con derechos de uso |
-| tags | opcional | Palabras clave |
-| featured | opcional | Señal editorial para futuras portadas |
+Campos requeridos:
+- `id`: identificador único.
+- `status`: draft, review, published o archived.
+- `title`: título mostrado; por defecto, título original.
+- `originalTitle`: título exacto del medio si el título mostrado fue adaptado.
+- `section`: categoría del catálogo.
+- `date`: fecha de la publicación original (AAAA-MM-DD).
+- `sourceName`: medio o periodista que publicó originalmente.
+- `sourceUrl`: enlace directo a la publicación.
+- `originalAuthor`: autoría tal como aparece en la fuente; si no consta, declarar que no está identificada.
+- `localRelevance`: explicación concreta del vínculo con San Patricio del Chañar.
+- `summary`: bajada breve redactada por EN TERRITORIO, sin copiar el texto original.
+- `imageUrl`: opcional; solo imagen autorizada o con licencia compatible.
+- `tags`: etiquetas opcionales.
 
-## Ejemplo de estructura (no es una noticia real)
+El sitio solo muestra registros publicados que tengan fuente, enlace y vínculo local explícito.
+
+## Ejemplo de ficha ficticia (estructura, no noticia real)
 ```json
 {
-  "id": "identificador-unico",
-  "status": "published",
-  "title": "Titular verificado",
-  "summary": "Resumen factual con vínculo explícito con San Patricio del Chañar.",
+  "id": "ejemplo-001",
+  "status": "review",
+  "title": "Título original de la publicación",
+  "originalTitle": "Título original de la publicación",
   "section": "Actualidad",
   "date": "2026-12-30",
-  "sourceName": "Nombre de la fuente",
-  "sourceUrl": "https://example.org/fuente",
-  "author": "Redacción EN TERRITORIO",
-  "tags": ["Chañar", "servicios"],
-  "featured": false
+  "sourceName": "Nombre del medio",
+  "sourceUrl": "https://example.org/publicacion",
+  "originalAuthor": "Nombre que figura en la fuente",
+  "localRelevance": "El hecho ocurre en San Patricio del Chañar.",
+  "summary": "Descripción breve escrita con palabras propias, sin reproducir el artículo.",
+  "tags": ["Chañar"]
 }
 ```
-
-## Catálogo de secciones
-Los nombres canónicos están en `data/sections.json`. No crear variantes de escritura para una misma sección.
