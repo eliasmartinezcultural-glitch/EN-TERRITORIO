@@ -218,7 +218,7 @@ const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   "  <url><loc>" + siteUrl + "</loc><lastmod>" + localToday + "</lastmod></url>",
-  ...news.map(item => "  <url><loc>" + siteUrl + "story.html?id=" + encodeURIComponent(item.id) + "</loc><lastmod>" + item.date + "</lastmod></url>"),
+  ...news.map(item => "  <url><loc>" + siteUrl + "coberturas/" + encodeURIComponent(item.id) + "/</loc><lastmod>" + item.date + "</lastmod></url>"),
   "</urlset>"
 ].join("\n") + "\n";
 await Promise.all([
