@@ -14,6 +14,12 @@
 ## Qué significa publicar
 La publicación automática confirma que el registro superó filtros técnicos de fuente, fecha, enlace y coincidencia territorial. **No significa que una persona haya verificado de manera independiente todos los hechos del artículo original.** El sitio debe explicarlo claramente y no usar expresiones como “verificado por la redacción” si no hubo revisión humana.
 
+## Validación y publicación técnica
+- Validar el archivo antes y después de cada recolección.
+- Exigir HTTPS, dominio coincidente con el medio registrado, IDs seguros y ausencia de duplicados.
+- El flujo de publicación vuelve a validar antes de construir el sitio.
+- El monitor no despliega por su cuenta: el commit de nuevas fichas dispara una sola publicación de Pages.
+
 ## Control editorial humano
 - Revisar periódicamente enlaces, fechas, atribuciones y clasificación.
 - Corregir o retirar fichas con errores, rectificaciones o solicitudes fundadas.
