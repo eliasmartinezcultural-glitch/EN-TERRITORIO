@@ -2,7 +2,7 @@
 
 El archivo público `data/news.json` contiene fichas de curaduría, no artículos propios.
 
-Campos requeridos:
+Campos requeridos para una ficha publicada:
 - `id`: identificador único.
 - `status`: draft, review, published o archived.
 - `title`: título mostrado; por defecto, título original.
@@ -12,9 +12,11 @@ Campos requeridos:
 - `sourceName`: medio o periodista que publicó originalmente.
 - `sourceUrl`: enlace directo a la publicación.
 - `originalAuthor`: autoría tal como aparece en la fuente; si no consta, declarar que no está identificada.
-- `localRelevance`: explicación concreta del vínculo con San Patricio del Chañar.
-- `summary`: bajada breve redactada por EN TERRITORIO, sin copiar el texto original.
-- `imageUrl`: opcional; solo imagen autorizada o con licencia compatible.
+- `localScope`: ámbito territorial identificado en la publicación; requerido para publicar.
+- `localRelevance`: opcional. Explicación concreta del vínculo local, redactada por una persona y respaldada por la fuente.
+- `summary`: opcional. Bajada breve redactada por una persona, sin copiar el texto original. Si no existe, la ficha debe indicar que se consulte la fuente.
+- `imageUrl`: opcional; solo imágenes propias, autorizadas, de dominio público o con licencia compatible.
+- `imageCredit` e `imageRights`: obligatorios cuando existe `imageUrl`. Para imágenes autorizadas también se exige `imageRightsEvidence`.
 - `tags`: etiquetas opcionales.
 
 El sitio solo muestra registros publicados que tengan fuente, enlace y vínculo local explícito.
