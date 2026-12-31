@@ -55,7 +55,7 @@ const ticker = news.slice(0, 5).map(item =>
 ).join('<i aria-hidden="true">•</i>') || "Todavía no hay coberturas incorporadas.";
 
 const lead = latest
-  ? '<div class="lead-story-main"><div class="lead-story-visual">' + (latest.imageUrl ? '<img src="' + esc(latest.imageUrl) + '" alt="Imagen publicada por ' + esc(latest.sourceName) + '" loading="eager"><span class="image-credit">IMAGEN · ' + esc(latest.sourceName) + '</span>' : '<span class="lead-placeholder"><b>EN TERRITORIO</b><small>ESPACIO FOTOGRÁFICO · 16:9</small></span>') + '<b>' +
+  ? '<div class="lead-story-main"><div class="lead-story-visual">' + (latest.imageUrl ? '<img src="' + esc(latest.imageUrl) + '" alt="Imagen publicada por ' + esc(latest.sourceName) + '" loading="eager"><span class="image-credit">IMAGEN · ' + esc(latest.imageCredit||latest.sourceName) + '</span>' : '<span class="lead-placeholder"><b>EN TERRITORIO</b><small>ESPACIO FOTOGRÁFICO · 16:9</small></span>') + '<b>' +
     esc(latest.section.toLocaleUpperCase("es-AR")) + '</b><small>' + esc(formatDate(latest.date)) +
     '</small></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA INCORPORACIÓN</span><h2><a href="./story.html?id=' + encodeURIComponent(latest.id) + '">' +
     esc(latest.title) + '</a></h2><p>Publicación original de <b>' + esc(latest.sourceName) +
@@ -72,7 +72,7 @@ const deck = sections.map((name, index) => {
 }).join("");
 
 const cards = news.slice(0, 12).map(item =>
-  '<article class="news-card">' + (item.imageUrl ? '<div class="news-card-media"><img class="news-card-image" src="' + esc(item.imageUrl) + '" alt="Imagen publicada por ' + esc(item.sourceName) + '" loading="lazy"><small>IMAGEN · ' + esc(item.sourceName) + '</small></div>' : '<div class="news-card-media"><div class="news-card-placeholder section-' + esc(item.section.toLowerCase().replace(/[^a-z]+/g, '-')) + '" aria-hidden="true"><span>ESPACIO FOTOGRÁFICO</span><small>' + esc(item.section) + '</small></div></div>') + '<div class="news-card-content"><div class="news-card-top"><time datetime="' +
+  '<article class="news-card">' + (item.imageUrl ? '<div class="news-card-media"><img class="news-card-image" src="' + esc(item.imageUrl) + '" alt="Imagen publicada por ' + esc(item.sourceName) + '" loading="lazy"><small>IMAGEN · ' + esc(item.imageCredit||item.sourceName) + '</small></div>' : '<div class="news-card-media"><div class="news-card-placeholder section-' + esc(item.section.toLowerCase().replace(/[^a-z]+/g, '-')) + '" aria-hidden="true"><span>ESPACIO FOTOGRÁFICO</span><small>' + esc(item.section) + '</small></div></div>') + '<div class="news-card-content"><div class="news-card-top"><time datetime="' +
   esc(item.date) + '">' + esc(formatDate(item.date)) + '</time><span class="category">' + esc(item.section) +
   '</span></div><h3><a class="news-card-title-link" href="./story.html?id=' + encodeURIComponent(item.id) + '">' + esc(item.title) + '</a></h3><p class="local-relevance"><b>LUGAR:</b> ' +
   esc(item.localScope) + '</p><div class="credit-line">Fuente: <b>' + esc(item.sourceName) +
