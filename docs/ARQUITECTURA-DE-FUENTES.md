@@ -14,12 +14,12 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 8. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
 
 ## Publicación web y distribución
-- Antes de cada publicación, `scripts/validate-news.mjs` comprueba campos, fechas, secciones, dominios, duplicados y derechos de imagen. El workflow horario vuelve a validar después de recolectar.
-- `scripts/prerender.mjs` genera el paquete público `dist/` con portada HTML, titulares, secciones, estadísticas, fuentes, CSS, JavaScript y los JSON que necesita el navegador.
+- Antes de cada publicación, `scripts/validate-news.mjs` comprueba campos, fechas, secciones, dominios, duplicados, IDs seguros y derechos de imagen. El workflow horario valida antes y después de recolectar; el flujo de Pages vuelve a validar antes de publicar.
+- `scripts/prerender.mjs` genera el paquete público `dist/` con portada HTML, titulares, secciones, estadísticas, fuentes, CSS, JavaScript y los JSON que necesita el navegador. También genera una página HTML estática, con título, descripción, URL canónica y metadatos propios, para cada ficha publicada.
 - El pre-renderizado permite que buscadores y lectores sin JavaScript encuentren los enlaces y titulares principales.
 - El mismo proceso genera `feed.xml` en formato RSS 2.0 con título, fecha, sección, fuente y enlace original; no copia el cuerpo de los artículos.
-- También crea `sitemap.xml` y `robots.txt` para facilitar el rastreo de la portada.
-- GitHub Pages publica el resultado estático. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
+- También crea `sitemap.xml` con las URLs individuales de las coberturas y `robots.txt` para facilitar el rastreo.
+- GitHub Pages publica el resultado estático. El monitor horario solo guarda cambios de datos; ese commit dispara un único flujo de Pages, que valida, genera y publica el sitio. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
 
 ## Secciones
 - **Policiales:** seguridad, investigaciones, siniestros y actuaciones judiciales. Diferenciar denuncia, sospecha, imputación, procesamiento, condena y absolución.
