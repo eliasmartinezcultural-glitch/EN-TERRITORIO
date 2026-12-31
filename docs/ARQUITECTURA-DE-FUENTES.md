@@ -10,10 +10,11 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 4. **Resolución del enlace:** se intenta obtener la URL del medio original. Si el enlace no se resuelve en el dominio esperado, se descarta.
 5. **Clasificación:** el algoritmo sugiere una sección a partir del título. Puede equivocarse y no reemplaza el criterio periodístico.
 6. **Publicación automática:** las coincidencias que superan los filtros técnicos se incorporan a data/news.json. La etiqueta automática indica detección algorítmica, no verificación humana independiente.
-7. **Filtro de sensibilidad:** publicaciones que mencionen menores, violencia sexual, suicidio o femicidio quedan fuera de la publicación automática.
+7. **Filtro de sensibilidad:** publicaciones que mencionen menores, violencia sexual o de género, violencia familiar, abuso, lesiones graves, desapariciones, suicidio, femicidio o trata quedan fuera de la publicación automática y requieren revisión humana.
 8. **Presentación pública:** el diario conserva título, fecha, fuente, autoría disponible, vínculo territorial y enlace a la publicación original.
 
 ## Publicación web y distribución
+- Antes de cada publicación, `scripts/validate-news.mjs` comprueba campos, fechas, secciones, dominios, duplicados y derechos de imagen. El workflow horario vuelve a validar después de recolectar.
 - `scripts/prerender.mjs` genera el paquete público `dist/` con portada HTML, titulares, secciones, estadísticas, fuentes, CSS, JavaScript y los JSON que necesita el navegador.
 - El pre-renderizado permite que buscadores y lectores sin JavaScript encuentren los enlaces y titulares principales.
 - El mismo proceso genera `feed.xml` en formato RSS 2.0 con título, fecha, sección, fuente y enlace original; no copia el cuerpo de los artículos.
@@ -34,7 +35,7 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 ## Reglas editoriales
 - La sección depende del contenido, no del medio.
 - Conservar el título original, medio, autoría si figura, fecha y URL.
-- No copiar artículos completos ni imágenes protegidas sin autorización.
+- No copiar artículos completos ni imágenes protegidas sin autorización. El pre-renderizado no descarga ni reutiliza imágenes de páginas de terceros; solo admite imágenes incorporadas con crédito y derechos declarados.
 - No inventar bajadas, resúmenes, citas, autores ni datos que no estén en la fuente.
 - Identificar los comunicados oficiales como información institucional, no como cobertura independiente.
 - En policiales, conservar la atribución y el lenguaje presuntivo del medio; proteger especialmente a víctimas, menores y personas vulnerables.
