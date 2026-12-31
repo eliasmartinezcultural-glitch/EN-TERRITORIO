@@ -131,3 +131,18 @@
 /* EN TERRITORIO 2.15 · INDICADOR DE PROGRESO DE LECTURA */
 .reading-progress{position:fixed;z-index:1000;inset:0 auto auto 0;width:100%;height:3px;background:#b4483c;transform:scaleX(0);transform-origin:left center;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.reading-progress{transition:none}}
+
+/* EN TERRITORIO 2.16 · FICHA PERIODÍSTICA */
+.story-page{background:#f1efe9}
+.story-masthead{border-bottom:1px solid #d9d7cf}
+.story-article{border-top:5px solid #142f43;box-shadow:0 12px 36px #10283a0d}
+.story-header h1{max-width:20ch;text-wrap:balance}
+.story-kicker{border-bottom:1px solid #e2e0d9;padding-bottom:13px}
+.story-deck{max-width:68ch}
+.story-body{max-width:760px}
+.story-source-button{background:#142f43}
+.story-source-button:hover{background:#a53e35}
+.story-related{border-top:1px solid #deddd6}
+.story-related-grid article{background:#fff;border:1px solid #deddd6}
+.story-end{border-top:4px solid #a53e35}
+@media(max-width:680px){.story-article{border-top-width:4px}.story-header h1{text-wrap:pretty}}
