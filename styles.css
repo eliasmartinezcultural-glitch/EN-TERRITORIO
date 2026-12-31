@@ -1027,3 +1027,18 @@ body{background:#f1efe9;color:var(--ink);font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media print{.topline,.main-nav,.latest-strip,.toolbar,.footer,.card-actions,.quick-tools,.menu-toggle{display:none!important}.news-section{background:#fff}.news-card{break-inside:avoid;box-shadow:none}}
+
+/* EN TERRITORIO 2.15 · SISTEMA DE VERSIONADO, BÚSQUEDA Y ESTÁNDARES */
+.version-mark{margin-left:auto;padding:4px 7px;border:1px solid #ffffff45;color:#f1d7b3;font-size:9px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.searchbox{position:relative}
+.searchbox input{min-width:0}
+.searchbox button{flex:0 0 28px;width:28px;height:28px;border:0;border-radius:50%;background:#e7e4dc;color:#263b49;font-size:20px;line-height:1;cursor:pointer}
+.searchbox button:hover{background:#183246;color:#fff}
+.searchbox button[hidden]{display:none}
+.editorial-standards{grid-column:1/-1;border-top:1px solid #d5d0c5;padding-top:12px}
+.editorial-standards summary{font-size:10px;font-weight:800;letter-spacing:.45px;color:#17364b;cursor:pointer}
+.editorial-standards>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding-top:12px}
+.editorial-standards p{margin:0;font-size:11px;line-height:1.7;color:#59666e}
+.editorial-standards p b{color:#263b49}
+@media(max-width:760px){.version-mark{font-size:8px;padding:3px 5px}.editorial-standards>div{grid-template-columns:1fr}}
+@media(max-width:480px){.version-mark{letter-spacing:.4px}.top-line-inner{gap:6px}.searchbox button{flex-basis:26px;width:26px;height:26px}}
