@@ -5,16 +5,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: news-monitor
   cancel-in-progress: false
 jobs:
   collect:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -31,12 +26,16 @@ jobs:
       - name: Comprobar sintaxis
         run: |
           node --check app.js
+          node --check story.js
           node --check scripts/collect-inbox.mjs
           node --check scripts/prerender.mjs
+          node --check scripts/validate-news.mjs
       - name: Instalar resolvedor de enlaces de Google News
         run: npm install --no-save --no-package-lock @webcrawlerapi/google-news-url-resolver@0.1.0
       - name: Detectar coincidencias territoriales y enlazar las fuentes originales
         run: node scripts/collect-inbox.mjs
+      - name: Validar nuevamente los registros detectados
+        run: node scripts/validate-news.mjs
       - name: Guardar edición automática
         run: |
           if git diff --quiet -- data/news.json; then
@@ -48,16 +47,4 @@ jobs:
           git add data/news.json
           git commit -m "Actualizar edición automática de EN TERRITORIO"
           git push
-      - name: Pre-renderizar la edición para buscadores y carga inicial
-        run: node scripts/prerender.mjs
-      - name: Configurar GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Preparar sitio
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./dist
-      - name: Publicar diario actualizado
-        id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+      # El commit de data/news.json dispara pages.yml, que valida y publica una sola vez.
