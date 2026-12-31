@@ -38,3 +38,29 @@
  .story-editorial-note p{font-size:14px}
  .story-facts dl>div{grid-template-columns:110px 1fr;font-size:11px}
 }
+
+
+/* EN TERRITORIO · LECTURA EDITORIAL */
+.story-page{background:#f2f0e9}
+.story-shell{max-width:1160px}
+.story-article{border-color:#d7d8d3}
+.story-header{padding-top:clamp(30px,5vw,66px)}
+.story-header h1{max-width:19ch;text-wrap:balance}
+.story-deck{max-width:64ch;line-height:1.58}
+.story-byline{font-size:10px;letter-spacing:.65px}
+.story-body{font-size:17px;line-height:1.78}
+.story-lead{font-size:20px;line-height:1.58}
+.story-editorial-note{border-left:4px solid #a83e35;background:#f5f3ed}
+.story-editorial-note p{font-size:14px;line-height:1.75;max-width:68ch}
+.story-facts h2{font-size:25px}
+.story-facts dl>div{font-size:13px;padding:14px 0}
+.story-end{background:#10283a}
+.story-source-button,.story-end>a{transition:background .18s ease}
+.story-source-button:hover{background:#842e28}
+.story-end>a:hover{background:#ffffff18}
+@media(max-width:640px){
+ .story-header h1{font-size:clamp(31px,9vw,38px);line-height:1.06}
+ .story-body{font-size:16px;line-height:1.72}
+ .story-lead{font-size:18px}
+ .story-facts dl>div{grid-template-columns:108px minmax(0,1fr)}
+}
