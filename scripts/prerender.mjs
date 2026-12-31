@@ -41,26 +41,9 @@ let news = JSON.parse(rawNews)
     safeUrl(item.sourceUrl) && item.sourceName && item.localScope)
   .sort((a, b) => b.date.localeCompare(a.date));
 
-const imageCandidates = news.slice(0, 30);
-await Promise.all(imageCandidates.map(async item => {
-  if (item.imageUrl) return;
-  try {
-    const response = await fetch(item.sourceUrl, {
-      signal: AbortSignal.timeout(7000),
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; EnTerritorio/1.0)", "Accept": "text/html" }
-    });
-    if (!response.ok) return;
-    const page = await response.text();
-    const match = page.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]+content=["']([^"']+)["']/i)
-      || page.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|twitter:image)["']/i);
-    if (!match?.[1]) return;
-    const imageUrl = new URL(match[1], item.sourceUrl);
-    if (imageUrl.protocol !== "https:") return;
-    item.imageUrl = imageUrl.href;
-    item.imageCredit = item.sourceName;
-  } catch {}
-}));
-news = news.map(item => ({ ...item, imageUrl: item.imageUrl || "", imageCredit: item.imageCredit || item.sourceName }));
+// No extraer imágenes de sitios de terceros. Solo se muestran imágenes incorporadas
+// manualmente con derechos y crédito declarados en la ficha editorial.
+news = news.map(item => ({ ...item, imageUrl: item.imageUrl || "", imageCredit: item.imageCredit || "" }));
 
 const sources = JSON.parse(rawSources)
   .filter(item => item?.verified === true && item.status === "active" && item.name && safeUrl(item.url));
