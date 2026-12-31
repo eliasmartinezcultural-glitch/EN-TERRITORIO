@@ -17,25 +17,16 @@ const validDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || "")) &&
 const formatDate = value => validDate(value)
   ? new Intl.DateTimeFormat("es-AR", { day: "numeric", month: "long", year: "numeric" }).format(new Date(value + "T12:00:00"))
   : "Fecha no informada";
-const sections = ["Actualidad", "Política", "Policiales", "Economía", "Cultura", "Deportes", "Sociedad", "Servicios", "Región"];
-const descriptions = {
-  "Actualidad": "Lo que está pasando",
-  "Política": "Decisiones y gestión",
-  "Policiales": "Seguridad y justicia",
-  "Economía": "Trabajo y producción",
-  "Cultura": "Identidad y comunidad",
-  "Deportes": "Clubes y competencias",
-  "Sociedad": "La vida cotidiana",
-  "Servicios": "Información útil",
-  "Región": "Noticias que nos impactan"
-};
-
-const [html, rawNews, rawSources, storyTemplate] = await Promise.all([
+const [html, rawNews, rawSources, storyTemplate, rawSections] = await Promise.all([
   read("index.html"),
   read("data/news.json"),
   read("data/sources.json"),
-  read("story.html")
+  read("story.html"),
+  read("data/sections.json")
 ]);
+const sectionCatalog = JSON.parse(rawSections);
+const sections = sectionCatalog.map(item => item.name);
+const descriptions = Object.fromEntries(sectionCatalog.map(item => [item.name, item.description || "Coberturas locales"]));
 let news = JSON.parse(rawNews)
   .filter(item => item?.status === "published" && item.id && item.title &&
     sections.includes(item.section) && validDate(item.date) &&
@@ -133,6 +124,7 @@ await Promise.all([
   copyFile("story.css", "dist/story.css"),
   writeFile("dist/data/news.json", JSON.stringify(news, null, 2) + "\n", "utf8"),
   copyFile("data/sources.json", "dist/data/sources.json"),
+  copyFile("data/sections.json", "dist/data/sections.json"),
   copyFile(".nojekyll", "dist/.nojekyll")
 ]);
 await writeFile("dist/index.html", output, "utf8");
