@@ -12,11 +12,16 @@ const tag=(block,name)=>decode(block.match(new RegExp("<"+name+"(?:\\s[^>]*)?>([
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function sourceInfo(block){const match=block.match(/<source\b([^>]*)>([\s\S]*?)<\/source>/i);return{name:decode(match?.[2]||""),url:decode((match?.[1]||"").match(/\burl=["']([^"']+)["']/i)?.[1]||"")};}
 function cleanHeadline(value,sourceName){const suffix=" - "+String(sourceName||"").trim();return suffix.length>3&&normalize(value).endsWith(normalize(suffix))?String(value).slice(0,String(value).lastIndexOf(" - ")).trim():String(value||"").trim();}
-function localMatch(title){const text=normalize(title);for(const item of [...keywords.directPhrases,...keywords.localEntities])if(text.includes(normalize(item.phrase)))return item;return null;}
+function localMatch(title){
+ const text=" "+normalize(title)+" ";
+ for(const item of keywords.directPhrases||[]){const phrase=" "+normalize(item.phrase)+" ";if(text.includes(phrase))return item;}
+ for(const item of keywords.localEntities||[]){const phrase=" "+normalize(item.phrase)+" ";if(text.includes(phrase))return item;}
+ return null;
+}
 function classify(title){const text=normalize(title);for(const section of ["Policiales","Política","Deportes","Cultura","Economía","Servicios","Sociedad","Región"])if((keywords.sections[section]||[]).some(word=>text.includes(normalize(word))))return section;return"Actualidad";}
 function sourceMatch(name){const target=normalize(name);return sources.find(source=>source.verified===true&&source.status==="active"&&[source.name,...(source.aliases||[])].some(alias=>normalize(alias)===target))||null;}
 const hostOf=value=>{try{return new URL(value).hostname.toLowerCase().replace(/^www\./,"");}catch{return"";}};
-function publisherUrl(value,expectedHost){try{const u=new URL(value),host=u.hostname.toLowerCase().replace(/^www\./,"");if(!["http:","https:"].includes(u.protocol)||host==="news.google.com"||host.endsWith(".google.com"))return"";if(expectedHost&&host!==expectedHost&&!host.endsWith("."+expectedHost))return"";if(u.pathname==="/"||u.pathname.length<5)return"";u.hash="";for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.href;}catch{return"";}}
+function publisherUrl(value,expectedHost){try{const u=new URL(value),host=u.hostname.toLowerCase().replace(/^www\./,"");if(u.protocol!=="https:"||u.username||u.password||host==="news.google.com"||host.endsWith(".google.com"))return"";if(expectedHost&&host!==expectedHost&&!host.endsWith("."+expectedHost))return"";if(u.pathname==="/"||u.pathname.length<5)return"";u.hash="";for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.href;}catch{return"";}}
 function dateOnly(raw){const d=new Date(raw);if(Number.isNaN(d.getTime()))return"";const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);const get=type=>parts.find(p=>p.type===type)?.value||"";const iso=get("year")+"-"+get("month")+"-"+get("day");const age=Date.now()-d.getTime();if(age< -86400000||age>(config.retentionDays||120)*86400000)return"";return iso;}
 const existingUrls=new Set(news.map(item=>{try{const u=new URL(item.sourceUrl);u.hash="";return u.href;}catch{return"";}}));
 const existingIds=new Set(news.map(item=>item.id)),existingTitleKeys=new Set(news.map(item=>normalize(item.title)+"|"+normalize(item.sourceName)));
