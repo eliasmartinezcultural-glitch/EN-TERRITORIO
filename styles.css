@@ -341,3 +341,5 @@ body{background:#f5f4f0}
  .section-front-lead{grid-template-columns:1fr}
  .section-front-lead>img,.section-front-placeholder{aspect-ratio:16/8}
 }
+
+.news-card-title-link{color:inherit;text-decoration:none}.news-card-title-link:hover{color:#a83c32}
