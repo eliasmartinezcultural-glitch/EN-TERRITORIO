@@ -74,7 +74,7 @@ const ticker = news.slice(0, 5).map(item =>
 const lead = latest
   ? '<div class="lead-story-main"><div class="lead-story-visual">' + (latest.imageUrl ? '<img src="' + esc(latest.imageUrl) + '" alt="Imagen publicada por ' + esc(latest.sourceName) + '" loading="eager"><span class="image-credit">IMAGEN · ' + esc(latest.sourceName) + '</span>' : '<span class="lead-placeholder"><b>EN TERRITORIO</b><small>ESPACIO FOTOGRÁFICO · 16:9</small></span>') + '<b>' +
     esc(latest.section.toLocaleUpperCase("es-AR")) + '</b><small>' + esc(formatDate(latest.date)) +
-    '</small></div><div class="lead-story-copy"><span class="eyebrow">DESTACADO · ÚLTIMA COBERTURA</span><h2><a href="./story.html?id=' + encodeURIComponent(latest.id) + '">' +
+    '</small></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA INCORPORACIÓN</span><h2><a href="./story.html?id=' + encodeURIComponent(latest.id) + '">' +
     esc(latest.title) + '</a></h2><p>Publicación original de <b>' + esc(latest.sourceName) +
     '</b>. EN TERRITORIO reúne la referencia y conserva el enlace al medio de origen.</p><a class="lead-source-link" href="' + esc(safeUrl(latest.sourceUrl)) +
     '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ORIGINAL ↗</a></div></div>'
