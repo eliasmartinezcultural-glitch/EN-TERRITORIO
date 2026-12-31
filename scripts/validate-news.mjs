@@ -30,9 +30,16 @@ try {
   if (!Array.isArray(sources)) throw new Error("data/sources.json debe ser un array.");
 
   const sectionNames = new Set(sections.map(section => section.name));
+  if (sectionNames.size !== sections.length) fail("Hay nombres de sección duplicados.");
   const sourceByName = new Map();
   for (const source of sources) {
-    for (const name of [source.name, ...(source.aliases || [])]) sourceByName.set(normalize(name), source);
+    const aliases = Array.isArray(source.aliases) ? source.aliases : [];
+    for (const name of [source.name, ...aliases]) {
+      const key = normalize(name);
+      const previous = sourceByName.get(key);
+      if (previous && previous.id !== source.id) fail("Alias de fuente ambiguo: " + name + ".");
+      sourceByName.set(key, source);
+    }
   }
 
   const newsIds = new Set();
@@ -52,8 +59,29 @@ try {
     if (item.sourceUrl && (!url || !["http:", "https:"].includes(url.protocol))) {
       fail(where + ": sourceUrl debe ser HTTP o HTTPS.");
     }
-    if (item.imageUrl && !["http:", "https:"].includes(parseURL(item.imageUrl)?.protocol)) {
-      fail(where + ": imageUrl debe ser HTTP o HTTPS.");
+    if (item.imageUrl) {
+      const image = parseURL(item.imageUrl);
+      if (!image || image.protocol !== "https:") {
+        fail(where + ": imageUrl debe usar HTTPS.");
+      }
+      if (!item.imageCredit || !["propia", "autorizada", "dominio-publico", "licencia-compatible"].includes(item.imageRights)) {
+        fail(where + ": una imagen requiere crédito e identificación de derechos.");
+      }
+      if (item.imageRights === "autorizada" && !item.imageRightsEvidence) {
+        fail(where + ": una imagen autorizada requiere referencia de autorización.");
+      }
+    }
+    if (item.summary !== undefined && typeof item.summary !== "string") {
+      fail(where + ": summary debe ser texto.");
+    }
+    if (item.localRelevance !== undefined && typeof item.localRelevance !== "string") {
+      fail(where + ": localRelevance debe ser texto.");
+    }
+    if (item.localRelevance && item.localRelevance.length > 360) {
+      fail(where + ": localRelevance debe ser concreta y breve (máximo 360 caracteres).");
+    }
+    if (item.tags !== undefined && (!Array.isArray(item.tags) || item.tags.some(tag => typeof tag !== "string"))) {
+      fail(where + ": tags debe ser una lista de textos.");
     }
 
     if (item.status === "published") {
