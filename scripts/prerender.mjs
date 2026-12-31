@@ -161,9 +161,9 @@ const staticStoryContent = item => {
     '<section class="story-facts"><h2>Datos de la publicación</h2><dl><div><dt>Sección</dt><dd>' + esc(item.section) + '</dd></div><div><dt>Fecha</dt><dd>' + esc(formatDate(item.date)) + '</dd></div><div><dt>Ámbito local</dt><dd>' + esc(item.localScope) + '</dd></div><div><dt>Medio de origen</dt><dd>' + esc(item.sourceName) + '</dd></div><div><dt>Autoría original</dt><dd>' + esc(item.originalAuthor || "No identificada en la ficha consultada") + '</dd></div></dl></section></div>' +
     relatedBlock + '<footer class="story-end"><span>FIN DE LA FICHA</span><h2>La información continúa en su fuente original.</h2><p>Consultá la publicación completa y su contexto directamente en el medio que la realizó.</p><a href="' + esc(source) + '" target="_blank" rel="noopener noreferrer">IR A LA FUENTE ORIGINAL ↗</a><div class="story-credits"><b>EN TERRITORIO · DIARIO DIGITAL LOCAL</b><span>Selección y organización de coberturas vinculadas con San Patricio del Chañar.</span><span>Diseño y desarrollo: Elías Martínez.</span><span>Los derechos de textos e imágenes corresponden a sus respectivos titulares.</span></div></footer></article>';
 };
-const siteUrl = "https://eliasmartinezcultural-glitch.github.io/EN-TERRITORIO/";
+const canonicalBaseUrl = "https://eliasmartinezcultural-glitch.github.io/EN-TERRITORIO/";
 await Promise.all(news.map(async item => {
-  const canonical = siteUrl + "coberturas/" + encodeURIComponent(item.id) + "/";
+  const canonical = canonicalBaseUrl + "coberturas/" + encodeURIComponent(item.id) + "/";
   const description = "Ficha de referencia: " + item.title + ". Publicada originalmente por " + item.sourceName + " el " + formatDate(item.date) + ". EN TERRITORIO conserva el enlace a la fuente original.";
   const structured = JSON.stringify({"@context":"https://schema.org","@type":"WebPage","name":item.title + " | EN TERRITORIO","description":description,"url":canonical}).replace(/</g,"\\u003c");
   let page = storyTemplate
