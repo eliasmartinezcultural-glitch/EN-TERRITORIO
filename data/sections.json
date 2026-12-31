@@ -35,13 +35,13 @@
     "description": "Educación, salud, ambiente, servicios y vida cotidiana."
   },
   {
-    "id": "region",
-    "name": "Región",
-    "description": "Neuquén y el país cuando sus decisiones repercuten en Chañar."
-  },
-  {
     "id": "servicios",
     "name": "Servicios",
     "description": "Información útil, rutas, cortes, turnos y teléfonos."
+  },
+  {
+    "id": "region",
+    "name": "Región",
+    "description": "Neuquén y el país cuando sus decisiones repercuten en Chañar."
   }
 ]
