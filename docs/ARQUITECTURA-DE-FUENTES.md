@@ -19,7 +19,7 @@ Reunir publicaciones de medios y organismos cuando exista una relación territor
 - El pre-renderizado permite que buscadores y lectores sin JavaScript encuentren los enlaces y titulares principales.
 - El mismo proceso genera `feed.xml` en formato RSS 2.0 con título, fecha, sección, fuente y enlace original; no copia el cuerpo de los artículos.
 - También crea `sitemap.xml` con las URLs individuales de las coberturas y `robots.txt` para facilitar el rastreo.
-- GitHub Pages publica el resultado estático. El monitor horario solo guarda cambios de datos; ese commit dispara un único flujo de Pages, que valida, genera y publica el sitio. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
+- GitHub Pages publica el resultado estático. Los cambios manuales disparan el flujo de Pages; el monitor horario, cuando detecta novedades, valida, guarda, genera y publica dentro de su propio flujo porque los pushes realizados con `GITHUB_TOKEN` no disparan otros workflows. Ambos comparten el grupo de concurrencia `pages` para evitar publicaciones simultáneas. La interacción del buscador y los filtros se completa en el navegador con `app.js`.
 
 ## Secciones
 - **Policiales:** seguridad, investigaciones, siniestros y actuaciones judiciales. Diferenciar denuncia, sospecha, imputación, procesamiento, condena y absolución.
