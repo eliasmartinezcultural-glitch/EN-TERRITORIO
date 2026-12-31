@@ -1503,7 +1503,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   overflow-wrap:anywhere;
 }
 .lead-story-visual:before,
-.lead-story-visual:after{z-index:2;pointer-events:none}
+.lead-story-visual:after{display:none!important}
+.news-card-media:after{display:none!important}
 .section-front-lead{
   display:grid!important;
   grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;
