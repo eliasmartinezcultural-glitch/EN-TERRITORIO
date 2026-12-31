@@ -9,3 +9,32 @@
 .story-no-photo span{font:700 9px Arial;letter-spacing:1.5px;margin-top:8px}
 @media(max-width:680px){.story-no-photo{min-height:220px;aspect-ratio:16/9;padding:24px}.story-hero img{aspect-ratio:16/9}}
 
+
+/* EN TERRITORIO · LECTURA EDITORIAL */
+.story-page{font-size:16px;line-height:1.65;background:#f2f0e9}
+.story-shell{max-width:1180px;padding-top:34px}
+.story-article{max-width:1000px;border:0;border-top:4px solid #132b3d;box-shadow:0 10px 34px #132b3d0c}
+.story-header{max-width:880px;margin:auto;padding:clamp(28px,5vw,68px) clamp(22px,6vw,72px) 34px}
+.story-header h1{font-size:clamp(36px,5.3vw,64px);line-height:1.04;letter-spacing:-1.5px;text-wrap:balance}
+.story-deck{font-size:clamp(18px,2vw,23px);line-height:1.5;max-width:66ch}
+.story-byline{font-size:10px;letter-spacing:.7px}
+.story-hero img{width:100%;aspect-ratio:16/9;max-height:650px;object-fit:cover}
+.story-hero figcaption{font-size:11px;padding:12px clamp(22px,6vw,72px);background:#f8f7f3}
+.story-body{max-width:760px;padding:42px 30px 28px}
+.story-lead{font-size:21px;line-height:1.55}
+.story-editorial-note{padding:28px}
+.story-editorial-note p{font-size:15px;line-height:1.7}
+.story-facts h2{font-size:26px}
+.story-facts dl>div{font-size:13px;padding:14px 0}
+.story-end{margin-top:48px}
+@media(max-width:640px){
+ .story-shell{width:calc(100% - 20px);padding-top:16px}
+ .story-header{padding:28px 20px 23px}
+ .story-header h1{font-size:36px}
+ .story-deck{font-size:18px}
+ .story-body{padding:27px 20px}
+ .story-lead{font-size:18px}
+ .story-editorial-note{padding:18px}
+ .story-editorial-note p{font-size:14px}
+ .story-facts dl>div{grid-template-columns:110px 1fr;font-size:11px}
+}
