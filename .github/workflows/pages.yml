@@ -28,6 +28,18 @@ jobs:
     steps:
       - name: Obtener el repositorio
         uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validar integridad editorial antes de publicar
+        run: node scripts/validate-news.mjs
+      - name: Comprobar sintaxis de los módulos
+        run: |
+          node --check app.js
+          node --check story.js
+          node --check scripts/validate-news.mjs
+          node --check scripts/prerender.mjs
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
         with:
