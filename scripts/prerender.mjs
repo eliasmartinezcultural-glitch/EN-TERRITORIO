@@ -95,7 +95,7 @@ const cards = news.slice(0, 12).map(item =>
   esc(item.localScope) + '</p><div class="credit-line">Fuente: <b>' + esc(item.sourceName) +
   '</b> · Autoría: ' + esc(item.originalAuthor || "No informada en la publicación") +
   '</div><div class="card-actions"><a class="source-link" href="' + esc(safeUrl(item.sourceUrl)) +
-  '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ↗</a></div></div></article>'
+  '" target="_blank" rel="noopener noreferrer">ABRIR COBERTURA ↗</a></div></div></article>'
 ).join("") || '<div class="empty-state"><div class="empty-emblem">ET</div><h3>La selección local está lista para crecer.</h3><p>Cuando se incorporen coberturas con fuente y vínculo territorial, vas a encontrarlas acá.</p></div>';
 
 const sectionFronts = sections.map(name => {
@@ -143,6 +143,9 @@ await mkdir("dist/data", { recursive: true });
 await Promise.all([
   copyFile("styles.css", "dist/styles.css"),
   copyFile("app.js", "dist/app.js"),
+  copyFile("story.html", "dist/story.html"),
+  copyFile("story.js", "dist/story.js"),
+  copyFile("story.css", "dist/story.css"),
   writeFile("dist/data/news.json", JSON.stringify(news, null, 2) + "\n", "utf8"),
   copyFile("data/sources.json", "dist/data/sources.json"),
   copyFile(".nojekyll", "dist/.nojekyll")
@@ -185,6 +188,7 @@ const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
   "  <url><loc>" + siteUrl + "</loc><lastmod>" + localToday + "</lastmod></url>",
+  "  <url><loc>" + siteUrl + "story.html</loc><lastmod>" + localToday + "</lastmod></url>",
   "</urlset>"
 ].join("\n") + "\n";
 await Promise.all([
