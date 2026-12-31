@@ -20,17 +20,30 @@ const canonical = value => {
 };
 
 try {
-  const [news, sections, sources] = await Promise.all([
+  const [news, sections, sources, indexHtml] = await Promise.all([
     readJSON("data/news.json"),
     readJSON("data/sections.json"),
-    readJSON("data/sources.json")
+    readJSON("data/sources.json"),
+    readFile("index.html", "utf8")
   ]);
   if (!Array.isArray(news)) throw new Error("data/news.json debe ser un array.");
   if (!Array.isArray(sections) || !sections.length) throw new Error("data/sections.json debe ser un array no vacío.");
   if (!Array.isArray(sources)) throw new Error("data/sources.json debe ser un array.");
 
   const sectionNames = new Set(sections.map(section => section.name));
+  const sectionIds = new Set(sections.map(section => section.id));
   if (sectionNames.size !== sections.length) fail("Hay nombres de sección duplicados.");
+  if (sectionIds.size !== sections.length) fail("Hay identificadores de sección duplicados.");
+  for (const section of sections) {
+    if (!section.id || !/^[a-z0-9-]{2,40}$/.test(section.id) || !section.name || !section.description) {
+      fail("Cada sección requiere ID seguro, nombre y descripción.");
+    }
+  }
+  const filterNames = [...indexHtml.matchAll(/data-filter="([^"]+)"/g)].map(match => match[1]);
+  const expectedFilters = ["Todas", ...sections.map(section => section.name)];
+  if (filterNames.length !== expectedFilters.length || filterNames.some((name, index) => name !== expectedFilters[index])) {
+    fail("Los filtros de index.html no coinciden con data/sections.json.");
+  }
   const sourceByName = new Map();
   for (const source of sources) {
     const aliases = Array.isArray(source.aliases) ? source.aliases : [];
