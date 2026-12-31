@@ -1042,3 +1042,22 @@ body{background:#f1efe9;color:var(--ink);font-size:15px}
 .editorial-standards p b{color:#263b49}
 @media(max-width:760px){.version-mark{font-size:8px;padding:3px 5px}.editorial-standards>div{grid-template-columns:1fr}}
 @media(max-width:480px){.version-mark{letter-spacing:.4px}.top-line-inner{gap:6px}.searchbox button{flex-basis:26px;width:26px;height:26px}}
+
+/* EN TERRITORIO 2.15 · MARCO NORMATIVO */
+.legal-reference{margin-top:14px;background:#fff;border:1px solid #d9d8d1}
+.legal-reference>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 21px;cursor:pointer;list-style:none}
+.legal-reference>summary::-webkit-details-marker{display:none}
+.legal-reference>summary>span:first-child{display:grid;gap:4px}
+.legal-reference>summary small{font-size:8px;font-weight:900;letter-spacing:1.2px;color:#a34b41}
+.legal-reference>summary b{font:700 21px var(--serif);color:#17364b}
+.legal-reference-note{font-size:8px;font-weight:800;letter-spacing:.7px;color:#6b777d;text-align:right}
+.legal-intro{margin:0 20px 16px;padding:13px 15px;background:#f4f2ec;border-left:3px solid #b4483c;font-size:11px;line-height:1.7;color:#56636a}
+.legal-grid{padding:0 20px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.legal-grid article{padding:16px;border:1px solid #e2e0d9;background:#faf9f6}
+.legal-grid article>small{font-size:8px;font-weight:900;letter-spacing:.8px;color:#a34b41}
+.legal-grid h3{font:700 17px/1.25 var(--serif);margin:8px 0;color:#183246}
+.legal-grid p{font-size:10px;line-height:1.65;color:#657078;margin:0 0 12px}
+.legal-grid a{font-size:8px;font-weight:900;letter-spacing:.55px;color:#a34b41;text-decoration:none}
+.legal-grid a:hover{text-decoration:underline;text-underline-offset:3px}
+.legal-update-note{margin:0;padding:12px 20px 17px;font-size:9px;line-height:1.6;color:#727b7e}
+@media(max-width:600px){.legal-reference>summary{align-items:flex-start;flex-direction:column;padding:16px}.legal-reference-note{text-align:left}.legal-grid{grid-template-columns:1fr;padding-inline:12px}.legal-intro{margin-inline:12px}.legal-reference>summary b{font-size:19px}}
