@@ -91,11 +91,11 @@ const deck = sections.map((name, index) => {
 const cards = news.slice(0, 12).map(item =>
   '<article class="news-card">' + (item.imageUrl ? '<div class="news-card-media"><img class="news-card-image" src="' + esc(item.imageUrl) + '" alt="Imagen publicada por ' + esc(item.sourceName) + '" loading="lazy"><small>IMAGEN · ' + esc(item.sourceName) + '</small></div>' : '<div class="news-card-placeholder section-' + esc(item.section.toLowerCase().replace(/[^a-z]+/g, '-')) + '" aria-hidden="true"><span>EN TERRITORIO</span><small>' + esc(item.section) + '</small></div>') + '<div class="news-card-content"><div class="news-card-top"><time datetime="' +
   esc(item.date) + '">' + esc(formatDate(item.date)) + '</time><span class="category">' + esc(item.section) +
-  '</span></div><h3>' + esc(item.title) + '</h3><p class="local-relevance"><b>LUGAR:</b> ' +
+  '</span></div><h3><a class="news-card-title-link" href="./story.html?id=' + encodeURIComponent(item.id) + '">' + esc(item.title) + '</a></h3><p class="local-relevance"><b>LUGAR:</b> ' +
   esc(item.localScope) + '</p><div class="credit-line">Fuente: <b>' + esc(item.sourceName) +
   '</b> · Autoría: ' + esc(item.originalAuthor || "No informada en la publicación") +
   '</div><div class="card-actions"><a class="source-link" href="' + esc(safeUrl(item.sourceUrl)) +
-  '" target="_blank" rel="noopener noreferrer">ABRIR COBERTURA ↗</a></div></div></article>'
+  '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ↗</a></div></div></article>'
 ).join("") || '<div class="empty-state"><div class="empty-emblem">ET</div><h3>La selección local está lista para crecer.</h3><p>Cuando se incorporen coberturas con fuente y vínculo territorial, vas a encontrarlas acá.</p></div>';
 
 const sectionFronts = sections.map(name => {
