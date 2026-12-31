@@ -381,3 +381,9 @@ body{background:#f5f4f0}
 @media(max-width:900px){.lead-story-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:620px){.lead-story-main{grid-template-columns:1fr}.lead-story-visual{min-height:220px;aspect-ratio:16/9}.lead-story-visual .lead-placeholder{padding:24px}.lead-story-visual .lead-placeholder:after{left:24px}.lead-story-visual>b{margin-left:24px}.lead-story-visual>small{margin-left:24px}.news-card{border-top:1px solid var(--line)}.news-card-image,.news-card-placeholder{aspect-ratio:16/9;height:auto;min-height:0}.news-card-content{padding:10px 12px 12px}.news-card h3{font-size:17px}}
 
+
+/* Ajuste de recorte vertical para tarjetas en móvil */
+@media(max-width:620px){
+  .news-card-image,.news-card-placeholder{height:100%;min-height:142px;aspect-ratio:auto;align-self:stretch}
+  .news-card-placeholder{padding:9px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}
+}
