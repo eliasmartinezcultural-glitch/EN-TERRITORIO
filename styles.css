@@ -1276,3 +1276,142 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 /* EN TERRITORIO 2.19 · ESTADO DE RESILIENCIA DEL ARCHIVO */
 .archive-status-warning{grid-column:1/-1;margin:0;padding:12px 15px;border-left:3px solid #b58c57;background:#f2eee5;color:#5b5348;font-size:12px;line-height:1.6}
+
+
+/* =========================================================
+   EN TERRITORIO · V2.20
+   Normalización de capas e imágenes de portada.
+   Cada módulo visual contiene una sola imagen independiente.
+   ========================================================= */
+.lead-story-visual{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  min-width:0;
+  min-height:390px;
+  background:#20384b;
+}
+.lead-story-visual>img{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-width:none;
+  object-fit:cover;
+  object-position:center;
+  transform:none;
+}
+.lead-story-visual:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(180deg,#0b1b2a18 8%,#0b1b2a22 48%,#0b1b2acc 100%);
+}
+.lead-story-visual:after{
+  z-index:1;
+  pointer-events:none;
+}
+.lead-story-visual>span,
+.lead-story-visual>b,
+.lead-story-visual>small,
+.lead-story-visual .image-credit{
+  position:relative;
+  z-index:2;
+}
+.lead-story-visual .image-credit{
+  position:absolute;
+  left:14px;
+  right:auto;
+  top:14px;
+  bottom:auto;
+  max-width:calc(100% - 28px);
+}
+.lead-story-visual .lead-placeholder{
+  display:flex;
+  min-height:100%;
+  flex-direction:column;
+  justify-content:space-between;
+  position:relative;
+  z-index:2;
+}
+.section-front-lead{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);
+  align-items:start;
+  gap:16px;
+  min-width:0;
+}
+.section-front-lead>img,
+.section-front-lead>.section-front-placeholder{
+  position:relative;
+  inset:auto;
+  display:block;
+  width:100%;
+  height:auto;
+  min-width:0;
+  min-height:0;
+  max-width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  transform:none;
+  align-self:start;
+}
+.section-front-lead>div{
+  position:relative;
+  min-width:0;
+  width:100%;
+  height:auto;
+}
+.news-card-media{
+  position:relative;
+  display:block;
+  width:100%;
+  height:auto;
+  min-width:0;
+  min-height:0;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  isolation:isolate;
+}
+.news-card-media>img,
+.news-card-media>.news-card-placeholder{
+  position:absolute;
+  inset:0;
+  display:flex;
+  width:100%;
+  height:100%;
+  min-width:0;
+  min-height:0;
+  max-width:none;
+  aspect-ratio:auto;
+  object-fit:cover;
+  transform:none;
+}
+.news-card-media>img{
+  display:block;
+}
+.news-card-media>small{
+  z-index:2;
+}
+@media(max-width:700px){
+  .lead-story-visual{min-height:230px}
+  .section-front-lead{
+    grid-template-columns:minmax(0,1fr);
+    gap:11px;
+  }
+  .section-front-lead>img,
+  .section-front-lead>.section-front-placeholder{
+    width:100%;
+    aspect-ratio:16/9;
+  }
+  .news-card-media{aspect-ratio:16/9;min-height:0}
+}
+@media(min-width:701px) and (max-width:900px){
+  .lead-story-visual{min-height:300px}
+  .section-front-lead{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px}
+}
