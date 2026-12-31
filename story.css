@@ -146,3 +146,19 @@
 .story-related-grid article{background:#fff;border:1px solid #deddd6}
 .story-end{border-top:4px solid #a53e35}
 @media(max-width:680px){.story-article{border-top-width:4px}.story-header h1{text-wrap:pretty}}
+
+
+/* EN TERRITORIO 2.17 · LECTURA EDITORIAL */
+.story-page{background:#f0eee8}
+.story-masthead{min-height:112px}
+.story-shell{padding-top:24px;padding-bottom:52px}
+.story-article{max-width:900px;margin-inline:auto;background:#fff;border:1px solid #deddd6;box-shadow:0 14px 38px #102b3e0c}
+.story-header{padding:clamp(24px,5vw,58px) clamp(20px,6vw,68px) 28px}
+.story-header h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.8px}
+.story-deck{font-size:clamp(15px,1.7vw,18px);line-height:1.65;color:#53636d}
+.story-body{font-size:16px;line-height:1.9}
+.story-source-button{display:inline-flex;align-items:center;gap:8px;padding:13px 17px;letter-spacing:.5px}
+.story-related{padding:26px clamp(20px,6vw,68px)}
+.story-related-grid{gap:12px}
+.story-related-grid article{padding:15px;background:#f8f7f3}
+@media(max-width:600px){.story-shell{padding-top:12px}.story-article{border-inline:0}.story-header{padding:25px 17px 20px}.story-header h1{font-size:31px}.story-body{font-size:15px;line-height:1.8}.story-related{padding:20px 17px}}
