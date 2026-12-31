@@ -5,11 +5,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
-  group: news-monitor
+  group: pages
   cancel-in-progress: false
 jobs:
   collect:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -37,9 +42,11 @@ jobs:
       - name: Validar nuevamente los registros detectados
         run: node scripts/validate-news.mjs
       - name: Guardar edición automática
+        id: save
         run: |
           if git diff --quiet -- data/news.json; then
-            echo "Sin novedades. Se conserva la edición anterior."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Sin novedades. Se conserva la edición anterior y no se redepliega."
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -47,4 +54,21 @@ jobs:
           git add data/news.json
           git commit -m "Actualizar edición automática de EN TERRITORIO"
           git push
-      # El commit de data/news.json dispara pages.yml, que valida y publica una sola vez.
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Pre-renderizar la edición para buscadores y carga inicial
+        if: steps.save.outputs.changed == 'true'
+        run: node scripts/prerender.mjs
+      - name: Configurar GitHub Pages
+        if: steps.save.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+      - name: Preparar sitio
+        if: steps.save.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+      - name: Publicar diario actualizado
+        if: steps.save.outputs.changed == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
