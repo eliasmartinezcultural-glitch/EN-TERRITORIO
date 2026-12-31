@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s);
 const addProgress=()=>{const bar=document.createElement("div");bar.className="reading-progress";bar.setAttribute("aria-hidden","true");document.body.prepend(bar);const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform="scaleX("+(max>0?Math.min(1,Math.max(0,scrollY/max)):0)+")"};addEventListener("scroll",update,{passive:true});addEventListener("resize",update);update()};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safe=v=>{try{const u=new URL(v);return u.protocol==="https:"?u.href:""}catch{return""}};
+const safe=v=>{try{const u=new URL(v);return u.protocol==="https:"&&!u.username&&!u.password?u.href:""}catch{return""}};
 const date=v=>/^\d{4}-\d{2}-\d{2}$/.test(v||"")?new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(new Date(v+"T12:00:00")):"Fecha no informada";
 async function share(x){const data={title:x.title,text:"EN TERRITORIO · "+x.sourceName,url:location.href};try{if(navigator.share)await navigator.share(data);else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(location.href);const b=$("#copyStoryLink");if(b){b.textContent="ENLACE COPIADO ✓";setTimeout(()=>{if(b.isConnected)b.textContent="COPIAR ENLACE"},1800)}}else window.prompt("Copiá el enlace:",location.href)}catch(e){if(e.name!=="AbortError")window.prompt("Copiá el enlace:",location.href)}}
 async function init(){const box=$("#storyContent"),id=new URLSearchParams(location.search).get("id");try{
