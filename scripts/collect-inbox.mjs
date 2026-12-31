@@ -21,9 +21,10 @@ function localMatch(title){
 function classify(title){const text=normalize(title);for(const section of ["Policiales","Política","Deportes","Cultura","Economía","Servicios","Sociedad","Región"])if((keywords.sections[section]||[]).some(word=>text.includes(normalize(word))))return section;return"Actualidad";}
 function sourceMatch(name){const target=normalize(name);return sources.find(source=>source.verified===true&&source.status==="active"&&[source.name,...(source.aliases||[])].some(alias=>normalize(alias)===target))||null;}
 const hostOf=value=>{try{return new URL(value).hostname.toLowerCase().replace(/^www\./,"");}catch{return"";}};
-function publisherUrl(value,expectedHost){try{const u=new URL(value),host=u.hostname.toLowerCase().replace(/^www\./,"");if(u.protocol!=="https:"||u.username||u.password||host==="news.google.com"||host.endsWith(".google.com"))return"";if(expectedHost&&host!==expectedHost&&!host.endsWith("."+expectedHost))return"";if(u.pathname==="/"||u.pathname.length<5)return"";u.hash="";for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.href;}catch{return"";}}
+function publisherUrl(value,expectedHost){try{const u=new URL(value),host=u.hostname.toLowerCase().replace(/^www\./,"");if(u.protocol!=="https:"||u.username||u.password||host==="news.google.com"||host.endsWith(".google.com"))return"";if(!expectedHost||(host!==expectedHost&&!host.endsWith("."+expectedHost)))return"";if(u.pathname==="/"||u.pathname.length<5)return"";u.hash="";for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.href;}catch{return"";}}
 function dateOnly(raw){const d=new Date(raw);if(Number.isNaN(d.getTime()))return"";const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(d);const get=type=>parts.find(p=>p.type===type)?.value||"";const iso=get("year")+"-"+get("month")+"-"+get("day");const age=Date.now()-d.getTime();if(age< -86400000||age>(config.retentionDays||120)*86400000)return"";return iso;}
-const existingUrls=new Set(news.map(item=>{try{const u=new URL(item.sourceUrl);u.hash="";return u.href;}catch{return"";}}));
+const canonicalUrl=value=>{try{const u=new URL(value);u.hash="";for(const key of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid)/i.test(key))u.searchParams.delete(key);return u.href;}catch{return"";}};
+const existingUrls=new Set(news.map(item=>canonicalUrl(item.sourceUrl)).filter(Boolean));
 const existingIds=new Set(news.map(item=>item.id)),existingTitleKeys=new Set(news.map(item=>normalize(item.title)+"|"+normalize(item.sourceName)));
 let scanned=0,rejected=0,queryFailures=0,candidatesFound=0,resolutionFailed=0,duplicateSkipped=0,published=0,rateLimited=0;
 const rejectedReasons={title:0,url:0,date:0,local:0,source:0,sensitive:0},candidates=[];
@@ -49,10 +50,10 @@ for(const item of batch){
  let sourceUrl="";
  if(hostOf(item.rawUrl)==="news.google.com"){const result=byInput.get(item.rawUrl);if(result?.error){resolutionFailed++;if(result.error.code==="RATE_LIMITED")rateLimited++;if(resolutionFailed<=3)console.warn("[monitor] No se resolvió enlace original: "+item.source.name+" · "+(result.error.code||result.error.message));continue;}sourceUrl=publisherUrl(result?.url||"",item.sourceHost);}
  else sourceUrl=publisherUrl(item.rawUrl,item.sourceHost);
- if(!sourceUrl){resolutionFailed++;continue;}if(existingUrls.has(sourceUrl)){duplicateSkipped++;continue;}
+ if(!sourceUrl){resolutionFailed++;continue;}if(existingUrls.has(canonicalUrl(sourceUrl))){duplicateSkipped++;continue;}
  const id="auto-"+createHash("sha256").update(sourceUrl).digest("hex").slice(0,18);if(existingIds.has(id)){duplicateSkipped++;continue;}
  news.push({id,status:"published",title:item.title,originalTitle:item.title,section:classify(item.title),date:item.date,sourceName:item.source.name,sourceUrl,originalAuthor:"No informado en la publicación consultada",localScope:item.local.scope,tags:["automático","coincidencia local"]});
- existingUrls.add(sourceUrl);existingIds.add(id);existingTitleKeys.add(item.titleKey);published++;
+ existingUrls.add(canonicalUrl(sourceUrl));existingIds.add(id);existingTitleKeys.add(item.titleKey);published++;
 }
 news.sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));await fs.writeFile(newsPath,JSON.stringify(news,null,2)+"\n");
 console.log("[EN TERRITORIO] Consultas: "+config.queries.length+". Revisados: "+scanned+". Candidatos: "+candidatesFound+". Publicados: "+published+". Enlace original no resuelto: "+resolutionFailed+". Rate limit: "+rateLimited+". Duplicados: "+duplicateSkipped+". Consultas fallidas: "+queryFailures+". Descartados: "+rejected+". Motivos: "+JSON.stringify(rejectedReasons)+". Total: "+news.length+".");
