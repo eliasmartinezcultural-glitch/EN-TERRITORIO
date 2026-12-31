@@ -79,3 +79,51 @@
 .story-related-grid h3 a{text-decoration:none}
 .story-related-grid h3 a:hover{color:#a83c32}
 @media(max-width:680px){.story-related{padding:24px 19px 30px}.story-related h2{font-size:23px}.story-related-grid{grid-template-columns:1fr}.story-related-grid article{padding:14px}.story-share-actions button{flex:1}}
+
+/* EN TERRITORIO · SISTEMA VISUAL DE FICHAS */
+.story-page{background:#f1efe9}
+.story-masthead{height:122px}
+.story-masthead .brand-name{font-size:53px}
+.story-nav .nav-inner{min-height:48px}
+.story-shell{max-width:1280px;padding-top:30px;padding-bottom:70px}
+.story-breadcrumb{font-size:10px;letter-spacing:.5px}
+.story-article{max-width:1080px;border-top:4px solid #10283a;box-shadow:0 12px 35px #10283a0c}
+.story-header{max-width:900px;padding:clamp(35px,5.5vw,76px) clamp(24px,7vw,90px) 38px}
+.story-kicker{font-size:9px;letter-spacing:1.2px}
+.story-header h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;letter-spacing:-1.8px;max-width:18ch}
+.story-deck{font-size:clamp(18px,2.1vw,24px);line-height:1.55}
+.story-byline{font-size:9px;letter-spacing:.8px}
+.story-hero img{width:100%;aspect-ratio:16/9;max-height:680px;object-fit:cover}
+.story-body{max-width:790px;padding:48px 34px 30px}
+.story-lead{font-size:22px;line-height:1.6}
+.story-editorial-note{padding:30px;background:#f4f2ec;border-left:4px solid #a83e35}
+.story-editorial-note p{font-size:14px;line-height:1.8}
+.story-facts h2{font-size:27px}
+.story-facts dl>div{font-size:13px;padding:15px 0}
+.story-end{background:#10283a;padding:42px clamp(24px,7vw,90px) 34px}
+.story-end h2{font-size:34px}
+.story-credits{font-size:10px;line-height:1.6}
+@media(max-width:760px){
+ .story-masthead{height:94px}
+ .story-masthead .brand-name{font-size:42px}
+ .story-shell{width:calc(100% - 30px);padding-top:16px}
+ .story-header{padding:30px 23px 25px}
+ .story-header h1{font-size:clamp(34px,8vw,44px)}
+ .story-body{padding:30px 23px}
+ .story-lead{font-size:19px}
+ .story-editorial-note{padding:20px}
+ .story-end{padding:30px 23px}
+ .story-end h2{font-size:28px}
+}
+@media(max-width:480px){
+ .story-masthead{height:82px}
+ .story-masthead .brand-name{font-size:36px}
+ .story-shell{width:calc(100% - 20px)}
+ .story-header{padding:25px 18px 21px}
+ .story-header h1{font-size:34px}
+ .story-deck{font-size:17px}
+ .story-body{padding:25px 18px}
+ .story-lead{font-size:18px}
+ .story-facts dl>div{grid-template-columns:105px minmax(0,1fr);gap:9px;font-size:11px}
+ .story-end{padding:27px 18px}
+}
