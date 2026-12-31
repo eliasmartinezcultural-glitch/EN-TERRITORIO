@@ -98,6 +98,18 @@ const cards = news.slice(0, 12).map(item =>
   '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ↗</a></div></div></article>'
 ).join("") || '<div class="empty-state"><div class="empty-emblem">ET</div><h3>La selección local está lista para crecer.</h3><p>Cuando se incorporen coberturas con fuente y vínculo territorial, vas a encontrarlas acá.</p></div>';
 
+const sectionFronts = sections.map(name => {
+  const items = news.filter(item => item.section === name).sort((a, b) => b.date.localeCompare(a.date));
+  if (!items.length) return "";
+  const lead = items[0];
+  const related = items.slice(1, 3);
+  const visual = lead.imageUrl
+    ? '<img src="' + esc(lead.imageUrl) + '" alt="Imagen publicada por ' + esc(lead.sourceName) + '" loading="lazy">'
+    : '<div class="section-front-placeholder"><span>EN TERRITORIO</span><b>' + esc(name.toLocaleUpperCase("es-AR")) + '</b></div>';
+  return '<article class="section-front-card"><header><div><span class="eyebrow">SECCIÓN</span><h3>' + esc(name) + '</h3><p>' + esc(descriptions[name]) + '</p></div><button type="button" data-front-section="' + esc(name) + '">VER TODAS ↗</button></header><div class="section-front-lead">' + visual + '<div><time datetime="' + esc(lead.date) + '">' + esc(formatDate(lead.date)) + '</time><h4>' + esc(lead.title) + '</h4><small>Fuente: ' + esc(lead.sourceName) + '</small><a href="' + esc(safeUrl(lead.sourceUrl)) + '" target="_blank" rel="noopener noreferrer">LEER EN ORIGEN ↗</a></div></div>' +
+    (related.length ? '<div class="section-front-related">' + related.map(item => '<a href="' + esc(safeUrl(item.sourceUrl)) + '" target="_blank" rel="noopener noreferrer"><span>' + esc(formatDate(item.date)) + ' · ' + esc(item.sourceName) + '</span><b>' + esc(item.title) + '</b></a>').join("") + '</div>' : '') + '</article>';
+}).filter(Boolean).join("") || '<div class="section-front-empty">Las secciones se completarán a medida que se incorporen coberturas con vínculo territorial.</div>';
+
 const sourceCards = sources.map(source =>
   '<article class="source-card"><small>' + esc(String(source.type).toLocaleUpperCase("es-AR")) +
   '</small><h3>' + esc(source.name) + '</h3><p>' + esc(source.description || source.coverage || "") +
@@ -111,6 +123,7 @@ const replacements = {
   "<!--ET_PRERENDER_LATEST-->": ticker,
   "<!--ET_PRERENDER_LEAD-->": lead,
   "<!--ET_PRERENDER_DECK-->": deck,
+  "<!--ET_PRERENDER_SECTION_FRONTS-->": sectionFronts,
   "<!--ET_PRERENDER_NEWS-->": cards,
   "<!--ET_PRERENDER_SOURCES-->": sourceCards,
   "<!--ET_PRERENDER_TOTAL_NEWS-->": String(news.length),
@@ -135,7 +148,7 @@ await Promise.all([
   copyFile(".nojekyll", "dist/.nojekyll")
 ]);
 await writeFile("dist/index.html", output, "utf8");
-console.log("[EN TERRITORIO] Build público: " + news.length + " coberturas, " + sources.length + " fuentes, portada HTML y feed RSS en dist/.");
+console.log("[EN TERRITORIO] Build público: " + news.length + " coberturas, " + sources.length + " fuentes, " + news.filter(item => item.imageUrl).length + " imágenes y portadas por sección en dist/.");
 
 
 const xmlEsc = value => String(value ?? "").replace(/[&<>"]/g, char => ({
