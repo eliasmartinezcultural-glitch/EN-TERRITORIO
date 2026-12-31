@@ -64,8 +64,8 @@ try {
       if (!image || image.protocol !== "https:") {
         fail(where + ": imageUrl debe usar HTTPS.");
       }
-      if (!item.imageCredit || !["propia", "autorizada", "dominio-publico", "licencia-compatible"].includes(item.imageRights)) {
-        fail(where + ": una imagen requiere crédito e identificación de derechos.");
+      if (!item.imageCredit || !item.imageAlt || item.imageAlt.length > 180 || !["propia", "autorizada", "dominio-publico", "licencia-compatible"].includes(item.imageRights)) {
+        fail(where + ": una imagen requiere texto alternativo, crédito e identificación de derechos.");
       }
       if (item.imageRights === "autorizada" && !item.imageRightsEvidence) {
         fail(where + ": una imagen autorizada requiere referencia de autorización.");
