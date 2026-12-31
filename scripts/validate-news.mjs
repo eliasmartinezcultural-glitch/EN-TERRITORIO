@@ -49,6 +49,7 @@ try {
     for (const field of ["id", "status", "title", "section", "date", "sourceName", "sourceUrl", "localScope"]) {
       if (!item[field]) fail(where + ": falta el campo obligatorio " + field + ".");
     }
+    if (item.id && !/^[a-z0-9][a-z0-9-]{2,79}$/.test(item.id)) fail(where + ": ID debe usar solo letras minúsculas, números y guiones (3 a 80 caracteres).");
     if (item.id && newsIds.has(item.id)) fail(where + ": ID duplicado " + item.id + ".");
     if (item.id) newsIds.add(item.id);
     if (item.status && !allowedStatuses.has(item.status)) fail(where + ": estado no permitido.");
