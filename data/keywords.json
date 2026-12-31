@@ -54,16 +54,8 @@
       "scope": "Cervecería HAW · San Patricio del Chañar"
     },
     {
-      "phrase": "Plaza de las Infancias",
-      "scope": "Plaza de las Infancias · San Patricio del Chañar"
-    },
-    {
       "phrase": "Chacra Municipal Valles del Chañar",
       "scope": "Chacra Municipal Valles del Chañar"
-    },
-    {
-      "phrase": "Dique Compensador",
-      "scope": "Dique Compensador · San Patricio del Chañar"
     },
     {
       "phrase": "Centro Cultural Erika Barión de Werro",
@@ -74,24 +66,8 @@
       "scope": "Estadio Municipal Juan Bautista Jara"
     },
     {
-      "phrase": "Parroquia María Auxiliadora",
-      "scope": "Parroquia María Auxiliadora · San Patricio del Chañar"
-    },
-    {
       "phrase": "Puesto Chañar",
       "scope": "Puesto Chañar · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Mirador La Virgen",
-      "scope": "Mirador La Virgen · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Establecimiento San Juan",
-      "scope": "Establecimiento San Juan · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Establecimiento Lara",
-      "scope": "Establecimiento Lara · San Patricio del Chañar"
     },
     {
       "phrase": "Fiesta Provincial del Pelón",
@@ -120,22 +96,6 @@
     {
       "phrase": "Bodega Patritri",
       "scope": "Bodega Patritri · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Escuela Primaria N° 364",
-      "scope": "Escuela Primaria N° 364 · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Escuela 364",
-      "scope": "Escuela N° 364 · San Patricio del Chañar"
-    },
-    {
-      "phrase": "CPEM 31",
-      "scope": "CPEM 31 · San Patricio del Chañar"
-    },
-    {
-      "phrase": "EPET 26",
-      "scope": "EPET 26 · San Patricio del Chañar"
     },
     {
       "phrase": "Centro de Formación Profesional Agropecuaria N° 2",
@@ -170,14 +130,6 @@
       "scope": "Cementerio de San Patricio del Chañar"
     },
     {
-      "phrase": "Centro de Educación Física N° 10",
-      "scope": "CEF N° 10 · San Patricio del Chañar"
-    },
-    {
-      "phrase": "CEF 10",
-      "scope": "CEF N° 10 · San Patricio del Chañar"
-    },
-    {
       "phrase": "EPET N° 26",
       "scope": "EPET 26 · San Patricio del Chañar"
     },
@@ -187,10 +139,6 @@
     },
     {
       "phrase": "Cuartel Central 31",
-      "scope": "Bomberos Voluntarios · Central 31"
-    },
-    {
-      "phrase": "Central 31",
       "scope": "Bomberos Voluntarios · Central 31"
     },
     {
@@ -206,20 +154,8 @@
       "scope": "Parque Industrial Sustentable · San Patricio del Chañar"
     },
     {
-      "phrase": "Picada 16",
-      "scope": "Picada 16 · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Casa de Turismo",
-      "scope": "Casa de Turismo · San Patricio del Chañar"
-    },
-    {
       "phrase": "Galpón Municipal Lisandro Núñez",
       "scope": "Galpón Municipal Lisandro Núñez · San Patricio del Chañar"
-    },
-    {
-      "phrase": "Calle Arroyo Covunco",
-      "scope": "Calle Arroyo Covunco · San Patricio del Chañar"
     }
   ],
   "contextualTerms": [
@@ -278,9 +214,20 @@
     "Plaza de las Infancias",
     "Estadio Municipal",
     "Dique Compensador",
-    "Mirador La Virgen"
+    "Mirador La Virgen",
+    "Parroquia María Auxiliadora",
+    "Establecimiento San Juan",
+    "Establecimiento Lara",
+    "Escuela Primaria N° 364",
+    "Escuela 364",
+    "CPEM 31",
+    "EPET 26",
+    "Centro de Educación Física N° 10",
+    "CEF 10",
+    "Central 31",
+    "Calle Arroyo Covunco"
   ],
-  "rule": "Los términos contextuales no habilitan por sí solos la publicación automática. Deben aparecer junto a una frase directa o entidad local identificada en el título. 'Chañar' aislado, 'Vaca Muerta', 'Neuquén' y 'Añelo' no son identificadores suficientes.",
+  "rule": "Los términos contextuales no habilitan por sí solos la publicación automática. Deben aparecer junto a una frase directa o entidad local identificada en el título. 'Chañar' aislado, 'Vaca Muerta', 'Neuquén' y 'Añelo' no son identificadores suficientes. Las entidades genéricas (escuelas numeradas, parroquias, plazas, picadas y nombres de calles compartidos con otras localidades) no habilitan por sí solas la publicación: requieren una segunda referencia local inequívoca.",
   "sections": {
     "Policiales": [
       "policía",
