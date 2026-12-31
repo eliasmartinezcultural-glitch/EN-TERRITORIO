@@ -16,7 +16,7 @@ Campos requeridos para una ficha publicada:
 - `localRelevance`: opcional. Explicación concreta del vínculo local, redactada por una persona y respaldada por la fuente.
 - `summary`: opcional. Bajada breve redactada por una persona, sin copiar el texto original. Si no existe, la ficha debe indicar que se consulte la fuente.
 - `imageUrl`: opcional; solo imágenes propias, autorizadas, de dominio público o con licencia compatible.
-- `imageCredit` e `imageRights`: obligatorios cuando existe `imageUrl`. Para imágenes autorizadas también se exige `imageRightsEvidence`.
+- `imageAlt`, `imageCredit` e `imageRights`: obligatorios cuando existe `imageUrl`; el texto alternativo debe describir la imagen sin inventar contexto. Para imágenes autorizadas también se exige `imageRightsEvidence`.
 - `tags`: etiquetas opcionales.
 
 El sitio solo muestra registros publicados que tengan fuente, enlace y vínculo local explícito.
