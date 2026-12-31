@@ -48,9 +48,9 @@ const ticker = news.slice(0, 5).map(item =>
 ).join('<i aria-hidden="true">•</i>') || "Todavía no hay coberturas incorporadas.";
 
 const lead = latest
-  ? '<div class="lead-story-main"><div class="lead-story-visual">' + (latest.imageUrl ? '<img src="' + esc(latest.imageUrl) + '" alt="' + esc(latest.imageAlt || ("Imagen de " + latest.imageCredit)) + '" loading="eager"><span class="image-credit">IMAGEN · ' + esc(latest.imageCredit||latest.sourceName) + '</span>' : '<span class="lead-placeholder"><b>EN TERRITORIO</b><small>ESPACIO FOTOGRÁFICO · 16:9</small></span>') + '<b>' +
-    esc(latest.section.toLocaleUpperCase("es-AR")) + '</b><small>' + esc(formatDate(latest.date)) +
-    '</small></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA INCORPORACIÓN</span><h2><a href="' + storyPath(latest.id) + '">' +
+  ? '<div class="lead-story-main"><div class="lead-story-visual">' +
+    (latest.imageUrl ? '<div class="lead-story-photo"><img src="' + esc(latest.imageUrl) + '" alt="' + esc(latest.imageAlt || ("Imagen de " + latest.imageCredit)) + '" loading="eager"></div>' : '<div class="lead-story-photo lead-story-photo-placeholder" aria-hidden="true"></div>') +
+    '<div class="lead-story-meta"><span class="lead-story-section">' + esc(latest.section.toLocaleUpperCase("es-AR")) + '</span><small>' + esc(formatDate(latest.date)) + '</small><span class="image-credit">' + (latest.imageUrl ? 'IMAGEN · ' + esc(latest.imageCredit||latest.sourceName) : 'ESPACIO FOTOGRÁFICO · 16:9') + '</span></div></div><div class="lead-story-copy"><span class="eyebrow">ÚLTIMA INCORPORACIÓN</span><h2><a href="' + storyPath(latest.id) + '">'
     esc(latest.title) + '</a></h2><p>Publicación original de <b>' + esc(latest.sourceName) +
     '</b>. EN TERRITORIO reúne la referencia y conserva el enlace al medio de origen.</p><a class="lead-source-link" href="' + esc(safeUrl(latest.sourceUrl)) +
     '" target="_blank" rel="noopener noreferrer">LEER EN EL MEDIO ORIGINAL ↗</a></div></div>'
@@ -80,8 +80,8 @@ const sectionFronts = sections.map(name => {
   const lead = items[0];
   const related = items.slice(1, 3);
   const visual = lead.imageUrl
-    ? '<img src="' + esc(lead.imageUrl) + '" alt="' + esc(lead.imageAlt || ("Imagen de " + lead.imageCredit)) + '" loading="lazy">'
-    : '<div class="section-front-placeholder"><span>EN TERRITORIO</span><b>' + esc(name.toLocaleUpperCase("es-AR")) + '</b></div>';
+    ? '<div class="section-front-photo"><img src="' + esc(lead.imageUrl) + '" alt="' + esc(lead.imageAlt || ("Imagen de " + lead.imageCredit)) + '" loading="lazy"></div>'
+    : '<div class="section-front-photo section-front-placeholder" aria-hidden="true"><span>EN TERRITORIO</span><b>' + esc(name.toLocaleUpperCase("es-AR")) + '</b></div>';
   return '<article class="section-front-card"><header><div><span class="eyebrow">SECCIÓN</span><h3>' + esc(name) + '</h3><p>' + esc(descriptions[name]) + '</p></div><button type="button" data-front-section="' + esc(name) + '">VER TODAS ↗</button></header><div class="section-front-lead">' + visual + '<div><time datetime="' + esc(lead.date) + '">' + esc(formatDate(lead.date)) + '</time><h4><a href="' + storyPath(lead.id) + '">' + esc(lead.title) + '</a></h4><small>Fuente: ' + esc(lead.sourceName) + '</small><a href="' + esc(safeUrl(lead.sourceUrl)) + '" target="_blank" rel="noopener noreferrer">LEER EN ORIGEN ↗</a></div></div>' +
     (related.length ? '<div class="section-front-related">' + related.map(item => '<a href="' + esc(storyPath(item.id)) + '" ><span>' + esc(formatDate(item.date)) + ' · ' + esc(item.sourceName) + '</span><b>' + esc(item.title) + '</b></a>').join("") + '</div>' : '') + '</article>';
 }).filter(Boolean).join("") || '<div class="section-front-empty">Las secciones se completarán a medida que se incorporen coberturas con vínculo territorial.</div>';
