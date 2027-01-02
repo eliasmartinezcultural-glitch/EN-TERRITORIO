@@ -77,3 +77,12 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 - Se amplió el banco de información territorial con activos locales, educación, turismo, producción y metodología de cobertura.
 - Se crearon `data/editorial-dossiers.json` con 15 carpetas de investigación y `data/coverage-plan.json` con banco de temas, calendario estacional y estándares de publicación.
 - No se agregaron notas públicas: las carpetas son material interno de planificación, no noticias confirmadas.
+
+
+## Versión 1.8 · 2 de enero de 2027
+- La portada deja de utilizar una presentación genérica y jerarquiza automáticamente la publicación destacada o, en su ausencia, la noticia más reciente.
+- Se incorporan fotografía principal, bajada, autoría, fecha, tarjetas editoriales y enlaces de lectura en portada.
+- Las páginas de noticia admiten una galería de imágenes y videos de YouTube mediante el arreglo `media`; cada recurso requiere URL HTTPS, texto alternativo, epígrafe y crédito.
+- Las publicaciones actuales incluyen `media: []` porque todavía no hay fotografías locales autorizadas incorporadas al repositorio.
+- No se reutilizan fotografías de terceros sin autorización ni imágenes de archivo como si documentaran el hecho actual. Las imágenes de archivo deben llevar fecha y aclaración visible.
+- Los recursos gráficos de reemplazo se identifican expresamente como diseño editorial y no como fotografías documentales.
