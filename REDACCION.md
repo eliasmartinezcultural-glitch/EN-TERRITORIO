@@ -96,3 +96,7 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 - Se amplía la biblioteca multimedia y el catálogo de fuentes regionales.
 - La portada incorpora un bloque independiente para noticias regionales y etiquetas de alcance.
 - No se presentan como hechos locales datos provinciales o regionales que no estén desagregados para San Patricio del Chañar.
+
+
+## Versión 1.10 · ajuste de publicación visual
+Se actualiza el identificador de caché del sitio tras los últimos cambios de portada, créditos de imagen y filtros de noticias con fotografía.
