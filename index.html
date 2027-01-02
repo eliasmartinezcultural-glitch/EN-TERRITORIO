@@ -6,12 +6,12 @@
   <meta name="theme-color" content="#172b3a">
   <meta name="description" content="EN TERRITORIO: noticias, historias e información de San Patricio del Chañar y la región.">
   <title>EN TERRITORIO | San Patricio del Chañar</title>
-  <link rel="stylesheet" href="styles.css?v=1.1">
-  <script defer src="app.js?v=1.1"></script>
+  <link rel="stylesheet" href="styles.css?v=1.2">
+  <script defer src="app.js?v=1.2"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <div class="topline"><div class="wrap topline-inner"><span>San Patricio del Chañar · Neuquén</span><div class="topline-meta"><span id="today"></span><span class="version-mark" aria-label="Versión estructural 1.1">VERSIÓN 1.1</span></div></div></div>
+  <div class="topline"><div class="wrap topline-inner"><span>San Patricio del Chañar · Neuquén</span><div class="topline-meta"><span id="today"></span><span class="version-mark" aria-label="Versión estructural 1.2">VERSIÓN 1.2</span></div></div></div>
   <header class="site-header">
     <div class="wrap masthead">
       <a class="brand" href="./" aria-label="EN TERRITORIO, inicio">
@@ -20,7 +20,7 @@
       <div class="masthead-note">La actualidad, las historias<br>y las voces de nuestro lugar.</div>
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menú <span>☰</span></button>
     </div>
-    <nav class="main-nav" id="mainNav" aria-label="Secciones principales"><div class="wrap nav-inner" id="navLinks"></div></nav>
+    <nav class="main-nav" id="mainNav" aria-label="Secciones principales"><div class="wrap nav-inner" id="navLinks"></div></nav><div class="wrap search-shortcut"><a href="buscar.html">Buscar en el diario <span aria-hidden="true">⌕</span></a></div>
   </header>
   <main id="contenido">
     <section class="intro wrap">
@@ -51,10 +51,10 @@
     </section>
     <section class="section-block wrap latest">
       <div class="section-head"><div><p class="eyebrow">ACTUALIZACIÓN EDITORIAL</p><h2>Últimas publicaciones</h2></div><span class="section-note">Noticias verificadas y contextualizadas</span></div>
-      <div class="empty-state"><div class="empty-symbol">ET.</div><h3>Estamos preparando la primera edición.</h3><p>Este espacio se actualizará con noticias y contenidos locales a medida que sean verificados y publicados por la redacción.</p></div>
+      <div id="latestGrid" class="article-grid" aria-live="polite"><p class="loading-state">Consultando publicaciones…</p></div>
     </section>
     <section class="service-strip"><div class="wrap service-inner"><div><p class="eyebrow">INFORMACIÓN QUE SIRVE</p><h2>También queremos ayudarte en lo cotidiano.</h2></div><div class="service-links"><a href="#secciones">Servicios y comunidad <span>↗</span></a><a href="#secciones">Agenda local <span>↗</span></a><a href="#secciones">Guías e información útil <span>↗</span></a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-main"><a class="brand brand-footer" href="./"><span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span></a><p>Un diario digital con mirada local.<br>San Patricio del Chañar · Neuquén.</p><div class="footer-links"><a href="#contenido">Portada</a><a href="#secciones">Secciones</a><a href="mailto:redaccion@enterritorio.com.ar">Contacto editorial</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>Información local · Mirada plural</span></div></footer>
+  <footer class="site-footer"><div class="wrap footer-main"><a class="brand brand-footer" href="./"><span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span></a><p>Un diario digital con mirada local.<br>San Patricio del Chañar · Neuquén.</p><div class="footer-links"><a href="#contenido">Portada</a><a href="#secciones">Secciones</a><a href="buscar.html">Buscar</a><a href="mailto:redaccion@enterritorio.com.ar">Contacto editorial</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>Información local · Mirada plural</span></div></footer>
 </body>
 </html>
