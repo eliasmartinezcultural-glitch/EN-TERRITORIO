@@ -1,60 +1,28 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172b3a">
   <meta name="description" content="EN TERRITORIO: noticias, historias e información de San Patricio del Chañar y la región.">
   <title>EN TERRITORIO | San Patricio del Chañar</title>
-  <link rel="stylesheet" href="styles.css?v=1.7">
-  <script defer src="app.js?v=1.7"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=1.8"><script defer src="app.js?v=1.8"></script>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <div class="topline"><div class="wrap topline-inner"><span>San Patricio del Chañar · Neuquén</span><div class="topline-meta"><span id="today"></span><span class="version-mark" aria-label="Versión 1.7">VERSIÓN 1.7</span></div></div></div>
-  <header class="site-header">
-    <div class="wrap masthead">
-      <a class="brand" href="./" aria-label="EN TERRITORIO, inicio">
-        <span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span>
-      </a>
-      <div class="masthead-note">La actualidad, las historias<br>y las voces de nuestro lugar.</div>
-      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menú <span>☰</span></button>
-    </div>
-    <nav class="main-nav" id="mainNav" aria-label="Secciones principales"><div class="wrap nav-inner" id="navLinks"></div></nav><div class="wrap search-shortcut"><a href="buscar.html">Buscar en el diario <span aria-hidden="true">⌕</span></a></div>
-  </header>
-  <main id="contenido">
-    <section class="intro wrap">
-      <div><p class="eyebrow">UN DIARIO · MUCHAS MIRADAS</p><h1>San Patricio del Chañar,<br><em>en todas sus dimensiones.</em></h1></div>
-      <p class="intro-copy">Un espacio para conocer lo que pasa, descubrir lo que somos y entender lo que transforma nuestra comunidad.</p>
-    </section>
-    <section class="edition wrap" aria-label="Edición actual">
-      <div class="edition-label"><span class="live-dot"></span> EDICIÓN LOCAL</div><span>Información, contexto y comunidad</span><span class="edition-date" id="editionDate"></span>
-    </section>
-    <section class="lead-layout wrap" aria-label="Portada">
-      <article class="lead-main">
-        <div class="photo-placeholder lead-photo"><span class="photo-icon">▧</span><span>ESPACIO PARA FOTOGRAFÍA PRINCIPAL</span></div>
-        <div class="lead-copy"><p class="eyebrow">LA COMUNIDAD EN EL CENTRO</p><h2>Las historias de nuestro lugar merecen ser contadas.</h2><p>Actualidad local, protagonistas, iniciativas y acontecimientos: una mirada amplia sobre San Patricio del Chañar.</p><span class="read-label">PORTADA EDITORIAL · EN DESARROLLO</span></div>
-      </article>
-      <aside class="lead-aside">
-        <div class="aside-heading"><span>EL DIARIO</span><span>01 / 04</span></div>
-        <div class="aside-story"><span class="section-tag">SOCIEDAD</span><h3>La vida cotidiana también es noticia.</h3><p>Personas, instituciones, barrios y comunidad.</p></div>
-        <div class="aside-story"><span class="section-tag">CULTURA</span><h3>El talento local tiene su espacio.</h3><p>Artistas, expresiones, memoria e identidad.</p></div>
-        <div class="aside-story"><span class="section-tag">PRODUCCIÓN</span><h3>El trabajo que mueve al territorio.</h3><p>Economía, chacras, empresas y desarrollo.</p></div>
-      </aside>
-    </section>
-    <section class="section-block wrap">
-      <div class="section-head"><div><p class="eyebrow">RECORRÉ EL DIARIO</p><h2>La actualidad, en plural.</h2></div><p>Distintas temáticas. Una misma comunidad.</p></div>
-      <div class="category-grid" id="categoryGrid"></div>
-    </section>
-    <section class="band-section">
-      <div class="wrap band-inner"><div><p class="eyebrow">MÁS ALLÁ DEL TITULAR</p><h2>Un territorio se entiende<br>cuando escuchamos sus voces.</h2></div><p>Historias, entrevistas, perfiles, memoria local y explicaciones para comprender mejor lo que sucede cerca nuestro.</p></div>
-    </section>
-    <section class="section-block wrap latest">
-      <div class="section-head"><div><p class="eyebrow">ACTUALIZACIÓN EDITORIAL</p><h2>Últimas publicaciones</h2></div><span class="section-note">Noticias verificadas y contextualizadas</span></div>
-      <div id="latestGrid" class="article-grid" aria-live="polite"><p class="loading-state">Consultando publicaciones…</p></div>
-    </section>
-    <section class="service-strip"><div class="wrap service-inner"><div><p class="eyebrow">INFORMACIÓN QUE SIRVE</p><h2>También queremos ayudarte en lo cotidiano.</h2></div><div class="service-links"><a href="#secciones">Servicios y comunidad <span>↗</span></a><a href="#secciones">Agenda local <span>↗</span></a><a href="#secciones">Guías e información útil <span>↗</span></a></div></div></section>
-  </main>
-  <footer class="site-footer"><div class="wrap footer-main"><a class="brand brand-footer" href="./"><span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span></a><p>Un diario digital con mirada local.<br>San Patricio del Chañar · Neuquén.</p><div class="footer-links"><a href="#contenido">Portada</a><a href="#secciones">Secciones</a><a href="buscar.html">Buscar</a><a href="archivo.html">Archivo</a><a href="mailto:redaccion@enterritorio.com.ar">Contacto editorial</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>Información local · Mirada plural</span></div></footer>
-</body>
-</html>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="topline"><div class="wrap topline-inner"><span>San Patricio del Chañar · Neuquén</span><div class="topline-meta"><span id="today"></span><span class="version-mark" aria-label="Versión 1.8">VERSIÓN 1.8</span></div></div></div>
+<header class="site-header"><div class="wrap masthead">
+<a class="brand" href="./" aria-label="EN TERRITORIO, inicio"><span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span></a>
+<div class="masthead-note">La actualidad, las historias<br>y las voces de nuestro lugar.</div><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menú <span>☰</span></button></div>
+<nav class="main-nav" id="mainNav" aria-label="Secciones principales"><div class="wrap nav-inner" id="navLinks"></div></nav><div class="wrap search-shortcut"><a href="buscar.html">Buscar en el diario <span aria-hidden="true">⌕</span></a></div></header>
+<main id="contenido">
+<section class="intro wrap"><div><p class="eyebrow">INFORMACIÓN LOCAL · MIRADA PLURAL</p><h1>San Patricio del Chañar,<br><em>en todas sus dimensiones.</em></h1></div><p class="intro-copy">Noticias, historias y contexto para entender lo que sucede en nuestra comunidad. Con protagonistas, datos y fuentes a la vista.</p></section>
+<section class="edition wrap" aria-label="Edición actual"><div class="edition-label"><span class="live-dot"></span> EDICIÓN LOCAL</div><span>Noticias y contexto</span><span class="edition-date" id="editionDate"></span></section>
+<section id="leadLayout" class="lead-layout wrap" aria-label="Noticias principales"><p class="loading-state">Preparando la portada…</p></section>
+<section class="section-block wrap" id="secciones"><div class="section-head"><div><p class="eyebrow">RECORRÉ EL DIARIO</p><h2>La actualidad, en plural.</h2></div><p>Doce miradas sobre una misma comunidad.</p></div><div class="category-grid" id="categoryGrid"></div></section>
+<section class="band-section"><div class="wrap band-inner"><div><p class="eyebrow">MÁS ALLÁ DEL TITULAR</p><h2>Un territorio se entiende<br>cuando escuchamos sus voces.</h2></div><p>Entrevistas, perfiles, memoria local y explicaciones para comprender mejor lo que sucede cerca nuestro. Cada historia debe mostrar de dónde viene la información.</p></div></section>
+<section class="section-block wrap latest"><div class="section-head"><div><p class="eyebrow">REDACCIÓN</p><h2>Últimas publicaciones</h2></div><span class="section-note" id="publishedCount">Noticias publicadas</span></div><div id="latestGrid" class="article-grid" aria-live="polite"><p class="loading-state">Consultando publicaciones…</p></div><div class="archive-link-row"><a href="archivo.html">Explorar todo el archivo →</a></div></section>
+<section class="service-strip"><div class="wrap service-inner"><div><p class="eyebrow">INFORMACIÓN QUE SIRVE</p><h2>También queremos ayudarte en lo cotidiano.</h2></div><div class="service-links"><a href="seccion.html?tema=servicios">Servicios y comunidad <span>↗</span></a><a href="seccion.html?tema=cultura">Cultura local <span>↗</span></a><a href="seccion.html?tema=deportes">Deportes <span>↗</span></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-main"><a class="brand brand-footer" href="./"><span class="brand-mark">ET</span><span class="brand-name">EN<span>TERRITORIO</span><small>EL DIARIO DE NUESTRA COMUNIDAD</small></span></a><p>Un diario digital con mirada local.<br>San Patricio del Chañar · Neuquén.</p><div class="footer-links"><a href="./">Portada</a><a href="#secciones">Secciones</a><a href="buscar.html">Buscar</a><a href="archivo.html">Archivo</a><a href="mailto:redaccion@enterritorio.com.ar">Contacto editorial</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> EN TERRITORIO</span><span>Información local · Mirada plural</span></div></footer>
+</body></html>
