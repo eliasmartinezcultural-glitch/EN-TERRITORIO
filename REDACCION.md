@@ -1,5 +1,5 @@
 # EN TERRITORIO — Guía editorial y carga de publicaciones
-Versión del esquema: 1.0 · Sitio: EN TERRITORIO 1.2
+Versión del esquema: 1.0 · Sitio: EN TERRITORIO 1.5
 
 ## Principio de publicación única
 Cada noticia se registra una sola vez en `data/news.json`. Portada, sección, búsqueda, archivo y artículo individual consultan ese registro. No se deben copiar noticias a archivos separados ni escribir titulares manualmente en las plantillas.
