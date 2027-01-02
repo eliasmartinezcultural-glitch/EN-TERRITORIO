@@ -1,8 +1,9 @@
 {
-  "schemaVersion": "1.1",
+  "schemaVersion": "1.2",
   "updatedAt": "2027-01-02",
   "articles": [
     {
+      "scope": "local",
       "id": "agua-problema-estructural-san-patricio-del-chanar-editorial",
       "status": "published",
       "section": "servicios",
@@ -30,6 +31,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "padron-definitivo-neuquen-elecciones-14-febrero-2027",
       "status": "published",
       "section": "politica",
@@ -56,6 +58,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "escuela-pehuen-campeonato-nacional-futbol-playa-neuquen",
       "status": "published",
       "section": "deportes",
@@ -82,6 +85,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "diez-candidaturas-intendencia-chanar-elecciones-2027",
       "status": "published",
       "section": "politica",
@@ -107,6 +111,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "red-cloacal-347-lotes-san-patricio-del-chanar-ofertas",
       "status": "published",
       "section": "servicios",
@@ -133,6 +138,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "anillo-digital-camaras-inteligencia-artificial-accesos-chanar",
       "status": "published",
       "section": "sociedad",
@@ -152,13 +158,23 @@
       ],
       "author": "Redacción EN TERRITORIO",
       "updatedAt": null,
-      "imageUrl": null,
-      "imageAlt": null,
-      "imageCredit": null,
+      "imageUrl": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Camaras-san-patricio-del-chanar.jpeg?crop=1&h=520&w=920",
+      "imageAlt": "Un trabajador instala un equipo de monitoreo sobre un poste. Imagen ilustrativa publicada en la cobertura sobre el anillo digital.",
+      "imageCredit": "Foto: Diario Río Negro. Imagen de archivo ilustrativa, no una fotografía del sistema ya instalado.",
       "featured": false,
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "url": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Camaras-san-patricio-del-chanar.jpeg?crop=1&h=520&w=920",
+          "alt": "Un trabajador instala un equipo de monitoreo sobre un poste. Imagen ilustrativa publicada en la cobertura sobre el anillo digital.",
+          "caption": "Imagen de archivo ilustrativa publicada junto a la noticia sobre el anillo digital.",
+          "credit": "Diario Río Negro"
+        }
+      ],
+      "imageSourceUrl": "https://www.rionegro.com.ar/municipales/san-patricio-del-chanar-pone-en-marcha-un-anillo-digital-con-camaras-de-ia-en-las-rutas-de-ingreso-4839011/"
     },
     {
+      "scope": "local",
       "id": "recorrida-provincial-obras-epet26-viviendas-chanar",
       "status": "published",
       "section": "educacion",
@@ -184,6 +200,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "san-patricio-del-chanar-elecciones-municipales-14-febrero-2027",
       "status": "published",
       "section": "politica",
@@ -209,6 +226,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "provincia-adjudico-centro-deportivo-comunitario-chanar",
       "status": "published",
       "section": "sociedad",
@@ -234,6 +252,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "epen-suministro-electrico-54-lotes-costa-verde-picada-3",
       "status": "published",
       "section": "servicios",
@@ -260,6 +279,7 @@
       "media": []
     },
     {
+      "scope": "local",
       "id": "epea3-huerta-hidroponica-educacion-tecnica-chanar",
       "status": "published",
       "section": "educacion",
@@ -284,6 +304,153 @@
       "imageCredit": null,
       "featured": false,
       "media": []
+    },
+    {
+      "scope": "local",
+      "id": "proyecto-productivo-vaca-muerta-chanar-invernaderos-2026",
+      "status": "published",
+      "section": "produccion",
+      "publishedAt": "2026-10-21",
+      "contentType": "Información oficial · Proyecto en evaluación",
+      "title": "Un proyecto productivo vinculado a Vaca Muerta propone un polo de invernaderos en Chañar",
+      "subtitle": "La iniciativa presentada por una operadora contempla 4,4 hectáreas bajo cubierta, una producción estimada de 860 toneladas anuales y 65 puestos permanentes. Todavía debe atravesar la evaluación técnica provincial.",
+      "summary": "Entre los 22 proyectos productivos y de reúso de agua presentados por once operadoras de Vaca Muerta, la Subsecretaría de Hidrocarburos de Neuquén destacó una iniciativa para San Patricio del Chañar: un polo de 4,4 hectáreas bajo cubierta, con una producción estimada de 860 toneladas anuales de hortalizas y 65 empleos permanentes. La propuesta también plantea reducir el consumo de agua dulce respecto del riego a campo. La Provincia informó que los proyectos ingresaron a evaluación; por lo tanto, no se trata de una obra iniciada ni de empleos ya creados.",
+      "body": "La agenda energética de Neuquén también puede abrir oportunidades productivas fuera de la extracción de hidrocarburos. En octubre de 2026, once operadoras de Vaca Muerta presentaron 22 proyectos ante el Gobierno provincial: once vinculados con actividades productivas y otros once orientados al reúso de agua en operaciones hidrocarburíferas.\n\nEntre las iniciativas productivas mencionadas por la Subsecretaría de Hidrocarburos aparece un polo de invernaderos de alta tecnología en San Patricio del Chañar. La propuesta contempla 4,4 hectáreas bajo cubierta, una producción estimada de 860 toneladas anuales de hortalizas y la generación proyectada de 65 puestos de trabajo permanentes.\n\nLa comunicación oficial también señala que el sistema podría reducir en un 95 por ciento el consumo de agua respecto del riego a campo. Esa cifra corresponde a la estimación difundida para el proyecto, no a un resultado medido en una instalación ya operativa.\n\nLa misma presentación incluyó un módulo experimental de invernaderos y capacitación asociado a escuelas agrotécnicas y al INTA. La relación entre formación técnica, producción y nuevas tecnologías puede ser relevante para la comunidad educativa y el entramado productivo local.\n\n**En qué etapa está:** la Provincia informó que las propuestas fueron presentadas formalmente y que comenzaría su evaluación técnica. EN TERRITORIO seguirá el expediente para confirmar empresa responsable, ubicación, inversión, permisos, cronograma, financiamiento y condiciones laborales antes de informar avances como hechos concretos.",
+      "sourceName": "Subsecretaría de Hidrocarburos de Neuquén · información oficial",
+      "sourceUrl": "https://hidrocarburos.energianeuquen.gob.ar/noticia/302",
+      "tags": [
+        "San Patricio del Chañar",
+        "Vaca Muerta",
+        "invernaderos",
+        "horticultura",
+        "empleo",
+        "reúso de agua"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "imageUrl": "https://hidrocarburos.energianeuquen.gob.ar/storage/uploads/WSBsQCDoNJOycEi0j9b809v7gEkeF2q1TxNxYHwE.jpg",
+      "imageAlt": "Funcionarios y representantes empresariales reunidos durante la presentación de proyectos productivos y de reúso de agua para Neuquén.",
+      "imageCredit": "Foto: Subsecretaría de Hidrocarburos de Neuquén. Imagen del acto de presentación; no corresponde a una obra ejecutada en Chañar.",
+      "imageSourceUrl": "https://hidrocarburos.energianeuquen.gob.ar/noticia/302",
+      "featured": true,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://hidrocarburos.energianeuquen.gob.ar/storage/uploads/WSBsQCDoNJOycEi0j9b809v7gEkeF2q1TxNxYHwE.jpg",
+          "alt": "Reunión de presentación de proyectos productivos y de reúso de agua.",
+          "caption": "La Provincia informó que las propuestas ingresaron a evaluación técnica. La fotografía registra la presentación institucional.",
+          "credit": "Subsecretaría de Hidrocarburos de Neuquén"
+        }
+      ]
+    },
+    {
+      "scope": "regional",
+      "id": "stock-fruta-frio-alto-valle-cosecha-2027",
+      "status": "published",
+      "section": "produccion",
+      "publishedAt": "2027-01-01",
+      "contentType": "Panorama regional · Fruticultura",
+      "title": "La fruta almacenada suma presión sobre el inicio de la cosecha en el Alto Valle",
+      "subtitle": "Un relevamiento de Río Negro registró 66.616 toneladas de peras y manzanas en frío en noviembre. Productores advierten sobre la comercialización y el tamaño de la fruta nueva.",
+      "summary": "La temporada frutícola 2027 comienza con un dato que merece atención en todo el Alto Valle: el relevamiento de Existencia de Fruta en Frío de Río Negro registró 66.616 toneladas de peras y manzanas almacenadas en noviembre de 2026, con predominio de manzanas. El informe periodístico recoge la preocupación del sector por la posible presión sobre los precios y señala que la cosecha de pera Williams se estima para enero. El dato corresponde a Río Negro y no debe confundirse con un inventario específico de San Patricio del Chañar; sirve como contexto regional para productores, trabajadores, empaques y comercios de la zona.",
+      "body": "La nueva temporada frutícola del Alto Valle comienza con una variable que puede influir en la comercialización: la cantidad de fruta de la campaña anterior que todavía permanece almacenada. Un informe publicado por +P / LM Neuquén el 1 de enero de 2027 señaló que el relevamiento de Existencia de Fruta en Frío de la Secretaría de Fruticultura de Río Negro registró 66.616 toneladas de peras y manzanas en noviembre de 2026.\n\nSegún ese registro, las manzanas representaban el 77 por ciento del total y las peras el 23 por ciento. El relevamiento reunió declaraciones de 115 frigoríficos sobre un universo de 165, equivalentes al 70 por ciento. El informe comparó esos valores con los de noviembre de 2025 y advirtió un incremento de existencias, especialmente en peras.\n\nEl presidente de la Cámara Argentina de Fruticultores Integrados, citado por el medio, expresó preocupación por la posibilidad de que el volumen almacenado presione sobre los precios de la nueva cosecha. También señaló que las lluvias y las condiciones de calibre exigen atención. Se trata de una evaluación sectorial, no de una previsión de precios confirmada.\n\nPor otro lado, el Gobierno de Río Negro informó el 10 de diciembre que la cosecha de pera Williams tenía como fecha estimada inicial el 13 de enero de 2027, sujeta a revisiones según la maduración de los frutos y los muestreos semanales.\n\n**Qué significa para Chañar:** la localidad forma parte del entramado frutícola regional y comparte mercados, logística, mano de obra y servicios con el Alto Valle. Sin embargo, las cifras de cámaras frigoríficas citadas corresponden a Río Negro y no describen por sí solas el stock de fruta de los establecimientos de San Patricio del Chañar. Para medir el impacto local será necesario consultar a productores, empaques, cámaras y trabajadores de la localidad.",
+      "sourceName": "+P / LM Neuquén · Fruticultura",
+      "sourceUrl": "https://masp.lmneuquen.com/fruticultura/peras-y-manzanas-rio-negro-acumula-66616-toneladas-frio-antes-la-cosecha-n1266833",
+      "tags": [
+        "fruticultura",
+        "Alto Valle",
+        "peras",
+        "manzanas",
+        "cosecha 2027",
+        "productores"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "imageUrl": "https://media.lmneuquen.com/p/ec0132180cefd49a27e1137a9261b59e/adjuntos/353/imagenes/008/472/0008472300/730x0/smart/image.png",
+      "imageAlt": "Cámaras frigoríficas con peras y manzanas almacenadas para su conservación.",
+      "imageCredit": "Foto publicada por +P / LM Neuquén. Imagen de contexto sobre almacenamiento frutícola; no corresponde a un establecimiento identificado de Chañar.",
+      "imageSourceUrl": "https://masp.lmneuquen.com/fruticultura/peras-y-manzanas-rio-negro-acumula-66616-toneladas-frio-antes-la-cosecha-n1266833",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://media.lmneuquen.com/p/ec0132180cefd49a27e1137a9261b59e/adjuntos/353/imagenes/008/472/0008472300/730x0/smart/image.png",
+          "alt": "Fruta almacenada en cámaras frigoríficas.",
+          "caption": "El relevamiento de noviembre de 2026 registró 66.616 toneladas de peras y manzanas en frío en Río Negro.",
+          "credit": "+P / LM Neuquén"
+        }
+      ]
+    },
+    {
+      "scope": "regional",
+      "id": "neuquen-monitoreo-agua-rios-lagos-verano-2027",
+      "status": "published",
+      "section": "ambiente",
+      "publishedAt": "2027-01-01",
+      "contentType": "Información oficial · Ambiente y recursos hídricos",
+      "title": "Neuquén monitorea cerca de 300 puntos de agua: qué información falta para Chañar",
+      "subtitle": "La Provincia informó ocho programas de control y muestreos bacteriológicos en 40 puntos recreativos. El anuncio no equivale a un resultado sobre el agua de red local.",
+      "summary": "El Gobierno de Neuquén informó que durante 2026 desarrolló ocho programas de monitoreo de aguas superficiales, con cerca de 300 puntos de muestreo, y que avanzaba con controles bacteriológicos en 40 sectores recreativos. Los resultados de esos análisis permitirán evaluar la aptitud de los sitios incluidos. La información provincial no identifica en esa comunicación un punto específico de San Patricio del Chañar ni certifica la calidad del agua potable que llega a los hogares. Para la comunidad local, el dato abre una pregunta concreta: qué controles se realizan sobre el río, el balneario y la red de abastecimiento de Chañar, con qué frecuencia y dónde se publican los resultados.",
+      "body": "La calidad del agua volvió a ocupar un lugar central en la agenda de Neuquén durante el inicio del verano. El 1 de enero de 2027, el Gobierno provincial informó que durante 2026 desarrolló ocho programas de monitoreo de cuerpos de agua superficiales, que abarcaron aproximadamente 300 puntos distribuidos en el territorio neuquino.\n\nLa comunicación oficial también indicó que se encontraba en la etapa final un programa de monitoreo de aguas recreativas, con muestreos bacteriológicos en 40 puntos durante cinco semanas consecutivas. Los análisis de laboratorio permitirán evaluar las condiciones de esos sectores y determinar su aptitud para actividades recreativas.\n\nEl dato es relevante para una provincia donde los ríos y lagos tienen funciones ambientales, productivas, turísticas y sociales. Pero es necesario precisar su alcance: el comunicado no detalla cuáles de los puntos corresponden al área de San Patricio del Chañar ni presenta resultados específicos sobre el balneario local. Tampoco se refiere a la calidad del agua potable distribuida por la red domiciliaria.\n\nEn Chañar, donde el acceso al agua y los reclamos por el servicio forman parte de la conversación pública, la información que falta es concreta: puntos de muestreo locales, fechas, parámetros analizados, resultados, organismo responsable y forma de acceso público a los informes. También corresponde diferenciar el agua superficial de la destinada al consumo humano, que requiere controles y estándares propios.\n\n**Seguimiento de EN TERRITORIO:** solicitaremos la identificación de los puntos de monitoreo cercanos a la localidad, los resultados disponibles para el río y el balneario, y la información de los controles del sistema de agua potable. Hasta contar con esos documentos no corresponde afirmar que el agua local sea apta o no apta.",
+      "sourceName": "Neuquén Informa · Gobierno de la Provincia del Neuquén",
+      "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2027/01/01/269416-neuquen-monitorea-cerca-de-300-puntos-de-sus-rios-y-lagos-para-proteger-la-calidad-del-agua",
+      "tags": [
+        "agua",
+        "ambiente",
+        "monitoreo",
+        "río Neuquén",
+        "balneario",
+        "calidad del agua"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "imageUrl": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/34/2913427_c8b65aad239193cbc1f3455c5d69a393e4af9af3cebd6c8c2bded8d18e87914c/md.webp",
+      "imageAlt": "Personal técnico toma una muestra de agua en un lago durante tareas de monitoreo ambiental.",
+      "imageCredit": "Foto: Neuquén Informa. Imagen de monitoreo de agua en la provincia; no identifica un punto de muestreo de San Patricio del Chañar.",
+      "imageSourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2027/01/01/269416-neuquen-monitorea-cerca-de-300-puntos-de-sus-rios-y-lagos-para-proteger-la-calidad-del-agua",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/34/2913427_c8b65aad239193cbc1f3455c5d69a393e4af9af3cebd6c8c2bded8d18e87914c/md.webp",
+          "alt": "Técnicos toman una muestra de agua superficial.",
+          "caption": "La Provincia informó ocho programas de monitoreo de aguas superficiales durante 2026.",
+          "credit": "Neuquén Informa"
+        }
+      ]
+    },
+    {
+      "scope": "regional",
+      "id": "planificacion-regional-obras-neuquen-2027-impacto-local",
+      "status": "published",
+      "section": "politica",
+      "publishedAt": "2027-01-01",
+      "contentType": "Información oficial · Gestión provincial",
+      "title": "Neuquén inició 2027 con una agenda de obras regionales: qué debe seguir Chañar",
+      "subtitle": "La Provincia informó que relevó prioridades con gobiernos locales para definir parte de las inversiones del año. El anuncio no detalla por sí solo qué obras tendrán ejecución en la localidad.",
+      "summary": "El Gobierno de Neuquén informó que durante 2026 realizó encuentros con municipios y comisiones de fomento de las siete regiones para relevar necesidades y presentar prioridades de infraestructura para 2027. La comunicación menciona obras y servicios ejecutados en distintas localidades, pero no publica en ese balance un listado detallado de proyectos asignados a San Patricio del Chañar. Para la localidad, el seguimiento periodístico debe centrarse en qué iniciativas quedaron incluidas, con qué presupuesto, organismo ejecutor y cronograma.",
+      "body": "La Provincia comenzó 2027 con un balance de la planificación territorial realizada durante el año anterior. Según informó Neuquén Informa el 1 de enero, la Secretaría del Interior y las Unidades Operativas Regionales trabajaron con municipios y comisiones de fomento para relevar necesidades, canalizar pedidos y presentar las obras previstas para el nuevo ejercicio.\n\nEl Gobierno señaló que los encuentros se desarrollaron en las siete regiones antes de enviar el proyecto de Presupuesto 2027 a la Legislatura. La información también repasó acciones de asistencia rural, acercamiento de servicios y seguimiento de obras en distintas localidades.\n\nPara San Patricio del Chañar, la noticia funciona como contexto de gestión, no como confirmación de nuevas obras locales. El comunicado consultado no detalla cuáles proyectos de la localidad fueron incorporados, sus montos, plazos ni estado administrativo.\n\nLa agenda de seguimiento debe contrastar el presupuesto provincial, los convenios con el municipio, las licitaciones y los avances físicos de cada obra. En particular, corresponde actualizar el estado de infraestructura educativa, redes de servicios, vivienda, conectividad y espacios comunitarios ya anunciados para Chañar.\n\n**La pregunta local:** cuáles son las obras efectivamente presupuestadas para 2027 en San Patricio del Chañar, cuáles tienen financiamiento confirmado y qué fechas de inicio y finalización se comprometieron. EN TERRITORIO distinguirá anuncios, proyectos, licitaciones, adjudicaciones y trabajos en ejecución.",
+      "sourceName": "Neuquén Informa · Gobierno de la Provincia del Neuquén",
+      "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2027/01/01/269338-gobiernos-locales-de-las-siete-regiones-participaron-en-la-planificacion-de-obras-para-2027",
+      "tags": [
+        "Neuquén",
+        "obras públicas",
+        "presupuesto 2027",
+        "municipios",
+        "regionalización"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "imageUrl": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/31/2913140_1aadeb4ccdf39fd7cb768f820142ee8c5ae6fe0b2972337b942e469a2e1d5678/md.webp",
+      "imageAlt": "Maquinaria y personal trabajan en una intervención de infraestructura en Neuquén.",
+      "imageCredit": "Foto: Neuquén Informa. Imagen ilustrativa de obra pública provincial; no corresponde a una obra identificada de Chañar.",
+      "imageSourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2027/01/01/269338-gobiernos-locales-de-las-siete-regiones-participaron-en-la-planificacion-de-obras-para-2027",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/31/2913140_1aadeb4ccdf39fd7cb768f820142ee8c5ae6fe0b2972337b942e469a2e1d5678/md.webp",
+          "alt": "Maquinaria y trabajadores en una obra provincial.",
+          "caption": "La Provincia presentó un balance de planificación regional para el presupuesto 2027.",
+          "credit": "Neuquén Informa"
+        }
+      ]
     }
   ]
 }
