@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.0",
-  "updatedAt": "2027-01-01",
+  "schemaVersion": "1.1",
+  "updatedAt": "2027-01-02",
   "articles": [
     {
       "id": "agua-problema-estructural-san-patricio-del-chanar-editorial",
@@ -26,7 +26,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "padron-definitivo-neuquen-elecciones-14-febrero-2027",
@@ -51,7 +52,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "escuela-pehuen-campeonato-nacional-futbol-playa-neuquen",
@@ -76,7 +78,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "diez-candidaturas-intendencia-chanar-elecciones-2027",
@@ -100,7 +103,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "red-cloacal-347-lotes-san-patricio-del-chanar-ofertas",
@@ -125,7 +129,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "anillo-digital-camaras-inteligencia-artificial-accesos-chanar",
@@ -150,7 +155,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "recorrida-provincial-obras-epet26-viviendas-chanar",
@@ -174,7 +180,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "san-patricio-del-chanar-elecciones-municipales-14-febrero-2027",
@@ -198,7 +205,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "provincia-adjudico-centro-deportivo-comunitario-chanar",
@@ -222,7 +230,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "epen-suministro-electrico-54-lotes-costa-verde-picada-3",
@@ -247,7 +256,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     },
     {
       "id": "epea3-huerta-hidroponica-educacion-tecnica-chanar",
@@ -272,7 +282,8 @@
       "imageUrl": null,
       "imageAlt": null,
       "imageCredit": null,
-      "featured": false
+      "featured": false,
+      "media": []
     }
   ]
 }
