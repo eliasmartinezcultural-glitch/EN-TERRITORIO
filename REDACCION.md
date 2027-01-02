@@ -1,0 +1,64 @@
+# EN TERRITORIO — Guía editorial y carga de publicaciones
+Versión del esquema: 1.0 · Sitio: EN TERRITORIO 1.2
+
+## Principio de publicación única
+Cada noticia se registra una sola vez en `data/news.json`. Portada, sección, búsqueda, archivo y artículo individual consultan ese registro. No se deben copiar noticias a archivos separados ni escribir titulares manualmente en las plantillas.
+
+## Catálogo de secciones
+El catálogo canónico está en `data/sections.json`. Cada publicación usa el valor exacto de `slug` de una sección. No crear variantes ni categorías improvisadas sin actualizar el catálogo.
+
+## Esquema de una publicación
+```json
+{
+  "id": "identificador-unico-en-minusculas",
+  "status": "draft",
+  "title": "Título informativo y preciso",
+  "subtitle": "Bajada opcional",
+  "summary": "Resumen breve para portada y resultados",
+  "body": "Primer párrafo.\n\nSegundo párrafo.",
+  "section": "sociedad",
+  "tags": ["comunidad", "instituciones"],
+  "author": "Nombre de autoría o redacción",
+  "publishedAt": "2027-01-02",
+  "updatedAt": null,
+  "imageUrl": null,
+  "imageAlt": null,
+  "imageCredit": null,
+  "sourceName": "Nombre de la fuente consultada",
+  "sourceUrl": null,
+  "featured": false
+}
+```
+
+## Campos y reglas
+- `id`: obligatorio, único, estable. Se usa en el enlace `noticia.html?id=...`.
+- `status`: usar `draft`, `review` o `published`. Solo `published` aparece al público.
+- `title`, `section`, `publishedAt`: obligatorios para publicar.
+- `publishedAt`: fecha ISO `AAAA-MM-DD`, no fecha/hora local ambigua.
+- `summary`: recomendado; debe ser fiel al artículo y no agregar información nueva.
+- `body`: texto plano con párrafos separados por una línea en blanco. No introducir HTML.
+- `tags`: etiquetas breves, útiles y no redundantes.
+- `author`: persona responsable o “Redacción EN TERRITORIO”.
+- `imageUrl`: URL HTTPS de imagen autorizada; si no hay fotografía, dejar `null`. Nunca usar una foto ilustrativa como si documentara el hecho.
+- `imageAlt`: descripción objetiva de la imagen.
+- `imageCredit`: autoría o procedencia del material visual.
+- `sourceName` y `sourceUrl`: atribución y enlace verificable cuando corresponda.
+- `featured`: reservado para futuras jerarquías de portada; no reemplaza el criterio editorial.
+
+## Flujo recomendado
+1. Crear el registro con estado `draft`.
+2. Verificar nombres, fechas, cifras, atribuciones, enlaces y material visual.
+3. Cambiar a `review` mientras esté pendiente de revisión.
+4. Cambiar a `published` únicamente cuando esté listo para difusión.
+5. Confirmar que el ID no esté repetido y que la sección exista.
+6. Guardar `data/news.json` y revisar portada, sección, búsqueda, archivo y página individual.
+
+## Criterio editorial
+Separar noticia, opinión, comunicación institucional, agenda y servicio. Identificar claramente la naturaleza de cada contenido en futuras mejoras del esquema. No publicar rumores como hechos confirmados. Si una información está incompleta, explicitar qué se sabe y qué falta verificar.
+
+## Límites técnicos actuales
+- Sitio estático: no hay base de datos, usuarios, login ni panel privado de administración.
+- La carga se hace editando el JSON en GitHub.
+- La búsqueda funciona sobre las publicaciones públicas descargadas en el navegador.
+- No se recopilan datos personales ni se envían formularios a servidores.
+- El contenido se sirve como archivos estáticos y no requiere hosting pago.
