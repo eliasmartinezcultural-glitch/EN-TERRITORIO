@@ -242,3 +242,11 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
 @media(max-width:760px){.regional-band{padding:38px 0;margin:34px 0}.regional-band .article-grid{grid-template-columns:1fr}.regional-band .section-head{display:block}.card-photo-credit{font-size:8px}}
 
 .lead-photo-credit{max-width:100%;font-size:9px;line-height:1.35;color:#fff;background:#102432a8;padding:7px 9px;margin-top:8px}
+
+
+/* EN TERRITORIO 1.12 · integridad editorial y cobertura fotográfica honesta */
+.photo-pending-label{position:absolute;left:10px;top:10px;z-index:2;max-width:calc(100% - 20px);padding:6px 8px;background:rgba(20,38,51,.88);color:#fff;font-size:8px;font-weight:800;letter-spacing:.11em;line-height:1.35}
+.source-meta,.article-source-meta{display:block;color:#758187;font-size:9px;line-height:1.45;margin-top:9px}
+.article-source-meta{margin-top:0;margin-bottom:4px}
+.card-media .photo-pending-label{box-shadow:0 2px 10px rgba(0,0,0,.12)}
+@media(max-width:520px){.photo-pending-label{font-size:7px;padding:5px 6px;left:8px;top:8px}}
