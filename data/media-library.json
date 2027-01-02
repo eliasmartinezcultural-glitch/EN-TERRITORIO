@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-02",
+  "purpose": "Catálogo de producción multimedia y trazabilidad visual para EN TERRITORIO.",
+  "status": "No se incorporaron archivos fotográficos propios ni material de terceros con autorización documentada en esta actualización.",
+  "assets": [],
+  "sourcingRules": [
+    "Priorizar fotografías propias de la redacción con fecha, lugar, autor y consentimiento cuando corresponda.",
+    "Para material institucional o de otros medios, confirmar permiso de reproducción o licencia antes de descargarlo o incrustarlo.",
+    "No presentar imágenes de archivo como fotografías del acontecimiento actual. Identificar fecha y condición de archivo en epígrafe.",
+    "Toda imagen debe incluir URL HTTPS, texto alternativo descriptivo, epígrafe, crédito, fuente y fecha de captura o publicación.",
+    "No utilizar imágenes genéricas, de IA o de bancos de imágenes para ilustrar como si fueran protagonistas o lugares reales de una noticia.",
+    "Videos externos: usar únicamente enlaces públicos con permiso de inserción y embeber solo YouTube mediante el reproductor de privacidad mejorada."
+  ],
+  "articleSchema": {
+    "imageUrl": "URL HTTPS de la imagen principal autorizada",
+    "imageAlt": "Descripción objetiva de lo que aparece",
+    "imageCredit": "Autor/a o institución propietaria",
+    "media": [
+      {
+        "type": "image",
+        "url": "URL HTTPS",
+        "alt": "Descripción objetiva",
+        "caption": "Epígrafe",
+        "credit": "Crédito y fecha"
+      }
+    ],
+    "videoExample": {
+      "type": "video",
+      "url": "URL pública de YouTube",
+      "caption": "Descripción",
+      "credit": "Canal o autor"
+    }
+  },
+  "pending": "Las 11 noticias publicadas existentes quedan con media: []. El sitio muestra un recurso gráfico editorial claramente rotulado hasta que se cargue fotografía documental autorizada."
+}
