@@ -192,5 +192,113 @@
       "url": "https://www.legislaturaneuquen.gob.ar/",
       "use": "Normas, sesiones, comisiones y actividad legislativa."
     }
-  ]
+  ],
+  "localAssets": [
+    {
+      "topic": "Espacios públicos y recreación",
+      "facts": [
+        "La Municipalidad describe el Balneario Municipal con piletones, toboganes, canchas, playón, sendas aeróbicas y camping.",
+        "La misma página municipal informa que en temporada de verano el predio cuenta con socorristas y proveeduría; confirmar cada temporada antes de publicar horarios y servicios."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Nuestra Ciudad",
+      "url": "https://www.sanpatricio.gob.ar/nuestra",
+      "dateContext": "Descripción institucional consultada el 01-01-2027; horarios y servicios estacionales requieren confirmación."
+    },
+    {
+      "topic": "Agricultura familiar y Chacra Municipal",
+      "facts": [
+        "La Municipalidad describe la Chacra Municipal Valles del Chañar, en Picada 5, como un espacio de diez hectáreas donde participan cuarenta familias productoras.",
+        "La página municipal menciona riego por canales, bombas, invernaderos y una sala de elaboración proyectada; no presentar el proyecto como terminado sin actualización oficial."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Nuestra Ciudad",
+      "url": "https://www.sanpatricio.gob.ar/nuestra",
+      "dateContext": "Cifras y estado descriptos por el municipio; confirmar con el área productiva antes de actualizar."
+    },
+    {
+      "topic": "Dique Compensador y conservación",
+      "facts": [
+        "El municipio informa que el Dique Compensador fue declarado Área Natural Protegida Municipal en octubre de 2006.",
+        "La descripción municipal destaca la flora y fauna local, especialmente aves; los inventarios de especies deben apoyarse en relevamientos técnicos."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Nuestra Ciudad",
+      "url": "https://www.sanpatricio.gob.ar/nuestra",
+      "dateContext": "Declaración histórica; revisar normativa y límites del área antes de cualquier nota sobre usos permitidos."
+    },
+    {
+      "topic": "Patrimonio cultural y espacios comunitarios",
+      "facts": [
+        "El municipio identifica al Centro Cultural Erika Barión de Werro como un espacio inaugurado en 2013 para actividades culturales y espectáculos.",
+        "La página municipal describe el Muro de la Identidad junto al Estadio Municipal como una obra colectiva."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Nuestra Ciudad",
+      "url": "https://www.sanpatricio.gob.ar/nuestra",
+      "dateContext": "Antecedentes institucionales; buscar voces de artistas, participantes y archivos locales para ampliar."
+    },
+    {
+      "topic": "Turismo rural y experiencias",
+      "facts": [
+        "El portal municipal presenta un circuito agroturístico con establecimientos productivos, propuestas de kayak, avistaje de aves y pesca deportiva.",
+        "La sección municipal también enumera bodegas y experiencias gastronómicas; disponibilidad, tarifas, habilitaciones y temporadas deben confirmarse con cada prestador."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Qué hacer",
+      "url": "https://www.sanpatricio.gob.ar/quehacer",
+      "dateContext": "Directorio institucional consultado el 01-01-2027; no equivale a un relevamiento comercial completo."
+    },
+    {
+      "topic": "Conectividad territorial",
+      "facts": [
+        "El municipio describe la intersección de las rutas provinciales 7 y 8 como un punto de conexión logística y de acceso a la región.",
+        "La página de ubicación aporta contexto territorial, pero no informa transitabilidad, cortes ni condiciones en tiempo real."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar — Cómo llegar",
+      "url": "https://sanpatricio.gob.ar/llegar",
+      "dateContext": "Contexto geográfico, no parte de rutas en tiempo real."
+    },
+    {
+      "topic": "Educación técnica y formación",
+      "facts": [
+        "El archivo de Educación Neuquén reúne publicaciones sobre instituciones educativas de Chañar, incluida la EPET 26 y sus obras.",
+        "La EPEA 3 y el Centro de Formación Profesional Agropecuaria N° 2 Puesto Chañar conectan educación, producción y formación laboral; verificar cada programa con la institución."
+      ],
+      "source": "Educación Neuquén y Municipalidad de San Patricio del Chañar",
+      "url": "https://www.neuquen.edu.ar/tag/chanar/",
+      "relatedUrl": "https://www.sanpatricio.gob.ar/nuestra",
+      "dateContext": "El archivo oficial es dinámico; las notas individuales tienen fecha propia."
+    },
+    {
+      "topic": "Datos económicos locales",
+      "facts": [
+        "El Ministerio de Economía provincial mantiene una página con informes municipales específicos de San Patricio del Chañar.",
+        "Los indicadores solo son comparables cuando coinciden período, definición, cobertura territorial y unidad de medida."
+      ],
+      "source": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "dateContext": "Usar el informe más reciente disponible y registrar su fecha de referencia."
+    }
+  ],
+  "coverageMethod": {
+    "priority": "Primero Chañar y su ejido; después hechos regionales cuando haya consecuencias comprobables para la localidad.",
+    "evidenceLevels": [
+      "documento o registro primario",
+      "testimonio directo identificable",
+      "cobertura periodística original",
+      "contexto técnico o académico"
+    ],
+    "requiredChecks": [
+      "fecha del hecho y fecha de publicación",
+      "lugar exacto",
+      "organismo o persona responsable",
+      "estado real: anunciado, licitado, adjudicado, iniciado, terminado o habilitado",
+      "cifras con unidad y período",
+      "respuesta de la parte involucrada cuando corresponda",
+      "enlace directo y atribución"
+    ],
+    "prohibitedShortcuts": [
+      "convertir una promesa en obra terminada",
+      "presentar un reclamo como medición técnica",
+      "usar una estadística provincial como si fuera local",
+      "republicar fotos de archivo como actuales",
+      "confundir comunicado institucional con verificación independiente"
+    ]
+  }
 }
