@@ -172,8 +172,11 @@ def main():
         INBOX_FILE.write_text(json.dumps(inbox, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(run_summary, ensure_ascii=False, indent=2))
     # If no candidate was found, leave the repository untouched; failures remain visible in the Actions log.
-    if errors and not added:
-        print("No candidates were added; inspect source errors in this workflow run.", file=sys.stderr)
+    if errors:
+        print("Advertencia: revisar las fuentes con error en los registros de esta ejecución.", file=sys.stderr)
+        configured = run_summary["sourcesConfigured"]
+        if configured and len(errors) >= configured:
+            raise SystemExit("Todas las fuentes RSS configuradas fallaron en esta ejecución.")
 
 if __name__ == "__main__":
     main()
