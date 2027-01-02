@@ -23,11 +23,11 @@ def norm(value):
     value = html.unescape(str(value or ""))
     value = unicodedata.normalize("NFKD", value)
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
-    return re.sub(r"\\s+", " ", value.lower()).strip()
+    return re.sub(r"\s+", " ", value.lower()).strip()
 
 def clean_text(value):
     value = re.sub(r"<[^>]+>", " ", str(value or ""))
-    return re.sub(r"\\s+", " ", html.unescape(value)).strip()
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 def local_name(tag):
     return tag.rsplit("}", 1)[-1].lower()
@@ -167,7 +167,7 @@ def main():
     inbox["items"] = inbox.get("items", [])[-MAX_ITEMS:]
     inbox["updatedAt"] = now.isoformat()
     inbox["lastRun"] = {"checkedAt": now.isoformat(), "sourcesConfigured": sum(1 for s in sources if s.get("enabled") and s.get("feedUrl")), "newCandidates": added, "errors": errors}
-    INBOX_FILE.write_text(json.dumps(inbox, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    INBOX_FILE.write_text(json.dumps(inbox, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(inbox["lastRun"], ensure_ascii=False, indent=2))
     # Source failures are reported but do not discard candidates from healthy feeds.
     if errors and not added:
