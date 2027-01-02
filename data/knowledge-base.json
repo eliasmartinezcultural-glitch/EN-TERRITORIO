@@ -95,6 +95,28 @@
       "source": "Ministerio de Economía, Producción e Industria de Neuquén",
       "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
       "dateContext": "Consultar el informe más reciente disponible."
+    },
+    {
+      "topic": "Agua, riego y ambiente",
+      "facts": [
+        "El sistema productivo del Alto Valle depende de la interacción entre los ríos, los acuíferos, los suelos, los canales de riego y drenaje.",
+        "La Universidad Nacional del Comahue publicó investigaciones sobre la relación entre el río Neuquén y el acuífero de Colonia Centenario y sus efectos sobre los niveles freáticos, los suelos y la fruticultura.",
+        "El INTA Alto Valle desarrolla investigación aplicada sobre sanidad vegetal, cosecha y poscosecha, fruticultura y diversificación productiva."
+      ],
+      "source": "Universidad Nacional del Comahue e INTA Alto Valle",
+      "url": "https://uncoma.edu.ar/ciencia-y-tecnica/rio-neuquen-y-acuifero-centenario-desentranando-los-secretos-de-una-interaccion-vital-para-la-fruticultura-del-alto-valle/",
+      "relatedUrl": "https://intainforma.inta.gob.ar/",
+      "dateContext": "Investigación y contexto regional; no atribuir automáticamente resultados al ejido del Chañar sin evidencia específica."
+    },
+    {
+      "topic": "Información económica y entramado empresarial",
+      "facts": [
+        "El Centro PyME-ADENEU mantiene herramientas y directorios vinculados al desarrollo de empresas y cadenas de valor de Neuquén.",
+        "Los registros empresariales pueden servir para detectar actividades económicas locales, pero no prueban por sí solos actividad reciente, habilitación municipal ni disponibilidad comercial."
+      ],
+      "source": "Centro PyME-ADENEU — Cadena de Valor Neuquina",
+      "url": "https://cadenavalorneuquina.adeneu.com.ar/",
+      "dateContext": "Los registros pueden cambiar; verificar cada ficha antes de usar datos comerciales."
     }
   ],
   "nearbyAreas": [
@@ -105,7 +127,6 @@
     "Barda del Medio",
     "Contralmirante Cordero",
     "Neuquén capital",
-    "Centenario",
     "El Chañar",
     "Paraje rural y chacras del ejido"
   ],
@@ -144,5 +165,32 @@
       "medios periodísticos regionales con autoría, fecha y enlace verificable"
     ],
     "rule": "La fuente primaria confirma datos oficiales; los medios regionales sirven para detectar temas y contrastar. Un comunicado oficial no reemplaza la verificación independiente cuando hay controversia."
-  }
+  },
+  "referenceSources": [
+    {
+      "name": "INTA Informa — Alto Valle y Patagonia Norte",
+      "url": "https://intainforma.inta.gob.ar/",
+      "use": "Producción agropecuaria, fruticultura, sanidad vegetal, investigación y tecnología."
+    },
+    {
+      "name": "Universidad Nacional del Comahue",
+      "url": "https://uncoma.edu.ar/",
+      "use": "Investigación científica, ambiente, agua, sociedad, educación y territorio."
+    },
+    {
+      "name": "Centro PyME-ADENEU — Cadena de Valor Neuquina",
+      "url": "https://cadenavalorneuquina.adeneu.com.ar/",
+      "use": "Empresas, proveedores, pymes y actividad económica."
+    },
+    {
+      "name": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "use": "Informes municipales y datos económicos fechados."
+    },
+    {
+      "name": "Legislatura del Neuquén",
+      "url": "https://www.legislaturaneuquen.gob.ar/",
+      "use": "Normas, sesiones, comisiones y actividad legislativa."
+    }
+  ]
 }
