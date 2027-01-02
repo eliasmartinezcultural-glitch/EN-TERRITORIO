@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "Catálogo de fuentes para vigilancia informativa. Los RSS se consultan automáticamente; las páginas sin feed quedan registradas para revisión o futura integración.",
+  "sources": [
+    {
+      "id": "municipalidad-chanar",
+      "name": "Municipalidad de San Patricio del Chañar",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Fuente primaria local. Sitio con sección Últimas Noticias y calendario; no se detectó un RSS público en la consulta. Revisar manualmente o integrar un adaptador HTML específico."
+    },
+    {
+      "id": "neuquen-informa-general",
+      "name": "Neuquén Informa — Generales",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/generales/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-economia",
+      "name": "Neuquén Informa — Economía",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/economia/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-salud",
+      "name": "Neuquén Informa — Salud",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/salud/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-turismo",
+      "name": "Neuquén Informa — Turismo",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/turismo/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-educacion",
+      "name": "Neuquén Informa — Educación",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/educacion/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-infraestructura",
+      "name": "Neuquén Informa — Infraestructura",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/infraestructura/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-informa-rutas",
+      "name": "Neuquén Informa — Rutas",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": "https://www.neuqueninforma.gob.ar/rss/rutas/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-actualidad",
+      "name": "NoticiasNQN — Actualidad",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/actualidad/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-latest",
+      "name": "NoticiasNQN — Últimas noticias",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/noticias/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-rionegro",
+      "name": "NoticiasNQN — Río Negro",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/rio-negro/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-deportes",
+      "name": "NoticiasNQN — Deportes",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/deportes/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-turismo",
+      "name": "NoticiasNQN — Turismo",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/turismo/",
+      "enabled": true
+    },
+    {
+      "id": "noticiasnqn-energia",
+      "name": "NoticiasNQN — Energía",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.noticiasnqn.com.ar/",
+      "feedUrl": "https://www.noticiasnqn.com.ar/rss/energia/",
+      "enabled": true
+    },
+    {
+      "id": "diariamente-neuquen",
+      "name": "Diariamente Neuquén — Últimas noticias",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.diariamenteneuquen.com.ar/",
+      "feedUrl": "https://www.diariamenteneuquen.com.ar/rss/noticias/",
+      "enabled": true
+    },
+    {
+      "id": "diariamente-economia",
+      "name": "Diariamente Neuquén — Economía",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.diariamenteneuquen.com.ar/",
+      "feedUrl": "https://www.diariamenteneuquen.com.ar/rss/economia/",
+      "enabled": true
+    },
+    {
+      "id": "laguardia-actualidad",
+      "name": "La Guardia Web — Actualidad",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.laguardiaweb.com/",
+      "feedUrl": "https://www.laguardiaweb.com/rss/actualidad/",
+      "enabled": true
+    },
+    {
+      "id": "laguardia-sociales",
+      "name": "La Guardia Web — Sociales",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.laguardiaweb.com/",
+      "feedUrl": "https://www.laguardiaweb.com/rss/sociales/",
+      "enabled": true
+    },
+    {
+      "id": "laguardia-cultura",
+      "name": "La Guardia Web — Cultura",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.laguardiaweb.com/",
+      "feedUrl": "https://www.laguardiaweb.com/rss/cultura/",
+      "enabled": true
+    },
+    {
+      "id": "laguardia-deportes",
+      "name": "La Guardia Web — Deportes",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.laguardiaweb.com/",
+      "feedUrl": "https://www.laguardiaweb.com/rss/deportes/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-al-instante-sociedad",
+      "name": "Neuquén Al Instante — Sociedad",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquenalinstante.com.ar/",
+      "feedUrl": "https://www.neuquenalinstante.com.ar/rss/sociedad/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-al-instante-ciudad",
+      "name": "Neuquén Al Instante — Ciudad",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquenalinstante.com.ar/",
+      "feedUrl": "https://www.neuquenalinstante.com.ar/rss/ciudad/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-al-instante-provinciales",
+      "name": "Neuquén Al Instante — Provinciales",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquenalinstante.com.ar/",
+      "feedUrl": "https://www.neuquenalinstante.com.ar/rss/provinciales/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-al-instante-energia",
+      "name": "Neuquén Al Instante — Petróleo y Energía",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquenalinstante.com.ar/",
+      "feedUrl": "https://www.neuquenalinstante.com.ar/rss/petroleo-y-energia/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-digital-regional",
+      "name": "Neuquén Digital Noticias — Regionales",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquendigitalnoticias.com.ar/",
+      "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/regionales/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-digital-produccion",
+      "name": "Neuquén Digital Noticias — Producción",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquendigitalnoticias.com.ar/",
+      "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/produccion/",
+      "enabled": true
+    },
+    {
+      "id": "neuquen-digital-turismo",
+      "name": "Neuquén Digital Noticias — Turismo",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.neuquendigitalnoticias.com.ar/",
+      "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/turismo/",
+      "enabled": true
+    },
+    {
+      "id": "rionegrino",
+      "name": "Rionegrino — RSS general",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://rionegrino.com/",
+      "feedUrl": "https://rionegrino.com/feed/",
+      "enabled": true
+    },
+    {
+      "id": "economia-neuquen-chanar",
+      "name": "Ministerio de Economía de Neuquén — ficha municipal",
+      "type": "official_data",
+      "trust": "primary",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Fuente documental y estadística; no es un feed de noticias."
+    }
+  ]
+}
