@@ -640,9 +640,64 @@
         "servicios"
       ],
       "notes": "Fuente oficial provincial. Confirmar siempre si la información se refiere específicamente a Chañar, a otra localidad o a una política de alcance provincial."
+    },
+    {
+      "id": "lmneuquen-masproduccion",
+      "name": "+P / LM Neuquén · Más Producción",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://masp.lmneuquen.com/",
+      "feedUrl": null,
+      "enabled": false,
+      "verificationStatus": "manual_page_verified",
+      "verifiedOn": "2027-01-02",
+      "coverage": [
+        "Alto Valle",
+        "fruticultura",
+        "economía regional",
+        "producción"
+      ],
+      "notes": "Medio regional con cobertura de fruticultura y producción; verificar cifras con informes oficiales y actores locales."
+    },
+    {
+      "id": "subsecretaria-hidrocarburos-neuquen",
+      "name": "Subsecretaría de Hidrocarburos de Neuquén",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://hidrocarburos.energianeuquen.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verificationStatus": "manual_page_verified",
+      "verifiedOn": "2027-01-02",
+      "coverage": [
+        "Vaca Muerta",
+        "producción",
+        "proyectos",
+        "datos energéticos",
+        "ambiente"
+      ],
+      "notes": "Fuente primaria para proyectos e indicadores hidrocarburíferos provinciales. Distinguir proyectos presentados, evaluados, aprobados y ejecutados."
+    },
+    {
+      "id": "desarrollo-economico-rionegro-fruticultura",
+      "name": "Gobierno de Río Negro · Desarrollo Económico y Productivo",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://desarrolloeconomico.rionegro.gov.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verificationStatus": "manual_page_verified",
+      "verifiedOn": "2027-01-02",
+      "coverage": [
+        "fruticultura",
+        "cosecha",
+        "Alto Valle",
+        "producción"
+      ],
+      "notes": "Fuente primaria provincial para madurez, estimaciones de cosecha y política productiva rionegrina; usar como contexto regional, no como dato local de Chañar."
     }
   ],
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "sourcePolicy": {
     "hierarchy": [
       "Primaria documental: leyes, decretos, boletines, presupuestos, resoluciones, estadísticas y documentos oficiales.",
