@@ -165,13 +165,15 @@ def main():
         except Exception as exc:
             errors.append({"sourceId": source.get("id"), "error": str(exc)[:300]})
     inbox["items"] = inbox.get("items", [])[-MAX_ITEMS:]
-    inbox["updatedAt"] = now.isoformat()
-    inbox["lastRun"] = {"checkedAt": now.isoformat(), "sourcesConfigured": sum(1 for s in sources if s.get("enabled") and s.get("feedUrl")), "newCandidates": added, "errors": errors}
-    INBOX_FILE.write_text(json.dumps(inbox, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(inbox["lastRun"], ensure_ascii=False, indent=2))
-    # Source failures are reported but do not discard candidates from healthy feeds.
+    run_summary = {"checkedAt": now.isoformat(), "sourcesConfigured": sum(1 for s in sources if s.get("enabled") and s.get("feedUrl")), "newCandidates": added, "errors": errors}
+    if added:
+        inbox["updatedAt"] = now.isoformat()
+        inbox["lastRun"] = run_summary
+        INBOX_FILE.write_text(json.dumps(inbox, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(run_summary, ensure_ascii=False, indent=2))
+    # If no candidate was found, leave the repository untouched; failures remain visible in the Actions log.
     if errors and not added:
-        print("Warning: all candidate collection failed or no new matching items were found.", file=sys.stderr)
+        print("No candidates were added; inspect source errors in this workflow run.", file=sys.stderr)
 
 if __name__ == "__main__":
     main()
