@@ -47,11 +47,11 @@ function renderTicker(data){const host=$("#headlineTicker");if(!host)return;host
 function renderTopics(data){const host=$("#topicRadar");if(!host)return;const counts=new Map();data.articles.forEach(a=>articleTags(a).forEach(t=>{const k=String(t).trim();if(k.length>2)counts.set(k,(counts.get(k)||0)+1);}));host.replaceChildren();[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"es-AR")).slice(0,10).forEach(([tag,count])=>{const item=document.createElement("span");item.className="topic-chip";const link=text("a",tag);link.href="buscar.html?q="+encodeURIComponent(tag);item.append(link,text("small",count+" "+(count===1?"nota":"notas")));host.append(item);});}
 function renderCoverage(data){const host=$("#coverageStats");if(!host)return;const local=data.articles.filter(a=>a.scope==="local").length,regional=data.articles.filter(a=>a.scope==="regional"||a.scope==="national").length,photos=data.articles.filter(a=>safeUrl(a.imageUrl)||mediaItems(a).length).length;host.replaceChildren();[[data.articles.length,"publicaciones reunidas"],[local,"de alcance local"],[regional,"de alcance regional"],[photos,"con imagen documental"]].forEach(([n,label])=>{const item=document.createElement("div");item.className="coverage-stat";item.append(text("strong",String(n)),text("span",label));host.append(item);});}
 function initHome(data){
- renderCategories(data.sections);renderHomeLead(data);renderTicker(data);renderTopics(data);renderCoverage(data);
- const latest=ordered(data.articles).slice(0,9);renderCards($("#latestGrid"),latest,data.sections,"Todavía no hay publicaciones verificadas para mostrar.");
- const regional=ordered(data.articles.filter(a=>a.scope==="regional"||a.scope==="national"));renderCards($("#regionalGrid"),regional.slice(0,6),data.sections,"No hay noticias regionales o nacionales publicadas.");
+ renderCategories(data.sections);renderHomeLead(data);renderTicker(data);
+ const orderedItems=ordered(data.articles),lead=orderedItems.find(a=>a.featured&&recent(a,14))||orderedItems[0];
+ const latest=orderedItems.filter(a=>!lead||a.id!==lead.id).slice(0,6);
+ renderCards($("#latestGrid"),latest,data.sections,"Todavía no hay noticias publicadas.");
  const count=$("#publishedCount");if(count)count.textContent=data.articles.length+" publicaciones";
- const localCount=$("#localCount");if(localCount)localCount.textContent=data.articles.filter(a=>a.scope==="local").length+" noticias locales";
 }
 function initSection(data){const slug=new URLSearchParams(location.search).get("tema")||"";const section=data.sections.find(s=>s.slug===slug);const title=$("#sectionTitle"),desc=$("#sectionDescription"),crumb=$("#crumbSection"),count=$("#resultCount"),list=$("#articleList");if(!section){if(title)title.textContent="Sección no encontrada";if(desc)desc.textContent="La sección solicitada no existe en el catálogo editorial.";if(list)list.replaceChildren();return;}
  document.title=section.name+" | EN TERRITORIO";title.textContent=section.name;desc.textContent=section.description;crumb.textContent=section.name;
