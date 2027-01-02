@@ -1,0 +1,43 @@
+name: EN TERRITORIO - monitor regional horario
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: en-territorio-monitor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Consultar fuentes y clasificar novedades
+        run: python scripts/monitor_sources.py
+
+      - name: Guardar candidatos nuevos
+        run: |
+          if git diff --quiet -- data/inbox.json; then
+            echo "No hay cambios en la bandeja de novedades."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/inbox.json
+          git commit -m "chore: actualizar bandeja de novedades"
+          git push
