@@ -264,6 +264,86 @@
       "feedUrl": null,
       "enabled": false,
       "notes": "Fuente documental y estadística; no es un feed de noticias."
+    },
+    {
+      "id": "inta-alto-valle",
+      "name": "INTA Alto Valle / INTA Informa",
+      "type": "official_science",
+      "trust": "primary",
+      "url": "https://intainforma.inta.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Investigación agropecuaria, fruticultura, sanidad vegetal, riego y diversificación productiva. Usar como fuente técnica y documental."
+    },
+    {
+      "id": "uncoma",
+      "name": "Universidad Nacional del Comahue",
+      "type": "university",
+      "trust": "primary",
+      "url": "https://uncoma.edu.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Investigación regional, agua, ambiente, producción, educación y sociedad."
+    },
+    {
+      "id": "centro-pyme-adeneu",
+      "name": "Centro PyME-ADENEU",
+      "type": "official_economic",
+      "trust": "primary",
+      "url": "https://www.adeneu.com.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Desarrollo productivo, pymes, capacitación, financiamiento y emprendimientos. Verificar convocatorias y vigencia."
+    },
+    {
+      "id": "economia-neuquen",
+      "name": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "type": "official_data",
+      "trust": "primary",
+      "url": "https://www.economianqn.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Informes municipales, estadísticas y actividad productiva. Priorizar documentos fechados."
+    },
+    {
+      "id": "municipalidad-explora",
+      "name": "Explora Chañar — Turismo municipal",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Identidad local, calendario, bodegas, gastronomía, alojamiento y actividades."
+    },
+    {
+      "id": "rtn",
+      "name": "Radio y Televisión del Neuquén (RTN)",
+      "type": "public_media",
+      "trust": "secondary",
+      "url": "https://www.rtn.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Cobertura audiovisual y agenda provincial; verificar disponibilidad de feed y fecha."
+    },
+    {
+      "id": "legislatura-neuquen",
+      "name": "Legislatura de la Provincia del Neuquén",
+      "type": "official_legislative",
+      "trust": "primary",
+      "url": "https://www.legislaturaneuquen.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Leyes, sesiones, comisiones y decisiones legislativas."
+    },
+    {
+      "id": "vialidad-neuquen",
+      "name": "Dirección Provincial de Vialidad del Neuquén",
+      "type": "official_transport",
+      "trust": "primary",
+      "url": "https://www.dpvneuquen.gov.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "notes": "Obras, rutas y mantenimiento vial. Confirmar dominio y disponibilidad antes de automatizar."
     }
   ]
 }
