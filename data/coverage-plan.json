@@ -1,0 +1,367 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-01",
+  "title": "Plan maestro de cobertura — EN TERRITORIO",
+  "purpose": "Herramienta interna de planificación. No es contenido publicado ni un listado de hechos confirmados.",
+  "territorialPriority": [
+    "San Patricio del Chañar y su ejido urbano/rural",
+    "Añelo y Vista Alegre cuando exista relación directa",
+    "Centenario, Campo Grande, Barda del Medio y resto del Alto Valle cuando el impacto para Chañar esté explicado"
+  ],
+  "editorialMix": {
+    "rule": "La portada debe reflejar diversidad de la vida local; no perseguir una cuota mecánica ni inventar noticias para completar secciones.",
+    "suggestedMonthlyTargets": [
+      {
+        "line": "servicios e infraestructura",
+        "target": "2-4 piezas con seguimiento documental"
+      },
+      {
+        "line": "producción y economía",
+        "target": "2-3 perfiles o explicadores"
+      },
+      {
+        "line": "educación, salud y sociedad",
+        "target": "2-4 piezas de servicio o comunidad"
+      },
+      {
+        "line": "cultura y deportes",
+        "target": "2-4 perfiles, agenda o crónicas"
+      },
+      {
+        "line": "ambiente y turismo",
+        "target": "1-3 informes o guías"
+      },
+      {
+        "line": "política e instituciones",
+        "target": "cobertura según hechos, documentos y calendario; sin cuota partidaria"
+      }
+    ]
+  },
+  "storyBank": [
+    {
+      "id": "seguimiento-red-cloacal-347",
+      "title": "Red cloacal para 347 lotes: del anuncio a la obra",
+      "section": "servicios",
+      "status": "pending_reporting",
+      "hook": "Seguir evaluación de ofertas, adjudicación, contrato, acta de inicio, certificaciones y recepción.",
+      "mustConfirm": [
+        "organismo licitante",
+        "empresa adjudicataria",
+        "monto contractual y redeterminaciones",
+        "plazo contractual y fecha de inicio",
+        "ubicación y cantidad de conexiones"
+      ],
+      "sources": [
+        "Boletín Oficial",
+        "IPVU/ADUS",
+        "Municipalidad",
+        "Neuquén Informa"
+      ]
+    },
+    {
+      "id": "seguimiento-centro-deportivo",
+      "title": "Centro Deportivo Comunitario: estado real de la construcción",
+      "section": "sociedad",
+      "status": "pending_reporting",
+      "hook": "Distinguir adjudicación anunciada, contrato, comienzo, avance físico y fecha de entrega.",
+      "mustConfirm": [
+        "contrato y empresa",
+        "acta de inicio",
+        "certificados de avance",
+        "modificaciones de monto y plazo",
+        "equipamiento y gestión futura"
+      ],
+      "sources": [
+        "Neuquén Informa",
+        "Ministerio de Infraestructura",
+        "Municipalidad"
+      ]
+    },
+    {
+      "id": "agua-voz-y-datos",
+      "title": "Agua potable: reclamos vecinales, datos técnicos y respuestas",
+      "section": "servicios",
+      "status": "pending_reporting",
+      "hook": "Convertir una editorial y reclamos en una investigación con datos y derecho a respuesta.",
+      "mustConfirm": [
+        "operador del servicio",
+        "muestras y laboratorio",
+        "registros de presión y cortes",
+        "barrios y períodos afectados",
+        "obras y presupuesto"
+      ],
+      "sources": [
+        "Municipalidad",
+        "operador competente",
+        "laboratorios habilitados",
+        "vecinos con testimonios verificables"
+      ]
+    },
+    {
+      "id": "campus-formacion",
+      "title": "Qué se puede estudiar y aprender en Chañar",
+      "section": "educacion",
+      "status": "evergreen",
+      "hook": "Directorio útil y fechado de cursos, oficios, carreras, becas e inscripciones.",
+      "mustConfirm": [
+        "oferta 2027",
+        "requisitos",
+        "fechas",
+        "modalidad",
+        "certificación y contacto"
+      ],
+      "sources": [
+        "Campus Educativo",
+        "Educación Neuquén",
+        "instituciones"
+      ]
+    },
+    {
+      "id": "chacra-municipal-familias",
+      "title": "Valles del Chañar: agricultura familiar y agregado de valor",
+      "section": "produccion",
+      "status": "evergreen",
+      "hook": "Contar el trabajo de familias, cultivos, riego, comercialización y estado de la sala de elaboración.",
+      "mustConfirm": [
+        "familias participantes actuales",
+        "producción por temporada",
+        "destino de la producción",
+        "infraestructura en funcionamiento",
+        "situación del proyecto de sala"
+      ],
+      "sources": [
+        "Municipalidad",
+        "familias productoras",
+        "INTA"
+      ]
+    },
+    {
+      "id": "mapa-cultural-local",
+      "title": "Quiénes hacen cultura en San Patricio del Chañar",
+      "section": "cultura",
+      "status": "evergreen",
+      "hook": "Catálogo vivo de artistas, bandas, bailarines, artesanos, escritores y espacios.",
+      "mustConfirm": [
+        "autorización de publicación",
+        "descripción aportada por cada artista",
+        "enlaces y contactos vigentes",
+        "material visual autorizado"
+      ],
+      "sources": [
+        "artistas",
+        "Centro Cultural",
+        "Municipalidad",
+        "organizaciones culturales"
+      ]
+    },
+    {
+      "id": "deporte-base-local",
+      "title": "Clubes y escuelas deportivas: dónde participar",
+      "section": "deportes",
+      "status": "evergreen",
+      "hook": "Guía de disciplinas, edades, horarios, requisitos y espacios de entrenamiento.",
+      "mustConfirm": [
+        "actividad vigente",
+        "categorías y edades",
+        "cuotas o costos si se publican",
+        "contactos confirmados",
+        "autorización para imágenes de menores"
+      ],
+      "sources": [
+        "clubes",
+        "escuelas deportivas",
+        "Municipalidad"
+      ]
+    },
+    {
+      "id": "dique-compensador-guia",
+      "title": "Dique Compensador: patrimonio natural y uso responsable",
+      "section": "ambiente",
+      "status": "evergreen",
+      "hook": "Guía con normativa, accesos, biodiversidad y recomendaciones basadas en fuentes competentes.",
+      "mustConfirm": [
+        "límites del área protegida",
+        "normas de uso",
+        "accesos habilitados",
+        "relevamientos de flora y fauna",
+        "responsables de conservación"
+      ],
+      "sources": [
+        "Municipalidad",
+        "organismos ambientales",
+        "especialistas"
+      ]
+    },
+    {
+      "id": "fiesta-pelon-historia",
+      "title": "Fiesta Provincial del Pelón: historia, productores y artistas",
+      "section": "cultura",
+      "status": "seasonal",
+      "hook": "Especial de temporada que conecte memoria, producción frutícola y cultura popular.",
+      "mustConfirm": [
+        "fecha y programa vigente",
+        "historia documentada",
+        "productores participantes",
+        "artistas y permisos",
+        "organización y accesibilidad"
+      ],
+      "sources": [
+        "Municipalidad",
+        "organizadores",
+        "archivo local"
+      ]
+    },
+    {
+      "id": "turismo-prestadores",
+      "title": "Qué hacer en Chañar: guía real de experiencias y prestadores",
+      "section": "turismo",
+      "status": "evergreen",
+      "hook": "Directorio verificable con bodegas, turismo rural, gastronomía, río, kayak y avistaje.",
+      "mustConfirm": [
+        "prestadores activos",
+        "habilitaciones cuando correspondan",
+        "temporada y disponibilidad",
+        "precios y contactos actualizados",
+        "condiciones de seguridad"
+      ],
+      "sources": [
+        "Explora Chañar",
+        "prestadores",
+        "Ministerio de Turismo"
+      ]
+    },
+    {
+      "id": "transporte-vida-diaria",
+      "title": "Cómo se mueve Chañar: recorridos, frecuencias y conexiones",
+      "section": "servicios",
+      "status": "pending_reporting",
+      "hook": "Una guía de transporte útil para estudiantes, trabajadores y familias.",
+      "mustConfirm": [
+        "operadores",
+        "recorridos",
+        "horarios por día",
+        "tarifas vigentes",
+        "paradas y accesibilidad"
+      ],
+      "sources": [
+        "Municipalidad",
+        "empresas",
+        "organismos de transporte"
+      ]
+    },
+    {
+      "id": "empleo-proveedores-locales",
+      "title": "Qué oportunidades abre la cadena de proveedores regional",
+      "section": "economia",
+      "status": "pending_reporting",
+      "hook": "Explicar qué servicios y capacidades empresariales locales existen y qué requisitos se exigen.",
+      "mustConfirm": [
+        "empresas locales activas",
+        "rubros y certificaciones",
+        "capacitaciones disponibles",
+        "requisitos de contratación",
+        "datos laborales con escala clara"
+      ],
+      "sources": [
+        "Centro PyME-ADENEU",
+        "empresas",
+        "oficinas de empleo",
+        "instituciones formativas"
+      ]
+    }
+  ],
+  "coverageCalendar": [
+    {
+      "period": "enero-febrero",
+      "themes": [
+        "servicios de verano",
+        "balneario y prevención",
+        "campaña frutícola",
+        "turismo y prestadores",
+        "Fiesta del Pelón si se confirma programa",
+        "guía electoral y comicios"
+      ],
+      "note": "Verificar cada agenda con su organizador; no inferir fechas ni horarios."
+    },
+    {
+      "period": "marzo-abril",
+      "themes": [
+        "inicio del ciclo lectivo",
+        "cierre de cosecha",
+        "vendimia y producción",
+        "agenda deportiva",
+        "balance de temporada turística"
+      ],
+      "note": "Publicar cifras solo con fuente, fecha y período."
+    },
+    {
+      "period": "mayo-junio",
+      "themes": [
+        "aniversario local",
+        "historia y memoria",
+        "informe productivo",
+        "infraestructura y planificación",
+        "ambiente y agua"
+      ],
+      "note": "El aniversario puede ser oportunidad para series de historia oral y balance de servicios."
+    },
+    {
+      "period": "julio-agosto",
+      "themes": [
+        "vacaciones y cultura",
+        "educación y formación",
+        "poda y calendario frutícola",
+        "obras y presupuesto",
+        "deporte comunitario"
+      ],
+      "note": "La estacionalidad es una guía de temas, no una agenda confirmada."
+    },
+    {
+      "period": "septiembre-octubre",
+      "themes": [
+        "primavera y ambiente",
+        "escuelas y proyectos",
+        "turismo y bodegas",
+        "preparación de cosecha",
+        "infraestructura de verano"
+      ],
+      "note": "Actualizar guías y directorios antes de la temporada alta."
+    },
+    {
+      "period": "noviembre-diciembre",
+      "themes": [
+        "balance anual de gestión",
+        "servicios para verano",
+        "cosecha y empleo temporario",
+        "agenda cultural y deportiva",
+        "seguimiento de compromisos públicos"
+      ],
+      "note": "Separar balances institucionales de auditoría periodística."
+    }
+  ],
+  "publicationStandards": {
+    "minimumSummary": "Cada pieza pública debe tener un resumen amplio, autónomo y fiel, con contexto, datos centrales, protagonistas, estado del hecho y por qué importa localmente.",
+    "sourceButton": "En cada noticia con fuente periodística externa, identificar el medio y ofrecer el botón Ir a la noticia completa enlazado a la URL original.",
+    "types": [
+      "noticia",
+      "comunicación institucional",
+      "entrevista",
+      "crónica",
+      "explicador",
+      "servicio",
+      "agenda",
+      "análisis",
+      "editorial/opinión"
+    ],
+    "status": [
+      "idea",
+      "pending_reporting",
+      "in_reporting",
+      "ready_for_review",
+      "published",
+      "not_publishable"
+    ],
+    "images": "Solo fotografías propias o autorizadas, con crédito y descripción; si no hay imagen real, mantener el espacio sin fingir documentación.",
+    "updates": "Toda actualización debe indicar qué cambió, cuándo se verificó y con qué fuente."
+  }
+}
