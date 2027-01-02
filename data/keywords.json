@@ -65,7 +65,15 @@
       "vivienda",
       "loteo",
       "urbanización",
-      "urbanizacion"
+      "urbanizacion",
+      "centro cultural",
+      "plaza de las infancias",
+      "balneario municipal",
+      "chacra municipal",
+      "club atlético san patricio",
+      "familias rurales",
+      "migración interna",
+      "crecimiento urbano"
     ],
     "politica": [
       "concejo deliberante",
@@ -87,7 +95,19 @@
       "audiencia publica",
       "elecciones",
       "gestión municipal",
-      "gestion municipal"
+      "gestion municipal",
+      "carta orgánica",
+      "carta organica",
+      "decreto municipal",
+      "boletín oficial",
+      "boletin oficial",
+      "juzgado electoral",
+      "padrón definitivo",
+      "padron definitivo",
+      "candidaturas oficializadas",
+      "ordenanza municipal",
+      "licitación pública",
+      "licitacion publica"
     ],
     "economia": [
       "comercio",
@@ -107,7 +127,17 @@
       "precios",
       "consumo",
       "actividad económica",
-      "actividad economica"
+      "actividad economica",
+      "informe municipal",
+      "centro pyme",
+      "adeneu",
+      "cadena de valor",
+      "proveedores locales",
+      "habilitación comercial",
+      "habilitacion comercial",
+      "mercado laboral",
+      "trabajo temporario",
+      "temporada de cosecha"
     ],
     "produccion": [
       "chacra",
@@ -139,7 +169,20 @@
       "produccion",
       "sala de elaboración",
       "sala de elaboracion",
-      "alimentos"
+      "alimentos",
+      "chacra municipal",
+      "valles del chañar",
+      "valles del chanar",
+      "picada 5",
+      "picada 8",
+      "establecimiento san juan",
+      "epea 3",
+      "puesto chañar",
+      "puesto chanar",
+      "poscosecha",
+      "sanidad vegetal",
+      "heladas tardías",
+      "heladas tardias"
     ],
     "energia": [
       "vaca muerta",
@@ -159,7 +202,17 @@
       "ypf",
       "tecpetrol",
       "vista energy",
-      "shell"
+      "shell",
+      "epen",
+      "subestación",
+      "subestacion",
+      "línea de media tensión",
+      "linea de media tension",
+      "alimentación eléctrica",
+      "alimentacion electrica",
+      "costa verde",
+      "picada 3",
+      "gas domiciliario"
     ],
     "cultura": [
       "cultura",
@@ -183,7 +236,16 @@
       "festival",
       "peña",
       "pena",
-      "feria cultural"
+      "feria cultural",
+      "centro cultural erika barión",
+      "centro cultural erika barion",
+      "muro de la identidad",
+      "fiesta provincial del pelón",
+      "fiesta provincial del pelon",
+      "artistas locales",
+      "artesanos",
+      "patrimonio cultural",
+      "biblioteca popular"
     ],
     "deportes": [
       "deporte",
@@ -204,7 +266,16 @@
       "campeonato",
       "competencia",
       "competición",
-      "competicion"
+      "competicion",
+      "estadio juan bautista jara",
+      "club atlético san patricio",
+      "club atletico san patricio",
+      "fútbol playa",
+      "futbol playa",
+      "balneario municipal",
+      "escuela pehuén",
+      "escuela pehuen",
+      "deporte comunitario"
     ],
     "educacion": [
       "escuela",
@@ -224,7 +295,17 @@
       "becas",
       "inscripción",
       "inscripcion",
-      "clases"
+      "clases",
+      "epet 26",
+      "epea 3",
+      "escuela primaria 364",
+      "campus educativo",
+      "campus educativo tecnológico",
+      "campus educativo tecnologico",
+      "puesto chañar",
+      "puesto chanar",
+      "robótica",
+      "robotica"
     ],
     "salud": [
       "hospital",
@@ -241,7 +322,12 @@
       "atención primaria",
       "atencion primaria",
       "prevención",
-      "prevencion"
+      "prevencion",
+      "hospital doctora alicia cruz",
+      "hospital alicia cruz",
+      "campaña de vacunación",
+      "campana de vacunacion",
+      "salud comunitaria"
     ],
     "ambiente": [
       "ambiente",
@@ -264,7 +350,19 @@
       "biodiversidad",
       "fauna",
       "flora",
-      "incendio forestal"
+      "incendio forestal",
+      "dique compensador",
+      "área natural protegida",
+      "area natural protegida",
+      "río neuquén",
+      "rio neuquen",
+      "canales de riego",
+      "drenaje agrícola",
+      "drenaje agricola",
+      "calidad del agua",
+      "agua potable",
+      "aves autóctonas",
+      "aves autoctonas"
     ],
     "turismo": [
       "turismo",
@@ -283,7 +381,20 @@
       "visitantes",
       "feria",
       "fiesta popular",
-      "senderismo"
+      "senderismo",
+      "explora chañar",
+      "explora chanar",
+      "fiesta provincial del pelón",
+      "fiesta provincial del pelon",
+      "bodega schroeder",
+      "bodega malma",
+      "bodega del fin del mundo",
+      "secreto patagónico",
+      "secreto patagonico",
+      "patritri",
+      "mirador la virgen",
+      "avistaje de aves",
+      "kayak"
     ],
     "servicios": [
       "servicio",
@@ -306,7 +417,20 @@
       "transito",
       "ruta provincial",
       "corte de ruta",
-      "estado de rutas"
+      "estado de rutas",
+      "red cloacal",
+      "desagües cloacales",
+      "desagues cloacales",
+      "suministro eléctrico",
+      "suministro electrico",
+      "costa verde",
+      "alumbrado público",
+      "alumbrado publico",
+      "recolección de residuos",
+      "recoleccion de residuos",
+      "transporte público",
+      "transporte publico",
+      "rutas provinciales"
     ],
     "seguridad": [
       "defensa civil",
@@ -334,7 +458,18 @@
       "region",
       "infraestructura regional",
       "rutas nacionales",
-      "rutas provinciales"
+      "rutas provinciales",
+      "añelo",
+      "anelo",
+      "vista alegre",
+      "centenario",
+      "campo grande",
+      "barda del medio",
+      "contralmirante cordero",
+      "corredor ruta 7",
+      "ruta provincial 7",
+      "ruta provincial 8",
+      "vaca muerta"
     ]
   },
   "rejectTerms": [
@@ -350,6 +485,13 @@
     "neverAutoPublish": true,
     "deduplicateBy": "canonical URL",
     "maxAgeDays": 14,
-    "note": "Las palabras clave detectan pistas, no prueban que un hecho haya ocurrido ni que afecte directamente a San Patricio del Chañar."
+    "note": "Las palabras clave detectan pistas, no prueban que un hecho haya ocurrido ni que afecte directamente a San Patricio del Chañar.",
+    "editorialUse": "Las coincidencias amplían la detección; no equivalen a una noticia confirmada. Toda coincidencia local pasa a revisión humana.",
+    "localityPriority": [
+      "San Patricio del Chañar",
+      "parajes y chacras del ejido",
+      "Añelo y Vista Alegre cuando exista impacto directo",
+      "Centenario, Campo Grande y Barda del Medio cuando exista relación demostrable"
+    ]
   }
 }
