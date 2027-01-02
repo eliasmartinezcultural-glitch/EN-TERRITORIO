@@ -299,11 +299,20 @@
       ],
       "author": "Redacción EN TERRITORIO",
       "updatedAt": null,
-      "imageUrl": null,
-      "imageAlt": null,
-      "imageCredit": null,
+      "imageUrl": "https://www.rionegro.com.ar/wp-content/uploads/2026/08/hidroponia-2.jpg?w=1200",
+      "imageAlt": "Bandejas de plantines que forman parte de la huerta hidropónica de la EPEA 3 de San Patricio del Chañar.",
+      "imageCredit": "Foto: Diario Río Negro / Cecilia Maletti. Imagen publicada en la cobertura de la EPEA 3.",
       "featured": false,
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "url": "https://www.rionegro.com.ar/wp-content/uploads/2026/08/hidroponia-2.jpg?w=1200",
+          "alt": "Bandejas de plantines que forman parte de la huerta hidropónica de la EPEA 3 de San Patricio del Chañar.",
+          "caption": "La huerta hidropónica forma parte del proyecto educativo y productivo de la escuela.",
+          "credit": "Diario Río Negro / Cecilia Maletti"
+        }
+      ],
+      "imageSourceUrl": "https://www.rionegro.com.ar/sociedad/asi-funciona-la-huerta-hidroponica-de-san-patricio-del-chanar-que-transforma-la-educacion-tecnica-en-neuquen-4684193/"
     },
     {
       "scope": "local",
