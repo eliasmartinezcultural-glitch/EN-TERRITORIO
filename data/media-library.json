@@ -2,8 +2,63 @@
   "schemaVersion": "1.0",
   "updatedAt": "2027-01-02",
   "purpose": "Catálogo de producción multimedia y trazabilidad visual para EN TERRITORIO.",
-  "status": "No se incorporaron archivos fotográficos propios ni material de terceros con autorización documentada en esta actualización.",
-  "assets": [],
+  "status": "Biblioteca ampliada con imágenes remotas de publicaciones originales y atribución visible. La incorporación de imágenes de terceros en producción requiere revisar permisos y condiciones de reproducción.",
+  "assets": [
+    {
+      "id": "camera-anillo-digital-chanar",
+      "articleId": "anillo-digital-camaras-inteligencia-artificial-accesos-chanar",
+      "type": "image",
+      "url": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/Camaras-san-patricio-del-chanar.jpeg?crop=1&h=520&w=920",
+      "credit": "Diario Río Negro",
+      "caption": "Imagen de archivo ilustrativa publicada con la nota.",
+      "rightsStatus": "third_party_permission_not_confirmed"
+    },
+    {
+      "id": "invernaderos-vaca-muerta-presentacion",
+      "articleId": "proyecto-productivo-vaca-muerta-chanar-invernaderos-2026",
+      "type": "image",
+      "url": "https://hidrocarburos.energianeuquen.gob.ar/storage/uploads/WSBsQCDoNJOycEi0j9b809v7gEkeF2q1TxNxYHwE.jpg",
+      "credit": "Subsecretaría de Hidrocarburos de Neuquén",
+      "caption": "Presentación institucional de proyectos; no es una obra ejecutada.",
+      "rightsStatus": "public_source_attribution_permission_not_confirmed"
+    },
+    {
+      "id": "fruta-frio-alto-valle",
+      "articleId": "stock-fruta-frio-alto-valle-cosecha-2027",
+      "type": "image",
+      "url": "https://media.lmneuquen.com/p/ec0132180cefd49a27e1137a9261b59e/adjuntos/353/imagenes/008/472/0008472300/730x0/smart/image.png",
+      "credit": "+P / LM Neuquén",
+      "caption": "Imagen de contexto de fruta almacenada.",
+      "rightsStatus": "third_party_permission_not_confirmed"
+    },
+    {
+      "id": "monitoreo-agua-neuquen",
+      "articleId": "neuquen-monitoreo-agua-rios-lagos-verano-2027",
+      "type": "image",
+      "url": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/34/2913427_c8b65aad239193cbc1f3455c5d69a393e4af9af3cebd6c8c2bded8d18e87914c/md.webp",
+      "credit": "Neuquén Informa",
+      "caption": "Monitoreo de agua superficial en la provincia; no identifica un punto local.",
+      "rightsStatus": "public_source_attribution_permission_not_confirmed"
+    },
+    {
+      "id": "planificacion-obras-neuquen",
+      "articleId": "planificacion-regional-obras-neuquen-2027-impacto-local",
+      "type": "image",
+      "url": "https://cdn3.neuqueninforma.com.ar/s3i233/2026/12/neuqueninforma/images/02/91/31/2913140_1aadeb4ccdf39fd7cb768f820142ee8c5ae6fe0b2972337b942e469a2e1d5678/md.webp",
+      "credit": "Neuquén Informa",
+      "caption": "Imagen ilustrativa de obra pública provincial.",
+      "rightsStatus": "public_source_attribution_permission_not_confirmed"
+    },
+    {
+      "id": "epea3-hidroponia",
+      "articleId": "epea3-huerta-hidroponica-educacion-tecnica-chanar",
+      "type": "image",
+      "url": "https://www.rionegro.com.ar/wp-content/uploads/2026/08/hidroponia-2.jpg?w=1200",
+      "credit": "Diario Río Negro / Cecilia Maletti",
+      "caption": "Huerta hidropónica de la EPEA 3.",
+      "rightsStatus": "third_party_permission_not_confirmed"
+    }
+  ],
   "sourcingRules": [
     "Priorizar fotografías propias de la redacción con fecha, lugar, autor y consentimiento cuando corresponda.",
     "Para material institucional o de otros medios, confirmar permiso de reproducción o licencia antes de descargarlo o incrustarlo.",
