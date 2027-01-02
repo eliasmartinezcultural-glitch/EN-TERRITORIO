@@ -86,3 +86,13 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 - Las publicaciones actuales incluyen `media: []` porque todavía no hay fotografías locales autorizadas incorporadas al repositorio.
 - No se reutilizan fotografías de terceros sin autorización ni imágenes de archivo como si documentaran el hecho actual. Las imágenes de archivo deben llevar fecha y aclaración visible.
 - Los recursos gráficos de reemplazo se identifican expresamente como diseño editorial y no como fotografías documentales.
+
+
+## Versión 1.9 · 2 de enero de 2027
+- Se amplía la agenda hacia hechos regionales y provinciales con impacto posible en San Patricio del Chañar.
+- Se incorporan coberturas sobre el proyecto de polo de invernaderos mencionado para Chañar en la agenda de Vaca Muerta, el stock regional de fruta en frío, el monitoreo provincial de aguas y la planificación regional de obras.
+- Cada cobertura distingue el alcance local o regional, la etapa administrativa y los datos que todavía deben confirmarse.
+- Se incorpora fotografía de fuente original en seis publicaciones, con crédito, epígrafe, texto alternativo y enlace al origen. Las imágenes de contexto o archivo se identifican como tales.
+- Se amplía la biblioteca multimedia y el catálogo de fuentes regionales.
+- La portada incorpora un bloque independiente para noticias regionales y etiquetas de alcance.
+- No se presentan como hechos locales datos provinciales o regionales que no estén desagregados para San Patricio del Chañar.
