@@ -19,7 +19,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/generales/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-economia",
@@ -28,7 +30,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/economia/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-salud",
@@ -37,7 +41,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/salud/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-turismo",
@@ -46,7 +52,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/turismo/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-educacion",
@@ -55,7 +63,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/educacion/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-infraestructura",
@@ -64,7 +74,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/infraestructura/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-informa-rutas",
@@ -73,7 +85,9 @@
       "trust": "primary",
       "url": "https://www.neuqueninforma.gob.ar/",
       "feedUrl": "https://www.neuqueninforma.gob.ar/rss/rutas/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-actualidad",
@@ -82,7 +96,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/actualidad/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-latest",
@@ -91,7 +107,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/noticias/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-rionegro",
@@ -100,7 +118,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/rio-negro/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-deportes",
@@ -109,7 +129,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/deportes/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-turismo",
@@ -118,7 +140,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/turismo/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "noticiasnqn-energia",
@@ -127,7 +151,9 @@
       "trust": "secondary",
       "url": "https://www.noticiasnqn.com.ar/",
       "feedUrl": "https://www.noticiasnqn.com.ar/rss/energia/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "diariamente-neuquen",
@@ -136,7 +162,9 @@
       "trust": "secondary",
       "url": "https://www.diariamenteneuquen.com.ar/",
       "feedUrl": "https://www.diariamenteneuquen.com.ar/rss/noticias/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "diariamente-economia",
@@ -145,7 +173,9 @@
       "trust": "secondary",
       "url": "https://www.diariamenteneuquen.com.ar/",
       "feedUrl": "https://www.diariamenteneuquen.com.ar/rss/economia/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "laguardia-actualidad",
@@ -154,7 +184,9 @@
       "trust": "secondary",
       "url": "https://www.laguardiaweb.com/",
       "feedUrl": "https://www.laguardiaweb.com/rss/actualidad/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "laguardia-sociales",
@@ -163,7 +195,9 @@
       "trust": "secondary",
       "url": "https://www.laguardiaweb.com/",
       "feedUrl": "https://www.laguardiaweb.com/rss/sociales/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "laguardia-cultura",
@@ -172,7 +206,9 @@
       "trust": "secondary",
       "url": "https://www.laguardiaweb.com/",
       "feedUrl": "https://www.laguardiaweb.com/rss/cultura/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "laguardia-deportes",
@@ -181,7 +217,9 @@
       "trust": "secondary",
       "url": "https://www.laguardiaweb.com/",
       "feedUrl": "https://www.laguardiaweb.com/rss/deportes/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-al-instante-sociedad",
@@ -190,7 +228,9 @@
       "trust": "secondary",
       "url": "https://www.neuquenalinstante.com.ar/",
       "feedUrl": "https://www.neuquenalinstante.com.ar/rss/sociedad/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-al-instante-ciudad",
@@ -199,7 +239,9 @@
       "trust": "secondary",
       "url": "https://www.neuquenalinstante.com.ar/",
       "feedUrl": "https://www.neuquenalinstante.com.ar/rss/ciudad/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-al-instante-provinciales",
@@ -208,7 +250,9 @@
       "trust": "secondary",
       "url": "https://www.neuquenalinstante.com.ar/",
       "feedUrl": "https://www.neuquenalinstante.com.ar/rss/provinciales/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-al-instante-energia",
@@ -217,7 +261,9 @@
       "trust": "secondary",
       "url": "https://www.neuquenalinstante.com.ar/",
       "feedUrl": "https://www.neuquenalinstante.com.ar/rss/petroleo-y-energia/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-digital-regional",
@@ -226,7 +272,9 @@
       "trust": "secondary",
       "url": "https://www.neuquendigitalnoticias.com.ar/",
       "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/regionales/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-digital-produccion",
@@ -235,7 +283,9 @@
       "trust": "secondary",
       "url": "https://www.neuquendigitalnoticias.com.ar/",
       "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/produccion/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "neuquen-digital-turismo",
@@ -244,7 +294,9 @@
       "trust": "secondary",
       "url": "https://www.neuquendigitalnoticias.com.ar/",
       "feedUrl": "https://www.neuquendigitalnoticias.com.ar/rss/turismo/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "rionegrino",
@@ -253,7 +305,9 @@
       "trust": "secondary",
       "url": "https://rionegrino.com/",
       "feedUrl": "https://rionegrino.com/feed/",
-      "enabled": true
+      "enabled": true,
+      "verificationStatus": "legacy_feed_not_revalidated",
+      "verifiedOn": null
     },
     {
       "id": "economia-neuquen-chanar",
@@ -324,6 +378,279 @@
       "feedUrl": null,
       "enabled": false,
       "notes": "Leyes, sesiones, comisiones y decisiones legislativas."
+    },
+    {
+      "id": "municipalidad-nuestra-ciudad",
+      "name": "Municipalidad — Nuestra Ciudad",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://www.sanpatricio.gob.ar/nuestra",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "turismo",
+        "ambiente",
+        "cultura",
+        "deportes",
+        "historia"
+      ],
+      "notes": "Página institucional sobre balneario, Plaza de las Infancias, Chacra Municipal Valles del Chañar, Dique Compensador, Centro Cultural Erika Barión de Werro, Estadio Municipal, Parroquia y Puesto Chañar. Los datos son declaraciones municipales; verificar vigencia antes de publicar."
+    },
+    {
+      "id": "municipalidad-que-hacer",
+      "name": "Municipalidad — Qué hacer / Explora Chañar",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://www.sanpatricio.gob.ar/quehacer",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "turismo",
+        "produccion",
+        "gastronomia",
+        "naturaleza"
+      ],
+      "notes": "Circuito agroturístico, emprendimientos, kayak, avistaje de aves, pesca deportiva, Fiesta Provincial del Pelón y bodegas. La página puede contener datos históricos o desactualizados; confirmar con prestadores."
+    },
+    {
+      "id": "municipalidad-como-llegar",
+      "name": "Municipalidad — Cómo llegar",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://sanpatricio.gob.ar/llegar",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "transporte",
+        "rutas",
+        "logistica",
+        "territorio"
+      ],
+      "notes": "Contexto de RP 7, RP 8 y conectividad regional. No usar como fuente de estado de transitabilidad en tiempo real."
+    },
+    {
+      "id": "municipalidad-coordinacion-infraestructura",
+      "name": "Municipalidad — Secretaría de Coordinación e Infraestructura",
+      "type": "official_local",
+      "trust": "primary",
+      "url": "https://sanpatricio.gob.ar/sec-cordinacion",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "infraestructura",
+        "servicios",
+        "obras",
+        "contacto institucional"
+      ],
+      "notes": "Página institucional con área responsable y contacto público. Confirmar autoridades y teléfonos antes de republicarlos."
+    },
+    {
+      "id": "neuquen-educacion-chanar",
+      "name": "Educación Neuquén — archivo de menciones a Chañar",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuquen.edu.ar/tag/chanar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "educacion",
+        "infraestructura escolar",
+        "docentes",
+        "estudiantes"
+      ],
+      "notes": "Archivo de publicaciones oficiales sobre instituciones educativas de San Patricio del Chañar y zona. Un comunicado oficial informa la posición del organismo, no reemplaza voces de familias y comunidad educativa."
+    },
+    {
+      "id": "juzgado-electoral-padron",
+      "name": "Poder Judicial del Neuquén — Padrón electoral",
+      "type": "official_judicial",
+      "trust": "primary",
+      "url": "https://padron.jusneuquen.gov.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "elecciones",
+        "servicio ciudadano"
+      ],
+      "notes": "Consulta oficial del padrón definitivo para elecciones provinciales del 14/02/2027. No solicitar ni almacenar datos personales de lectores."
+    },
+    {
+      "id": "boletin-oficial-neuquen",
+      "name": "Boletín Oficial de la Provincia del Neuquén",
+      "type": "official_legal",
+      "trust": "primary",
+      "url": "https://boletinoficial.neuquen.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "normativa",
+        "decretos",
+        "ordenanzas publicadas",
+        "licitaciones",
+        "elecciones"
+      ],
+      "notes": "Fuente documental para normas y actos publicados. Verificar texto íntegro, fecha, autoridad emisora y vigencia."
+    },
+    {
+      "id": "economia-neuquen-ficha-chanar",
+      "name": "Ministerio de Economía — Informe municipal de San Patricio del Chañar",
+      "type": "official_data",
+      "trust": "primary",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "page_verified",
+      "coverage": [
+        "economia",
+        "poblacion",
+        "finanzas",
+        "produccion",
+        "indicadores"
+      ],
+      "notes": "Página que reúne informes municipales fechados. Citar siempre período, unidad, cobertura geográfica y fecha del documento; no mezclar series."
+    },
+    {
+      "id": "inta-informa-alto-valle",
+      "name": "INTA Informa — Alto Valle y Patagonia Norte",
+      "type": "official_science",
+      "trust": "primary",
+      "url": "https://intainforma.inta.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "fruticultura",
+        "sanidad vegetal",
+        "riego",
+        "tecnologia agropecuaria",
+        "poscosecha"
+      ],
+      "notes": "Fuente técnica y científica regional. Los resultados del Alto Valle no deben atribuirse automáticamente a una chacra o al ejido de Chañar sin evidencia específica."
+    },
+    {
+      "id": "uncoma-investigacion",
+      "name": "Universidad Nacional del Comahue — Investigación",
+      "type": "university",
+      "trust": "primary",
+      "url": "https://uncoma.edu.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "ambiente",
+        "agua",
+        "sociedad",
+        "educacion",
+        "territorio"
+      ],
+      "notes": "Fuente académica para contextualizar temas regionales. Identificar autores, fecha, escala espacial y límites de cada investigación."
+    },
+    {
+      "id": "centropyme-adeneu",
+      "name": "Centro PyME-ADENEU — Cadena de Valor Neuquina",
+      "type": "official_economic",
+      "trust": "primary",
+      "url": "https://cadenavalorneuquina.adeneu.com.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "pymes",
+        "proveedores",
+        "empleo",
+        "emprendimientos",
+        "cadenas de valor"
+      ],
+      "notes": "Herramienta para contexto empresarial y productivo. No confirma por sí sola que una empresa esté habilitada, activa o disponible en Chañar."
+    },
+    {
+      "id": "diario-rio-negro-chanar",
+      "name": "Diario Río Negro — cobertura de San Patricio del Chañar",
+      "type": "regional_media",
+      "trust": "secondary",
+      "url": "https://www.rionegro.com.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "sociedad",
+        "politica",
+        "produccion",
+        "educacion",
+        "economia",
+        "region"
+      ],
+      "notes": "Medio regional con cobertura local. Usar como fuente secundaria y abrir siempre la nota original para comprobar fecha, autoría y contexto."
+    },
+    {
+      "id": "chanar-digital",
+      "name": "Chañar Digital",
+      "type": "local_media",
+      "trust": "secondary",
+      "url": "https://www.chanardigital.com.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "sociedad",
+        "deportes",
+        "politica",
+        "servicios",
+        "cultura"
+      ],
+      "notes": "Medio local útil para detectar agenda, entrevistas y temas comunitarios. Distinguir noticias, entrevistas, columnas y editoriales."
+    },
+    {
+      "id": "neuquen-informa",
+      "name": "Neuquén Informa — Gobierno de la Provincia",
+      "type": "official_provincial",
+      "trust": "primary",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "feedUrl": null,
+      "enabled": false,
+      "verifiedOn": "2027-01-01",
+      "verificationStatus": "site_verified",
+      "coverage": [
+        "obras",
+        "salud",
+        "educacion",
+        "produccion",
+        "turismo",
+        "energia",
+        "servicios"
+      ],
+      "notes": "Fuente oficial provincial. Confirmar siempre si la información se refiere específicamente a Chañar, a otra localidad o a una política de alcance provincial."
     }
-  ]
+  ],
+  "updatedAt": "2027-01-01",
+  "sourcePolicy": {
+    "hierarchy": [
+      "Primaria documental: leyes, decretos, boletines, presupuestos, resoluciones, estadísticas y documentos oficiales.",
+      "Primaria operativa: organismos responsables, instituciones, escuelas, clubes, prestadores y protagonistas directos.",
+      "Secundaria periodística: medios locales y regionales con nota original, fecha, autoría y atribución.",
+      "Técnica/académica: INTA, universidades y especialistas para explicar procesos y revisar afirmaciones."
+    ],
+    "verificationRule": "La condición de fuente primaria no garantiza que una comunicación sea completa o independiente. En controversias, reclamos o impactos, sumar voces afectadas y documentación adicional.",
+    "feedCaution": "Los feeds heredados del catálogo no fueron revalidados en esta actualización. verificationStatus=legacy_feed_not_revalidated significa que no debe suponerse que el endpoint RSS continúa operativo. Las fuentes manuales nuevas están identificadas por su estado de verificación web."
+  }
 }
