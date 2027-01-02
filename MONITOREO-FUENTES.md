@@ -44,3 +44,9 @@ En repositorios públicos, GitHub puede desactivar los workflows programados lue
 
 ## Límites y mantenimiento
 El sistema usa Python estándar, sin servicios externos pagos ni claves API. Los sitios pueden cambiar sus feeds, bloquear solicitudes o publicar títulos sin contexto suficiente. Revisar periódicamente los registros de Actions y actualizar el catálogo. La base de conocimiento contiene contexto fechado: no convertir antecedentes históricos en datos actuales.
+
+
+## Ampliación editorial 1.7
+El catálogo `data/sources.json` ahora distingue fuentes verificadas en consulta web de feeds heredados pendientes de revalidación. Un sitio puede ser fuente útil aunque no disponga de RSS; esas páginas se consultan manualmente y no se consideran monitoreadas automáticamente.
+
+Se agregaron carpetas editoriales en `data/editorial-dossiers.json` y un plan maestro en `data/coverage-plan.json`. Son herramientas internas: no constituyen noticias publicadas ni hechos confirmados. Cada tema requiere investigación, fuentes, derecho a respuesta y actualización de su estado.
