@@ -1,5 +1,152 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": null,
-  "articles": []
+  "updatedAt": "2027-01-01",
+  "articles": [
+    {
+      "id": "san-patricio-del-chanar-elecciones-municipales-14-febrero-2027",
+      "status": "published",
+      "section": "politica",
+      "publishedAt": "2026-11-10",
+      "title": "San Patricio del Chañar irá a las urnas el 14 de febrero de 2027",
+      "subtitle": "La convocatoria oficial establece la renovación de la Intendencia, la Viceintendencia y siete bancas del Concejo Deliberante para el período 2027–2031.",
+      "summary": "El Decreto Municipal 1744/2026 convocó a elecciones ordinarias en la localidad para el 14 de febrero de 2027.",
+      "body": "San Patricio del Chañar celebrará elecciones municipales el domingo 14 de febrero de 2027. La convocatoria quedó establecida mediante el Decreto Municipal 1744/2026, fechado el 10 de noviembre de 2026 y publicado en el Boletín Oficial de la Provincia del Neuquén.\n\nDe acuerdo con el texto oficial, la elección comprende los cargos de intendente y viceintendente, además de siete concejales titulares y siete suplentes. Las nuevas autoridades asumirán para el período de gobierno 2027–2031.\n\nLa fecha y los cargos en disputa surgen de la norma municipal publicada oficialmente. La presentación de listas, su oficialización y las novedades del calendario electoral deben seguirse a través de las autoridades electorales competentes.",
+      "sourceName": "Boletín Oficial de la Provincia del Neuquén · Decreto Municipal 1744/2026",
+      "sourceUrl": "https://boletinoficial.neuquen.gob.ar/BoletinDetalle?Id=1981",
+      "tags": [
+        "elecciones municipales",
+        "calendario electoral",
+        "concejo deliberante",
+        "2027"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    },
+    {
+      "id": "diez-candidaturas-intendencia-chanar-elecciones-2027",
+      "status": "published",
+      "section": "politica",
+      "publishedAt": "2026-12-18",
+      "title": "Diez candidaturas se presentaron para disputar la Intendencia de Chañar",
+      "subtitle": "La cobertura periodística sobre el cierre de listas describió una oferta electoral amplia para los comicios municipales del 14 de febrero.",
+      "summary": "Un relevamiento publicado el 18 de diciembre informó diez postulaciones a la Intendencia. La oficialización definitiva de las listas corresponde a la autoridad electoral.",
+      "body": "San Patricio del Chañar se encamina a las elecciones municipales del 14 de febrero de 2027 con una oferta electoral de diez postulaciones a la Intendencia, según informó Diario Neuquino el 18 de diciembre de 2026.\n\nLa cobertura identificó candidaturas de Gonzalo Núñez, Silvana Cerda, Ramón Soto, Lucas Werro, Margarita Bravo, Jhonatan Lagos, Mario Alberto Dos Santos, Carlos Méndez, Alfredo Rivero y Francisca Navarrete. El artículo también señaló que las candidaturas quedaban sujetas a las instancias de oficialización previstas por la Justicia Electoral.\n\nLa cantidad de postulantes y sus espacios políticos se presentan aquí como información publicada por ese medio, no como certificación independiente de la oficialización de cada lista. Para conocer resoluciones, cambios o confirmaciones posteriores, corresponde consultar a la autoridad electoral.",
+      "sourceName": "Diario Neuquino · cobertura del 18 de diciembre de 2026",
+      "sourceUrl": "https://diarioneuquino.com.ar/elecciones-2027-diez-candidatos-disputaran-la-intendencia-de-san-patricio-del-chanar-en-febrero/",
+      "tags": [
+        "elecciones 2027",
+        "candidaturas",
+        "municipio",
+        "listas electorales"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    },
+    {
+      "id": "provincia-adjudico-centro-deportivo-comunitario-chanar",
+      "status": "published",
+      "section": "sociedad",
+      "publishedAt": "2026-10-09",
+      "title": "La Provincia adjudicó el nuevo Centro Deportivo Comunitario de Chañar",
+      "subtitle": "La obra fue adjudicada por más de 4.360 millones de pesos y contempla un edificio de 1.500 metros cuadrados cubiertos.",
+      "summary": "El proyecto prevé un salón de usos múltiples, cancha, espacios flexibles, playones exteriores y áreas recreativas. El plazo de ejecución informado fue de 365 días corridos.",
+      "body": "El Gobierno de Neuquén informó el 9 de octubre de 2026 la adjudicación de la obra del nuevo Centro Deportivo Comunitario de San Patricio del Chañar. Según la comunicación oficial, el contrato fue adjudicado a Blackhall Construcciones SRL por 4.360.200.000 pesos, con un plazo de ejecución de 365 días corridos.\n\nEl proyecto contempla un edificio de 1.500 metros cuadrados cubiertos. Entre sus espacios se prevén un salón de usos múltiples con cancha de 15 por 28 metros y gradas retráctiles para 400 personas, un salón flexible, cocina, áreas administrativas, sanitarios y sala de máquinas.\n\nEl diseño también incluye playones deportivos exteriores, juegos, estacionamiento, veredas, rampas, parquización e iluminación. La adjudicación y las características consignadas corresponden a la información difundida por el Gobierno provincial; el avance físico y los plazos efectivos requieren seguimiento de obra actualizado.",
+      "sourceName": "Neuquén Informa · Gobierno de la Provincia del Neuquén",
+      "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
+      "tags": [
+        "infraestructura",
+        "deporte comunitario",
+        "obra pública",
+        "espacios públicos"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    },
+    {
+      "id": "recorrida-provincial-obras-epet26-viviendas-chanar",
+      "status": "published",
+      "section": "educacion",
+      "publishedAt": "2026-11-24",
+      "title": "La recorrida provincial puso el foco en educación y vivienda en Chañar",
+      "subtitle": "En noviembre se supervisaron la obra de la EPET 26, un plan de diez viviendas y los terrenos previstos para nuevos proyectos habitacionales y deportivos.",
+      "summary": "La visita oficial del 24 de noviembre incluyó obras en ejecución y proyectos anunciados para San Patricio del Chañar. No todos se encontraban en la misma etapa.",
+      "body": "El Gobierno de Neuquén informó que el 24 de noviembre de 2026 el gobernador Rolando Figueroa recorrió distintas obras y predios de San Patricio del Chañar. La agenda incluyó la construcción del nuevo edificio de la EPET 26, un plan de diez viviendas y los terrenos destinados a un Centro Deportivo Comunitario y a un complejo habitacional para personas mayores.\n\nSobre la EPET 26, la comunicación provincial describió un establecimiento de más de 5.000 metros cuadrados, destinado a ampliar la infraestructura educativa y reemplazar aulas modulares. También se informó que el plan de diez viviendas estaba próximo a inaugurarse al momento de la recorrida.\n\nEn cuanto al proyecto para personas mayores, la Provincia mencionó 32 unidades habitacionales y un Centro de Día. Se trata de una iniciativa proyectada, con características y plazos que deberán actualizarse a medida que avance su ejecución.\n\nLa distinción entre obras en construcción, viviendas próximas a inaugurarse y proyectos previstos es central para seguir el estado real de cada intervención.",
+      "sourceName": "Neuquén Informa · Gobierno de la Provincia del Neuquén",
+      "sourceUrl": "https://www.neuqueninforma.com.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno",
+      "tags": [
+        "EPET 26",
+        "infraestructura educativa",
+        "vivienda",
+        "obras públicas"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    },
+    {
+      "id": "epen-suministro-electrico-54-lotes-costa-verde-picada-3",
+      "status": "published",
+      "section": "servicios",
+      "publishedAt": "2026-09-07",
+      "title": "Habilitaron el suministro eléctrico para 54 lotes de Costa Verde",
+      "subtitle": "La intervención del EPEN alcanzó un sector del barrio Costa Verde, en Picada 3, e incluyó nuevas líneas, una subestación y alumbrado público.",
+      "summary": "La Provincia informó que la infraestructura eléctrica quedó habilitada el 7 de septiembre de 2026. La inversión comunicada fue de 155,9 millones de pesos.",
+      "body": "El Ente Provincial de Energía del Neuquén (EPEN) finalizó y habilitó la infraestructura necesaria para brindar suministro eléctrico a 54 lotes del barrio Costa Verde, en Picada 3, San Patricio del Chañar. La novedad fue comunicada por el Gobierno provincial el 7 de septiembre de 2026.\n\nSegún el parte oficial, los trabajos incluyeron 1.070 metros de línea de media tensión trifásica, una subestación transformadora de 200 kVA y las instalaciones de distribución hacia los lotes. También se incorporaron 13 artefactos LED para alumbrado público.\n\nLa inversión total informada fue de 155.943.580 pesos. El Gobierno señaló que el EPEN aportó la mano de obra y que el municipio contribuyó con los materiales.\n\nLa información corresponde a la habilitación anunciada en esa fecha. Para conocer la situación actual del servicio, eventuales nuevas conexiones o ampliaciones, se necesita una actualización del organismo prestador.",
+      "sourceName": "Neuquén Informa · Gobierno de la Provincia del Neuquén",
+      "sourceUrl": "https://www.neuqueninforma.gob.ar/noticias/2026/09/07/263324-se-habilito-el-suministro-electrico-para-54-lotes-en-san-patricio-del-chanar",
+      "tags": [
+        "EPEN",
+        "electricidad",
+        "Costa Verde",
+        "Picada 3",
+        "servicios públicos"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    },
+    {
+      "id": "epea3-huerta-hidroponica-educacion-tecnica-chanar",
+      "status": "published",
+      "section": "educacion",
+      "publishedAt": "2026-08-14",
+      "title": "La EPEA 3 impulsa una huerta hidropónica que une ciencia y producción",
+      "subtitle": "El proyecto escolar integra tecnología, aprendizaje agropecuario y trabajo colaborativo con instituciones y actores del territorio.",
+      "summary": "La experiencia, presentada en agosto de 2026, comenzó con estudiantes de cuarto año y busca ampliar su alcance dentro de la comunidad educativa.",
+      "body": "La Escuela Provincial de Enseñanza Agrotécnica N.º 3 de San Patricio del Chañar puso en marcha una huerta hidropónica que combina formación técnica, ciencia y producción. La experiencia fue presentada en agosto de 2026 y fue difundida por Diario Río Negro.\n\nDe acuerdo con el informe periodístico, la iniciativa comenzó a gestarse durante 2025 y se puso en práctica con la participación inicial de 27 estudiantes de cuarto año y un equipo docente. El municipio facilitó la instalación de un invernadero y el proyecto recibió acompañamiento de Enseñá por Argentina y de otras instituciones y empresas.\n\nLa hidroponía permite cultivar sin suelo mediante soluciones nutritivas que circulan en agua. En el ámbito escolar, la experiencia propone trabajar sobre planificación, observación, tecnología y seguimiento permanente de los cultivos.\n\nEl artículo señaló que la escuela buscaba ampliar el uso formativo del espacio hacia otros cursos. Ese objetivo fue expresado en 2026 y su grado de avance durante el ciclo lectivo 2027 deberá confirmarse con la institución.",
+      "sourceName": "Diario Río Negro · Elena Egea",
+      "sourceUrl": "https://www.rionegro.com.ar/sociedad/asi-funciona-la-huerta-hidroponica-de-san-patricio-del-chanar-que-transforma-la-educacion-tecnica-en-neuquen-4684193/",
+      "tags": [
+        "EPEA 3",
+        "hidroponía",
+        "educación técnica",
+        "producción",
+        "ciencia"
+      ],
+      "author": "Redacción EN TERRITORIO",
+      "updatedAt": null,
+      "imageUrl": null,
+      "imageAlt": null,
+      "imageCredit": null,
+      "featured": false
+    }
+  ]
 }
