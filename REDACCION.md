@@ -100,3 +100,7 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 
 ## Versión 1.10 · ajuste de publicación visual
 Se actualiza el identificador de caché del sitio tras los últimos cambios de portada, créditos de imagen y filtros de noticias con fotografía.
+
+
+## Versión 1.11 · portada visual final de esta etapa
+La noticia destacada se selecciona entre publicaciones con fotografía disponible; la portada y el bloque regional priorizan notas con imágenes cargadas y crédito. Se corrigió la limpieza de marcas de énfasis en el cuerpo de las noticias.
