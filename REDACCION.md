@@ -62,3 +62,10 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 - La búsqueda funciona sobre las publicaciones públicas descargadas en el navegador.
 - No se recopilan datos personales ni se envían formularios a servidores.
 - El contenido se sirve como archivos estáticos y no requiere hosting pago.
+
+
+## Versión 1.6 · 1 de enero de 2027
+- Primera tanda de cinco publicaciones locales y de interés directo para San Patricio del Chañar.
+- Cada noticia incluye un resumen amplio, atribución del medio original y enlace directo mediante el botón «Ir a la noticia completa».
+- Las piezas de opinión se identifican como editoriales y se distinguen de los informes y datos comprobables.
+- No se incorporaron fotografías no verificadas ni imágenes genéricas como si fueran locales.
