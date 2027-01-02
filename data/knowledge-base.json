@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Banco de información territorial — San Patricio del Chañar",
+  "purpose": "Contexto de referencia para reconocer noticias, interpretar menciones territoriales y evitar confundir antecedentes con novedades.",
+  "updatedAt": "2027-01-01",
+  "editorialWarning": "Los datos históricos no deben presentarse como cifras actuales. Antes de publicar números, autoridades, obras, presupuestos, estados de ejecución o fechas, verificar la fuente primaria y su vigencia.",
+  "locality": {
+    "officialName": "San Patricio del Chañar",
+    "province": "Neuquén",
+    "country": "Argentina",
+    "region": [
+      "Patagonia",
+      "Alto Valle del río Neuquén",
+      "Región Vaca Muerta"
+    ],
+    "routes": [
+      "Ruta Provincial 7",
+      "Ruta Provincial 8"
+    ],
+    "municipalWebsite": "https://www.sanpatricio.gob.ar/",
+    "geographicContext": "Localidad del este de la provincia del Neuquén, vinculada territorial y económicamente con el corredor del río Neuquén, el Alto Valle y el área de Vaca Muerta.",
+    "sourceUrls": [
+      "https://www.sanpatricio.gob.ar/llegar",
+      "https://www.argentina.gob.ar/sites/default/files/estudios_estrategicos_para_el_desarrollo_territorial_de_la_region_de_vacamuerta.pdf"
+    ]
+  },
+  "background": [
+    {
+      "topic": "Historia y crecimiento urbano",
+      "facts": [
+        "El crecimiento urbano y demográfico de San Patricio del Chañar fue analizado en estudios territoriales nacionales sobre la Región Vaca Muerta.",
+        "Un estudio oficial publicado por el Estado nacional describe expansión de la huella urbana entre 1986 y 2010; esas cifras son históricas y no deben usarse como población actual."
+      ],
+      "source": "Estudios Estratégicos para el Desarrollo Territorial de la Región de Vaca Muerta",
+      "url": "https://www.argentina.gob.ar/sites/default/files/estudios_estrategicos_para_el_desarrollo_territorial_de_la_region_de_vacamuerta.pdf",
+      "dateContext": "Documento histórico; consultar censo vigente para población actual."
+    },
+    {
+      "topic": "Matriz productiva",
+      "facts": [
+        "La localidad tiene una trayectoria agrícola y frutícola y desarrolló un polo vitivinícola.",
+        "Fuentes regionales describen diversificación hacia cerezas, olivos, pasturas, frutos secos y elaboración de alimentos; cada rubro y sus superficies deben actualizarse con datos oficiales."
+      ],
+      "source": "Diario Río Negro, San Patricio del Chañar y su reinvención productiva constante",
+      "url": "https://www.rionegro.com.ar/sociedad/san-patricio-del-chanar-y-su-reinvencion-productiva-constante/",
+      "dateContext": "Artículo del 21-05-2025; cifras corresponden al contexto publicado."
+    },
+    {
+      "topic": "Viticultura y bodegas",
+      "facts": [
+        "San Patricio del Chañar es uno de los núcleos de la vitivinicultura neuquina y concentra bodegas y viñedos de la región.",
+        "La ruta del vino y las experiencias en bodegas constituyen un eje de turismo, cultura, gastronomía y producción."
+      ],
+      "source": "Diario Río Negro e Infobae",
+      "url": "https://www.rionegro.com.ar/sociedad/san-patricio-del-chanar-y-su-reinvencion-productiva-constante/",
+      "relatedUrl": "https://www.infobae.com/tendencias/2023/03/19/la-otra-ruta-del-vino-el-gran-crecimiento-de-las-bodegas-neuquinas/",
+      "dateContext": "No reutilizar cantidades de hectáreas, bodegas o producción sin actualización."
+    },
+    {
+      "topic": "Logística y conectividad",
+      "facts": [
+        "El sitio municipal identifica la RP 7 y la RP 8 como corredores relevantes para circulación y logística.",
+        "La localidad se vincula con el acceso al área de Vaca Muerta y con el corredor Neuquén-Añelo."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar",
+      "url": "https://www.sanpatricio.gob.ar/llegar",
+      "dateContext": "Contexto territorial; verificar estado de rutas con organismos competentes."
+    },
+    {
+      "topic": "Relación con Vaca Muerta",
+      "facts": [
+        "La actividad hidrocarburífera y la expansión de Vaca Muerta influyen en logística, empleo, vivienda, servicios, infraestructura y planificación territorial de la región.",
+        "La cobertura debe analizar impactos locales y contrastar perspectivas productivas, comunitarias, ambientales y de servicios."
+      ],
+      "source": "Estudios Estratégicos para el Desarrollo Territorial de la Región de Vaca Muerta",
+      "url": "https://www.argentina.gob.ar/sites/default/files/estudios_estrategicos_para_el_desarrollo_territorial_de_la_region_de_vacamuerta.pdf",
+      "dateContext": "Contexto estructural, no novedad por sí mismo."
+    },
+    {
+      "topic": "Turismo e identidad",
+      "facts": [
+        "La Municipalidad dispone de una sección Explora Chañar con información de identidad, cómo llegar, actividades, alojamiento y gastronomía.",
+        "El calendario municipal y las publicaciones oficiales pueden aportar pistas sobre fiestas, eventos, ferias, actividades culturales y deportivas."
+      ],
+      "source": "Municipalidad de San Patricio del Chañar",
+      "url": "https://www.sanpatricio.gob.ar/",
+      "dateContext": "Verificar cada fecha y edición de evento antes de difundir."
+    },
+    {
+      "topic": "Desarrollo económico y datos",
+      "facts": [
+        "El Ministerio de Economía, Producción e Industria de Neuquén publica informes específicos del municipio, con documentos fechados que pueden servir como base para indicadores locales.",
+        "Los informes deben citarse con su período de referencia y no mezclarse con datos de años distintos."
+      ],
+      "source": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "url": "https://www.economianqn.gob.ar/municipios/contenido/san-patricio-del-chanar",
+      "dateContext": "Consultar el informe más reciente disponible."
+    }
+  ],
+  "nearbyAreas": [
+    "Añelo",
+    "Vista Alegre",
+    "Centenario",
+    "Campo Grande",
+    "Barda del Medio",
+    "Contralmirante Cordero",
+    "Neuquén capital",
+    "Centenario",
+    "El Chañar",
+    "Paraje rural y chacras del ejido"
+  ],
+  "coverageLines": [
+    "vida barrial y comunitaria",
+    "gestión e instituciones públicas",
+    "empleo y actividad económica",
+    "fruticultura y vitivinicultura",
+    "chacras y producción agroalimentaria",
+    "industria, energía y logística",
+    "infraestructura y obra pública",
+    "rutas, transporte y conectividad",
+    "escuelas, formación y estudiantes",
+    "salud y prevención",
+    "clubes y deportes",
+    "música, danza, teatro y artes visuales",
+    "historia, patrimonio y memoria local",
+    "turismo, bodegas y gastronomía",
+    "ambiente, agua, riego y territorio",
+    "comercio y emprendimientos",
+    "agenda, ferias y eventos",
+    "servicios y trámites de interés público"
+  ],
+  "sourcePolicy": {
+    "primary": [
+      "Municipalidad de San Patricio del Chañar",
+      "Gobierno de la Provincia del Neuquén",
+      "Ministerios y organismos provinciales",
+      "INDEC",
+      "Universidad Nacional del Comahue",
+      "INTA",
+      "Centro PyME-ADENEU",
+      "organismos públicos con competencia directa"
+    ],
+    "secondary": [
+      "medios periodísticos regionales con autoría, fecha y enlace verificable"
+    ],
+    "rule": "La fuente primaria confirma datos oficiales; los medios regionales sirven para detectar temas y contrastar. Un comunicado oficial no reemplaza la verificación independiente cuando hay controversia."
+  }
+}
