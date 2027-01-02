@@ -340,7 +340,7 @@
       "imageAlt": "Funcionarios y representantes empresariales reunidos durante la presentación de proyectos productivos y de reúso de agua para Neuquén.",
       "imageCredit": "Foto: Subsecretaría de Hidrocarburos de Neuquén. Imagen del acto de presentación; no corresponde a una obra ejecutada en Chañar.",
       "imageSourceUrl": "https://hidrocarburos.energianeuquen.gob.ar/noticia/302",
-      "featured": true,
+      "featured": false,
       "media": [
         {
           "type": "image",
@@ -377,7 +377,7 @@
       "imageAlt": "Cámaras frigoríficas con peras y manzanas almacenadas para su conservación.",
       "imageCredit": "Foto publicada por +P / LM Neuquén. Imagen de contexto sobre almacenamiento frutícola; no corresponde a un establecimiento identificado de Chañar.",
       "imageSourceUrl": "https://masp.lmneuquen.com/fruticultura/peras-y-manzanas-rio-negro-acumula-66616-toneladas-frio-antes-la-cosecha-n1266833",
-      "featured": false,
+      "featured": true,
       "media": [
         {
           "type": "image",
