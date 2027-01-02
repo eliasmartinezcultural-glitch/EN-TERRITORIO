@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "sections": [
+    {
+      "slug": "sociedad",
+      "name": "Sociedad",
+      "number": "01",
+      "description": "La vida cotidiana, las instituciones, los barrios y las personas que construyen la comunidad."
+    },
+    {
+      "slug": "politica",
+      "name": "Política",
+      "number": "02",
+      "description": "Decisiones públicas, gestión, instituciones y asuntos de interés ciudadano."
+    },
+    {
+      "slug": "economia",
+      "name": "Economía",
+      "number": "03",
+      "description": "Comercio, empleo, actividad económica y dinámicas del territorio."
+    },
+    {
+      "slug": "produccion",
+      "name": "Producción",
+      "number": "04",
+      "description": "Chacras, industrias, trabajo, innovación y desarrollo productivo."
+    },
+    {
+      "slug": "cultura",
+      "name": "Cultura",
+      "number": "05",
+      "description": "Arte, música, danza, literatura, patrimonio y expresiones locales."
+    },
+    {
+      "slug": "deportes",
+      "name": "Deportes",
+      "number": "06",
+      "description": "Clubes, disciplinas, deportistas, competencias y vida deportiva."
+    },
+    {
+      "slug": "educacion",
+      "name": "Educación",
+      "number": "07",
+      "description": "Escuelas, formación, estudiantes y comunidad educativa."
+    },
+    {
+      "slug": "salud",
+      "name": "Salud",
+      "number": "08",
+      "description": "Prevención, campañas, servicios y bienestar comunitario."
+    },
+    {
+      "slug": "ambiente",
+      "name": "Ambiente",
+      "number": "09",
+      "description": "Territorio, agua, naturaleza y sostenibilidad."
+    },
+    {
+      "slug": "turismo",
+      "name": "Turismo",
+      "number": "10",
+      "description": "Lugares, experiencias, identidad, patrimonio y visitantes."
+    },
+    {
+      "slug": "servicios",
+      "name": "Servicios",
+      "number": "11",
+      "description": "Información útil, trámites, transporte, agenda y vida cotidiana."
+    },
+    {
+      "slug": "region",
+      "name": "Región",
+      "number": "12",
+      "description": "Hechos regionales que tienen impacto o relevancia para San Patricio del Chañar."
+    }
+  ]
+}
