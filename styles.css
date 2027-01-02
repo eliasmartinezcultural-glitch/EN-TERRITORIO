@@ -250,3 +250,30 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
 .article-source-meta{margin-top:0;margin-bottom:4px}
 .card-media .photo-pending-label{box-shadow:0 2px 10px rgba(0,0,0,.12)}
 @media(max-width:520px){.photo-pending-label{font-size:7px;padding:5px 6px;left:8px;top:8px}}
+
+/* EN TERRITORIO 1.13 · jerarquía de portada, transparencia y navegación editorial */
+.ticker-wrap{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:stretch;margin-top:18px;margin-bottom:12px;background:#172b3a;color:#fff;min-height:54px}
+.ticker-label{display:flex;align-items:center;padding:0 17px;background:#a9583f;font-size:9px;font-weight:900;letter-spacing:.14em;white-space:nowrap}
+.headline-ticker{display:flex;align-items:center;gap:26px;overflow-x:auto;padding:10px 18px;scrollbar-width:thin}
+.ticker-item{display:flex;align-items:center;gap:9px;min-width:max-content;font-size:11px}
+.ticker-section{color:#e4a98e;font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.ticker-item a{color:#fff;text-decoration:none;font-weight:650}.ticker-item a:hover{text-decoration:underline}
+.coverage-band{background:#e8e5dc;padding:54px 0 46px;margin:45px 0}
+.coverage-heading{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
+.coverage-heading h2{font:600 clamp(28px,4vw,43px)/1.08 var(--serif);letter-spacing:-.035em;max-width:600px;margin:0}
+.coverage-heading>p{color:#64747a;font-size:13px;line-height:1.75;max-width:460px;margin:0 0 4px}
+.coverage-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px;border-top:1px solid #c9c7bd;border-bottom:1px solid #c9c7bd}
+.coverage-stat{padding:20px 16px 20px 0;display:flex;flex-direction:column;gap:5px}
+.coverage-stat strong{font:600 38px/1 var(--serif);color:#243d4b}.coverage-stat span{font-size:10px;color:#65747a;letter-spacing:.04em}
+.topic-radar{display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;align-items:center;margin-top:30px}
+.topic-radar h3{font:600 21px/1.15 var(--serif);margin:0}.topic-chips{display:flex;flex-wrap:wrap;gap:9px}
+.topic-chip{display:inline-flex;align-items:center;gap:8px;border:1px solid #c7c5ba;background:#f7f5ef;padding:8px 11px}
+.topic-chip a{font-size:11px;color:#273f4b;text-decoration:none;font-weight:700}.topic-chip small{font-size:9px;color:#8b6a58}
+.coverage-dossier{max-width:850px;margin:24px auto 25px;padding:18px 20px;background:#f0eee8;border-top:2px solid #b36a4c}
+.dossier-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.dossier-grid>div{display:flex;flex-direction:column;gap:5px}.dossier-grid span{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#7a8586}
+.dossier-grid strong{font-size:11px;line-height:1.45;color:#263e49}
+.article-topic-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}.article-topic-tags a{font-size:10px;text-decoration:none;color:#86543f;border:1px solid #d9c6b9;padding:5px 8px}
+.follow-up-note{max-width:790px;margin:28px auto;padding:18px 20px;background:#edf0ed;border-left:3px solid #59746f}
+.follow-up-note strong{font:600 18px var(--serif);color:#29434c}.follow-up-note p{font-size:12px;line-height:1.7;color:#5e6d70;margin:7px 0 0}
+@media(max-width:760px){.coverage-heading,.topic-radar{grid-template-columns:1fr;gap:15px}.coverage-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.coverage-stat{padding:16px 8px 16px 0}.coverage-stat strong{font-size:32px}.dossier-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ticker-wrap{grid-template-columns:1fr;gap:0}.ticker-label{min-height:30px}.headline-ticker{min-height:48px}.coverage-band{padding:38px 0;margin:32px 0}}
