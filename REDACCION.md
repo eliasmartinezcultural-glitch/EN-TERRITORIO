@@ -1,5 +1,5 @@
 # EN TERRITORIO — Guía editorial y carga de publicaciones
-Versión del esquema: 1.0 · Sitio: EN TERRITORIO 1.5
+Versión del esquema: 1.0 · Sitio: EN TERRITORIO 1.7
 
 ## Principio de publicación única
 Cada noticia se registra una sola vez en `data/news.json`. Portada, sección, búsqueda, archivo y artículo individual consultan ese registro. No se deben copiar noticias a archivos separados ni escribir titulares manualmente en las plantillas.
@@ -69,3 +69,11 @@ Separar noticia, opinión, comunicación institucional, agenda y servicio. Ident
 - Cada noticia incluye un resumen amplio, atribución del medio original y enlace directo mediante el botón «Ir a la noticia completa».
 - Las piezas de opinión se identifican como editoriales y se distinguen de los informes y datos comprobables.
 - No se incorporaron fotografías no verificadas ni imágenes genéricas como si fueran locales.
+
+
+## Versión 1.7 · 1 de enero de 2027
+- Se amplió el catálogo de fuentes con páginas institucionales locales, fuentes judiciales/electorales, datos económicos, educación, ciencia y medios regionales.
+- Se incorporó estado de verificación de fuentes; los RSS heredados quedaron marcados como no revalidados y no deben asumirse operativos.
+- Se amplió el banco de información territorial con activos locales, educación, turismo, producción y metodología de cobertura.
+- Se crearon `data/editorial-dossiers.json` con 15 carpetas de investigación y `data/coverage-plan.json` con banco de temas, calendario estacional y estándares de publicación.
+- No se agregaron notas públicas: las carpetas son material interno de planificación, no noticias confirmadas.
