@@ -4,7 +4,7 @@ const text=(tag,value,className)=>{const el=document.createElement(tag);if(class
 const safeUrl=value=>{try{const u=new URL(value,location.href);return ["http:","https:"].includes(u.protocol)?u.href:null;}catch{return null;}};
 const slugify=value=>String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const formatDate=value=>{const d=new Date(value+"T12:00:00");return Number.isNaN(d.getTime())?value:new Intl.DateTimeFormat("es-AR",{day:"numeric",month:"long",year:"numeric"}).format(d);};
-const published=articles=>(articles||[]).filter(a=>a&&a.status==="published"&&a.id&&a.title&&a.section&&a.publishedAt);
+const published=articles=>(articles||[]).filter(a=>a&&a.status==="published"&&a.id&&a.title&&a.section&&a.publishedAt&&a.summary&&a.body&&a.sourceName&&safeUrl(a.sourceUrl));
 const ordered=articles=>[...articles].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
 const mediaItems=article=>Array.isArray(article.media)?article.media.filter(m=>m&&m.type==="image"&&safeUrl(m.url)):[];
 
@@ -17,11 +17,11 @@ function photo(article,variant="card"){
 function card(article,sections){
  const a=document.createElement("article");a.className="article-card";const link=document.createElement("a");link.className="article-card-link";link.href="noticia.html?id="+encodeURIComponent(article.id);
  const media=document.createElement("div");media.className="card-media";media.append(photo(article));
- if(article.imageCredit){const credit=text("span",article.imageCredit,"card-photo-credit");media.append(credit);}
+ if(article.imageCredit){const credit=text("span",article.imageCredit,"card-photo-credit");media.append(credit);}if(!(safeUrl(article.imageUrl)||mediaItems(article).length)){media.append(text("span","FOTOGRAFÍA DOCUMENTAL PENDIENTE","photo-pending-label"));}
  link.append(media);
  const body=document.createElement("div");body.className="article-card-body";const section=sections.find(s=>s.slug===article.section);
  const tags=document.createElement("div");tags.className="card-tags";tags.append(text("span",section?.name||article.section,"section-tag"));if(article.scope==="regional")tags.append(text("span","REGIÓN","scope-tag"));if(article.scope==="national")tags.append(text("span","NACIONAL","scope-tag"));body.append(tags);
- body.append(text("h3",article.title));if(article.subtitle)body.append(text("p",article.subtitle,"card-subtitle"));else if(article.summary)body.append(text("p",article.summary));const meta=[formatDate(article.publishedAt),article.author].filter(Boolean).join(" · ");if(meta)body.append(text("span",meta,"article-meta"));link.append(body);a.append(link);return a;
+ body.append(text("h3",article.title));if(article.subtitle)body.append(text("p",article.subtitle,"card-subtitle"));else if(article.summary)body.append(text("p",article.summary));const source=article.sourceName?text("span","Fuente: "+article.sourceName,"article-source-meta"):null;if(source)body.append(source);const meta=[formatDate(article.publishedAt),article.author].filter(Boolean).join(" · ");if(meta)body.append(text("span",meta,"article-meta"));link.append(body);a.append(link);return a;
 }
 async function loadData(){const [s,n]=await Promise.all([fetch(DATA.sections),fetch(DATA.news)]);if(!s.ok||!n.ok)throw new Error("No se pudieron leer los datos editoriales.");const sections=await s.json(),news=await n.json();return {sections:sections.sections||[],articles:published(news.articles)};}
 function setupCommon(sections){
@@ -42,8 +42,8 @@ function renderHomeLead(data){
 }
 function initHome(data){
  renderCategories(data.sections);renderHomeLead(data);
- const latest=ordered(data.articles.filter(a=>safeUrl(a.imageUrl)||mediaItems(a).length)).slice(0,6);renderCards($("#latestGrid"),latest,data.sections,"Estamos preparando la selección visual de la portada.");
- const regional=ordered(data.articles.filter(a=>(a.scope==="regional"||a.scope==="national")&&(safeUrl(a.imageUrl)||mediaItems(a).length)));renderCards($("#regionalGrid"),regional.slice(0,6),data.sections,"No hay noticias regionales o nacionales con fotografía incorporada.");
+ const latest=ordered(data.articles).slice(0,6);renderCards($("#latestGrid"),latest,data.sections,"Todavía no hay publicaciones verificadas para mostrar.");
+ const regional=ordered(data.articles.filter(a=>a.scope==="regional"||a.scope==="national"));renderCards($("#regionalGrid"),regional.slice(0,6),data.sections,"No hay noticias regionales o nacionales publicadas.");
  const count=$("#publishedCount");if(count)count.textContent=data.articles.length+" publicaciones";
  const localCount=$("#localCount");if(localCount)localCount.textContent=data.articles.filter(a=>a.scope==="local").length+" noticias locales";
 }
@@ -51,7 +51,7 @@ function initSection(data){const slug=new URLSearchParams(location.search).get("
  document.title=section.name+" | EN TERRITORIO";title.textContent=section.name;desc.textContent=section.description;crumb.textContent=section.name;
  const select=$("#sortOrder");const draw=()=>{let items=data.articles.filter(a=>a.section===slug);if(select?.value==="oldest")items.sort((a,b)=>a.publishedAt.localeCompare(b.publishedAt));else items=ordered(items);count.textContent=items.length+" publicaciones";renderCards(list,items,data.sections,"Esta sección todavía no tiene publicaciones verificadas.");};select?.addEventListener("change",draw);draw();}
 function initSearch(data){const form=$("#searchForm"),input=$("#searchInput"),sectionSelect=$("#searchSection"),count=$("#resultCount"),list=$("#articleList");if(!form)return;data.sections.forEach(s=>{const o=text("option",s.name);o.value=s.slug;sectionSelect.append(o);});const params=new URLSearchParams(location.search);input.value=params.get("q")||"";sectionSelect.value=params.get("tema")||"";
- const draw=()=>{const q=input.value.trim().toLocaleLowerCase("es-AR"),slug=sectionSelect.value;const found=ordered(data.articles.filter(a=>(!slug||a.section===slug)&&(!q||[a.title,a.subtitle,a.summary,a.body,a.author,...(a.tags||[])].join(" ").toLocaleLowerCase("es-AR").includes(q))));count.textContent=found.length+" resultados";renderCards(list,found,data.sections,q||slug?"No encontramos publicaciones que coincidan con tu búsqueda.":"Ingresá una palabra o elegí una sección.");};
+ const draw=()=>{const q=input.value.trim().toLocaleLowerCase("es-AR"),slug=sectionSelect.value;const found=ordered(data.articles.filter(a=>(!slug||a.section===slug)&&(!q||[a.title,a.subtitle,a.summary,a.body,a.author,a.sourceName,...(a.tags||[])].join(" ").toLocaleLowerCase("es-AR").includes(q))));count.textContent=found.length+" resultados";renderCards(list,found,data.sections,q||slug?"No encontramos publicaciones que coincidan con tu búsqueda.":"Ingresá una palabra o elegí una sección.");};
  form.addEventListener("submit",e=>{e.preventDefault();const p=new URLSearchParams();if(input.value.trim())p.set("q",input.value.trim());if(sectionSelect.value)p.set("tema",sectionSelect.value);history.replaceState(null,"","buscar.html"+(p.size?"?"+p:""));draw();});sectionSelect.addEventListener("change",draw);if(input.value||sectionSelect.value)draw();}
 function initArchive(data){const yearSelect=$("#archiveYear"),monthSelect=$("#archiveMonth"),count=$("#resultCount"),list=$("#articleList");const years=[...new Set(data.articles.map(a=>a.publishedAt.slice(0,4)))].sort((a,b)=>b.localeCompare(a));years.forEach(y=>{const o=text("option",y);o.value=y;yearSelect.append(o);});const draw=()=>{const year=yearSelect.value,month=monthSelect.value;const items=ordered(data.articles.filter(a=>(!year||a.publishedAt.startsWith(year))&&(!month||a.publishedAt.slice(5,7)===month)));count.textContent=items.length+" publicaciones en el archivo";renderCards(list,items,data.sections,"No hay publicaciones para el período seleccionado.");};yearSelect.addEventListener("change",draw);monthSelect.addEventListener("change",draw);draw();}
 function renderGallery(article,host){
