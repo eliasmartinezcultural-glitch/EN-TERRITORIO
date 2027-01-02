@@ -1,0 +1,513 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-01",
+  "title": "Carpetas editoriales internas — EN TERRITORIO",
+  "purpose": "Contexto, preguntas, indicadores y fuentes para planificar coberturas. Las carpetas no son noticias ni prueban hechos actuales.",
+  "dossiers": [
+    {
+      "id": "agua-y-saneamiento",
+      "section": "servicios",
+      "title": "Agua potable, red y saneamiento",
+      "priority": "muy_alta",
+      "context": "Tema estructural y de impacto cotidiano. La editorial publicada en diciembre plantea reclamos sobre presión y continuidad; eso es una pista de cobertura, no una medición técnica.",
+      "questions": [
+        "¿Qué organismo presta y opera cada tramo del servicio?",
+        "¿Qué barrios registraron interrupciones y en qué fechas?",
+        "¿Hay registros de presión, análisis de laboratorio y resultados de calidad?",
+        "¿Qué obras están anunciadas, licitadas, adjudicadas, en ejecución o terminadas?",
+        "¿Qué cronograma de mantenimiento y canales de reclamo existen?"
+      ],
+      "indicators": [
+        "cortes y duración",
+        "barrios afectados",
+        "presión medida",
+        "resultados de laboratorio y fecha de muestreo",
+        "obras y presupuesto por etapa"
+      ],
+      "sources": [
+        "Municipalidad — Coordinación e Infraestructura",
+        "EPAS u organismo operador competente",
+        "Boletín Oficial y expedientes de obra",
+        "Universidad Nacional del Comahue para contexto hidroambiental"
+      ],
+      "formats": [
+        "explicador de servicio",
+        "seguimiento de obra",
+        "mapa de zonas afectadas con datos verificados"
+      ],
+      "guardrail": "No afirmar contaminación, potabilidad deficiente o causalidad sin análisis técnico y autoridad competente."
+    },
+    {
+      "id": "energia-electrica",
+      "section": "servicios",
+      "title": "Energía eléctrica y capacidad de abastecimiento",
+      "priority": "alta",
+      "context": "La Provincia informó trabajos de refuerzo y alternativas de alimentación en 2026. Los anuncios requieren seguimiento de ejecución y resultados.",
+      "questions": [
+        "¿Qué obras se ejecutaron y cuáles siguen proyectadas?",
+        "¿Qué sectores sufren cortes o baja tensión y con qué frecuencia?",
+        "¿Cuál es el estado de subestaciones y líneas de alimentación?",
+        "¿Qué canales y tiempos de respuesta ofrece EPEN?"
+      ],
+      "indicators": [
+        "interrupciones y duración",
+        "obras ejecutadas",
+        "capacidad y demanda estacional",
+        "reclamos por sector"
+      ],
+      "sources": [
+        "EPEN mediante comunicados oficiales",
+        "Municipalidad — Coordinación e Infraestructura",
+        "Neuquén Informa"
+      ],
+      "formats": [
+        "seguimiento de infraestructura",
+        "guía para reclamos",
+        "explicador de cortes programados"
+      ],
+      "guardrail": "No presentar anuncios de inversión como obras concluidas; separar cortes programados de fallas."
+    },
+    {
+      "id": "crecimiento-urbano-y-suelo",
+      "section": "sociedad",
+      "title": "Crecimiento urbano, loteos y planificación",
+      "priority": "alta",
+      "context": "El crecimiento de la localidad y la actualización del código urbano fueron presentados como desafíos de planificación. Debe abordarse el equilibrio entre vivienda, suelo productivo y servicios.",
+      "questions": [
+        "¿Qué instrumento de ordenamiento territorial está vigente?",
+        "¿Qué cambios se proponen para el área urbana y rural?",
+        "¿Qué loteos cuentan con aprobación y servicios?",
+        "¿Qué capacidad de agua, cloacas, energía, escuelas y salud acompaña el crecimiento?"
+      ],
+      "indicators": [
+        "loteos aprobados",
+        "viviendas y población según fuente fechada",
+        "servicios disponibles por sector",
+        "superficie urbana y productiva"
+      ],
+      "sources": [
+        "Municipalidad y Concejo Deliberante",
+        "Boletín Oficial",
+        "Ministerio de Economía provincial",
+        "INDEC para estadísticas censales"
+      ],
+      "formats": [
+        "guía del código urbano",
+        "cronología de loteos",
+        "explicador de servicios por barrio"
+      ],
+      "guardrail": "No publicar mapas catastrales ni situaciones dominiales sin documentación y autorización."
+    },
+    {
+      "id": "fruticultura-y-cosecha",
+      "section": "produccion",
+      "title": "Fruticultura, cosecha y empleo temporario",
+      "priority": "alta",
+      "context": "La identidad productiva incluye fruticultura, horticultura y vitivinicultura. La agenda estacional debe mostrar trabajo, costos, mercados, tecnología y condiciones laborales.",
+      "questions": [
+        "¿Qué cultivos y variedades predominan en el ejido actualmente?",
+        "¿Cómo evoluciona la campaña y qué factores climáticos o sanitarios la afectan?",
+        "¿Qué demanda de mano de obra existe y cómo se organiza la contratación?",
+        "¿Qué dificultades enfrentan productores pequeños y medianos?"
+      ],
+      "indicators": [
+        "superficie por cultivo y año",
+        "volumen y destino cuando haya datos oficiales",
+        "empleo temporario y condiciones",
+        "costos e insumos con fecha",
+        "alertas fitosanitarias"
+      ],
+      "sources": [
+        "INTA Alto Valle",
+        "SENASA",
+        "Ministerio de Economía provincial",
+        "productores y cámaras con identificación"
+      ],
+      "formats": [
+        "retrato de productor",
+        "informe de campaña",
+        "explicador técnico",
+        "serie fotográfica de temporada"
+      ],
+      "guardrail": "No extrapolar estadísticas de Alto Valle completo a San Patricio del Chañar."
+    },
+    {
+      "id": "vitivinicultura-y-bodegas",
+      "section": "produccion",
+      "title": "Viñedos, bodegas y cadena del vino",
+      "priority": "media_alta",
+      "context": "El municipio presenta la vitivinicultura y bodegas como parte del perfil local y del circuito agroturístico.",
+      "questions": [
+        "¿Qué bodegas y viñedos operan actualmente en la localidad?",
+        "¿Qué parte de la producción se elabora localmente?",
+        "¿Qué empleo, proveedores y servicios genera la actividad?",
+        "¿Qué propuestas de visitas están abiertas al público y en qué condiciones?"
+      ],
+      "indicators": [
+        "establecimientos activos confirmados",
+        "vendimia por campaña",
+        "empleo y proveedores",
+        "visitas y experiencias disponibles"
+      ],
+      "sources": [
+        "Municipalidad — Qué hacer",
+        "INTA",
+        "establecimientos y asociaciones vitivinícolas"
+      ],
+      "formats": [
+        "perfil de bodega",
+        "historia de vendimia",
+        "ruta productiva",
+        "agenda de visitas"
+      ],
+      "guardrail": "Confirmar apertura, tarifas, disponibilidad y cifras directamente con cada establecimiento."
+    },
+    {
+      "id": "educacion-y-formacion",
+      "section": "educacion",
+      "title": "Escuelas, formación y oportunidades educativas",
+      "priority": "alta",
+      "context": "La educación técnica y la formación para el trabajo son ejes locales, con instituciones vinculadas a producción y tecnología.",
+      "questions": [
+        "¿Qué obras escolares están en ejecución y cuál es su avance documentado?",
+        "¿Qué matrícula y turnos tiene cada institución?",
+        "¿Qué carreras, cursos y certificaciones están abiertas?",
+        "¿Qué necesidades de transporte, conectividad, talleres y personal existen?"
+      ],
+      "indicators": [
+        "matrícula por año",
+        "oferta educativa vigente",
+        "avance físico de obras",
+        "vacantes y fechas de inscripción"
+      ],
+      "sources": [
+        "Educación Neuquén",
+        "instituciones educativas",
+        "Municipalidad y Campus Educativo"
+      ],
+      "formats": [
+        "guía de inscripciones",
+        "perfil de escuela",
+        "seguimiento de obra",
+        "historias de estudiantes"
+      ],
+      "guardrail": "Confirmar calendarios, vacantes y modalidades con la institución responsable."
+    },
+    {
+      "id": "salud-y-atencion",
+      "section": "salud",
+      "title": "Salud, hospital y atención primaria",
+      "priority": "alta",
+      "context": "El crecimiento urbano vuelve relevante el acceso a turnos, especialidades, guardias, prevención y derivaciones.",
+      "questions": [
+        "¿Qué prestaciones se ofrecen localmente y en qué horarios?",
+        "¿Qué especialidades, turnos y campañas están vigentes?",
+        "¿Qué servicios requieren derivación a otras ciudades?",
+        "¿Qué proyectos de ampliación o equipamiento tienen presupuesto y cronograma?"
+      ],
+      "indicators": [
+        "prestaciones disponibles",
+        "horarios oficiales",
+        "campañas vigentes",
+        "tiempos de espera solo si existen registros comparables"
+      ],
+      "sources": [
+        "Ministerio de Salud del Neuquén",
+        "Hospital Doctora Alicia Cruz y equipos locales",
+        "Municipalidad"
+      ],
+      "formats": [
+        "guía de servicios",
+        "entrevista sanitaria",
+        "explicador de prevención"
+      ],
+      "guardrail": "No publicar datos personales ni diagnósticos identificables; no reemplazar indicaciones médicas."
+    },
+    {
+      "id": "deporte-y-clubes",
+      "section": "deportes",
+      "title": "Clubes, escuelas deportivas y deporte comunitario",
+      "priority": "media_alta",
+      "context": "El deporte local abarca clubes, escuela de fútbol playa, estadio y espacios públicos. La cobertura debe ir más allá de resultados y mostrar formación e infraestructura.",
+      "questions": [
+        "¿Qué clubes y escuelas tienen actividad regular?",
+        "¿Qué categorías y disciplinas ofrecen?",
+        "¿Qué instalaciones y necesidades tienen?",
+        "¿Qué logros, torneos y procesos formativos se desarrollan?"
+      ],
+      "indicators": [
+        "disciplinas activas",
+        "categorías y participantes con autorización",
+        "calendarios y resultados oficiales",
+        "infraestructura disponible"
+      ],
+      "sources": [
+        "Clubes e instituciones deportivas",
+        "Municipalidad — Deportes",
+        "federaciones y organizadores"
+      ],
+      "formats": [
+        "perfil de deportista",
+        "agenda deportiva",
+        "crónica de torneo",
+        "serie de instituciones"
+      ],
+      "guardrail": "En menores, contar con autorización para imagen, nombre y entrevistas."
+    },
+    {
+      "id": "cultura-y-patrimonio",
+      "section": "cultura",
+      "title": "Artistas, patrimonio y memoria comunitaria",
+      "priority": "media_alta",
+      "context": "Centro Cultural, Muro de la Identidad, Fiesta del Pelón, artistas, artesanos y memoria oral ofrecen una agenda permanente.",
+      "questions": [
+        "¿Quiénes producen música, danza, teatro, literatura y artes visuales?",
+        "¿Qué espacios y talleres están activos?",
+        "¿Qué archivos, fotografías y testimonios preservan la historia local?",
+        "¿Qué patrimonio material e inmaterial necesita documentación?"
+      ],
+      "indicators": [
+        "artistas y colectivos activos con consentimiento",
+        "agenda y talleres",
+        "espacios culturales",
+        "archivos y testimonios catalogados"
+      ],
+      "sources": [
+        "Municipalidad — Cultura",
+        "Centro Cultural Erika Barión de Werro",
+        "bibliotecas, artistas y vecinos",
+        "archivos históricos"
+      ],
+      "formats": [
+        "entrevista perfil",
+        "videorretrato",
+        "memoria oral",
+        "agenda cultural",
+        "galería fotográfica"
+      ],
+      "guardrail": "Atribuir testimonios, respetar derechos de autor y no convertir recuerdos individuales en hechos históricos indiscutidos."
+    },
+    {
+      "id": "ambiente-y-dique",
+      "section": "ambiente",
+      "title": "Río, dique, biodiversidad y ambiente",
+      "priority": "media_alta",
+      "context": "El Dique Compensador y el río Neuquén son espacios de valor ambiental, recreativo y territorial. La página municipal registra la declaración de área protegida en 2006.",
+      "questions": [
+        "¿Cuáles son los límites y normas vigentes del área protegida?",
+        "¿Qué monitoreos de agua y biodiversidad existen?",
+        "¿Qué usos recreativos están permitidos y bajo qué condiciones?",
+        "¿Qué impactos se observan y quién tiene competencia para intervenir?"
+      ],
+      "indicators": [
+        "normativa vigente",
+        "monitoreos y fechas",
+        "especies documentadas",
+        "residuos y acciones de conservación"
+      ],
+      "sources": [
+        "Municipalidad — Nuestra Ciudad",
+        "Universidad Nacional del Comahue",
+        "organismos ambientales competentes",
+        "guardafaunas y especialistas identificados"
+      ],
+      "formats": [
+        "guía ambiental",
+        "salida de observación",
+        "informe de conservación",
+        "fotografía de naturaleza"
+      ],
+      "guardrail": "No diagnosticar contaminación ni atribuir daños sin peritajes o estudios identificables."
+    },
+    {
+      "id": "turismo-y-economia-local",
+      "section": "turismo",
+      "title": "Turismo, gastronomía y experiencias locales",
+      "priority": "media",
+      "context": "El portal municipal ofrece información de bodegas, circuitos agroturísticos, kayak, avistaje de aves y pesca deportiva.",
+      "questions": [
+        "¿Qué prestadores están activos y habilitados?",
+        "¿Qué experiencias se pueden reservar hoy y en qué temporada?",
+        "¿Qué accesibilidad, seguridad y servicios tienen los espacios?",
+        "¿Cómo se distribuye el beneficio económico en la comunidad?"
+      ],
+      "indicators": [
+        "prestadores confirmados",
+        "horarios y temporada",
+        "servicios y accesibilidad",
+        "eventos y afluencia cuando existan registros"
+      ],
+      "sources": [
+        "Municipalidad — Explora Chañar",
+        "prestadores directos",
+        "Ministerio de Turismo provincial"
+      ],
+      "formats": [
+        "guía de fin de semana",
+        "perfil de prestador",
+        "mapa de experiencias",
+        "agenda estacional"
+      ],
+      "guardrail": "No publicar teléfonos, horarios ni precios sin confirmación reciente."
+    },
+    {
+      "id": "empleo-y-economia",
+      "section": "economia",
+      "title": "Empleo, comercio, pymes y proveedores",
+      "priority": "alta",
+      "context": "El vínculo con el corredor energético convive con comercio, servicios, producción agroalimentaria y emprendimientos.",
+      "questions": [
+        "¿Qué perfiles laborales demandan empresas y comercios?",
+        "¿Qué capacitación local conecta con esos puestos?",
+        "¿Qué compras y servicios pueden proveer empresas locales?",
+        "¿Qué datos públicos permiten medir empleo y actividad sin extrapolar?"
+      ],
+      "indicators": [
+        "ofertas laborales fechadas",
+        "capacitaciones y certificaciones",
+        "empresas y proveedores activos confirmados",
+        "indicadores económicos con período y fuente"
+      ],
+      "sources": [
+        "Centro PyME-ADENEU",
+        "Ministerio de Economía provincial",
+        "oficinas de empleo y formación",
+        "cámaras y comercios"
+      ],
+      "formats": [
+        "guía de capacitación",
+        "perfil de pyme",
+        "explicador de cadena de valor",
+        "relevamiento laboral"
+      ],
+      "guardrail": "No prometer empleo ni publicar búsquedas vencidas; distinguir estadísticas regionales de locales."
+    },
+    {
+      "id": "energia-y-vaca-muerta",
+      "section": "region",
+      "title": "Vaca Muerta: efectos locales, infraestructura y convivencia",
+      "priority": "alta",
+      "context": "La actividad hidrocarburífera regional repercute en logística, empleo, suelo, servicios y movilidad. La cobertura debe explicar consecuencias concretas para Chañar.",
+      "questions": [
+        "¿Qué proyectos están dentro del ejido y cuáles en localidades vecinas?",
+        "¿Qué tránsito pesado y logística atraviesan rutas locales?",
+        "¿Qué acuerdos, aportes o compromisos públicos pueden documentarse?",
+        "¿Qué impactos y beneficios perciben trabajadores, productores y vecinos?"
+      ],
+      "indicators": [
+        "proyectos con ubicación confirmada",
+        "tránsito y obras viales",
+        "empleo local cuando exista dato verificable",
+        "convenios y cumplimiento"
+      ],
+      "sources": [
+        "Neuquén Informa",
+        "organismos provinciales",
+        "documentación municipal",
+        "empresas y sindicatos con derecho a respuesta",
+        "fuentes técnicas"
+      ],
+      "formats": [
+        "explicador territorial",
+        "seguimiento de compromiso",
+        "entrevista múltiple",
+        "mapa de impactos"
+      ],
+      "guardrail": "No atribuir a Chañar anuncios de Añelo u otra localidad sin vínculo demostrado; separar dato, opinión e interés sectorial."
+    },
+    {
+      "id": "transporte-y-rutas",
+      "section": "servicios",
+      "title": "Rutas, transporte y movilidad cotidiana",
+      "priority": "alta",
+      "context": "RP 7 y RP 8 son ejes territoriales y logísticos. Para servicio al lector se necesita información de estado actual y responsable competente.",
+      "questions": [
+        "¿Qué organismo informa el estado de cada tramo?",
+        "¿Qué servicios de transporte público conectan Chañar con localidades vecinas?",
+        "¿Qué obras, desvíos o cortes están oficialmente anunciados?",
+        "¿Qué problemas de seguridad vial y accesibilidad se repiten?"
+      ],
+      "indicators": [
+        "estado vial por fecha y tramo",
+        "horarios y recorridos confirmados",
+        "cortes y desvíos",
+        "obras y plazos"
+      ],
+      "sources": [
+        "Vialidad provincial/nacional según jurisdicción",
+        "Municipalidad",
+        "empresas de transporte y organismos competentes"
+      ],
+      "formats": [
+        "parte de rutas con fecha",
+        "guía de transporte",
+        "seguimiento de obra"
+      ],
+      "guardrail": "Nunca publicar un estado de ruta como actual sin fecha y confirmación reciente."
+    },
+    {
+      "id": "elecciones-y-transparencia",
+      "section": "politica",
+      "title": "Elecciones, instituciones y transparencia pública",
+      "priority": "muy_alta",
+      "context": "La convocatoria municipal a elecciones del 14 de febrero de 2027 está documentada en el Boletín Oficial. Las candidaturas y cambios requieren seguimiento de la autoridad electoral.",
+      "questions": [
+        "¿Qué resoluciones oficializan listas y candidaturas?",
+        "¿Qué cargos se eligen y qué competencias tienen?",
+        "¿Qué propuestas pueden compararse con criterios comunes?",
+        "¿Qué presupuesto, ordenanzas y actos públicos se pueden consultar?"
+      ],
+      "indicators": [
+        "resoluciones electorales",
+        "presentaciones y oficializaciones",
+        "actas y ordenanzas",
+        "presupuesto y ejecución publicada"
+      ],
+      "sources": [
+        "Juzgado Electoral Provincial",
+        "Boletín Oficial",
+        "Concejo Deliberante",
+        "Municipalidad"
+      ],
+      "formats": [
+        "guía electoral neutral",
+        "explicador institucional",
+        "comparador de propuestas con fuentes",
+        "cronología documental"
+      ],
+      "guardrail": "Neutralidad estricta; no presentar candidaturas informadas por medios como oficializadas sin resolución."
+    },
+    {
+      "id": "vida-barrial-y-servicios",
+      "section": "sociedad",
+      "title": "Barrios, organizaciones y vida cotidiana",
+      "priority": "media_alta",
+      "context": "La agenda barrial debe dar lugar a clubes, juntas, instituciones, familias y necesidades cotidianas sin limitarse a reclamos.",
+      "questions": [
+        "¿Qué organizaciones comunitarias están activas?",
+        "¿Qué espacios de encuentro y servicios existen en cada sector?",
+        "¿Qué iniciativas vecinales están en marcha?",
+        "¿Qué temas requieren respuesta de organismos públicos?"
+      ],
+      "indicators": [
+        "organizaciones identificadas",
+        "actividades y servicios",
+        "reclamos con seguimiento y respuesta",
+        "iniciativas comunitarias"
+      ],
+      "sources": [
+        "vecinos y organizaciones con consentimiento",
+        "Municipalidad",
+        "instituciones locales",
+        "medios locales"
+      ],
+      "formats": [
+        "crónica barrial",
+        "perfil comunitario",
+        "agenda de organizaciones",
+        "seguimiento de reclamo"
+      ],
+      "guardrail": "No publicar acusaciones personales sin evidencia, derecho a respuesta y revisión editorial."
+    }
+  ]
+}
