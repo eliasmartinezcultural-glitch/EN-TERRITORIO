@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2027-01-02T09:03:35.981446+00:00",
+  "updatedAt": "2027-01-02T16:14:04.151390+00:00",
   "items": [
     {
       "id": "r-noticias-2027-01-01-269416-neuquen-monitorea-cerca-de-300-puntos-de-sus-rios-y-lagos-para-proteger-la-calidad-del-agua",
@@ -5106,12 +5106,638 @@
         ]
       },
       "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "700-neuquen-cerro-el-ano-con-mas-de-1-6-millones-de-turistas-y-un-impacto-economico-estimado-superior-al-billon-de-pesos",
+      "status": "pending_review",
+      "title": "Neuquén cerró el año con más de 1,6 millones de turistas y un impacto económico estimado superior al billón de pesos",
+      "summary": "La provincia alcanzó una ocupación promedio anual del 60% y superó los 1.250 establecimientos de alojamiento habilitados. El crecimiento de la oferta, el acompañamiento a la inversión privada y el fortalecimiento de la conectividad consolidan al turismo como una actividad estratégica para la diversificación económica provincial.",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2027/01/02/269700-neuquen-cerro-el-ano-con-mas-de-1_6-millones-de-turistas-y-un-impacto-economico-estimado-superior-al-billon-de-pesos",
+      "publishedAt": "2027-01-02T13:00:33+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "neuquen-informa-turismo",
+      "sourceName": "Neuquén Informa — Turismo",
+      "sourceType": "official_provincial",
+      "trust": "primary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen"
+        ],
+        "topicMatches": [
+          {
+            "topic": "economia",
+            "terms": [
+              "inversión",
+              "inversion"
+            ]
+          },
+          {
+            "topic": "produccion",
+            "terms": [
+              "vid"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "turismo",
+            "terms": [
+              "turismo",
+              "alojamiento"
+            ]
+          },
+          {
+            "topic": "servicios",
+            "terms": [
+              "conectividad"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "ticiasnqn-com-ar-noticias-2027-01-02-367089-receso-administrativo-en-centenario-tramites-y-plazos-suspendidos-todo-enero",
+      "status": "pending_review",
+      "title": "Receso administrativo en Centenario: trámites y plazos suspendidos todo enero",
+      "summary": "La Municipalidad de Centenario dispuso un receso administrativo durante el primer mes de 2027, con días inhábiles para expedientes, reclamos y recursos.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367089-receso-administrativo-en-centenario-tramites-y-plazos-suspendidos-todo-enero",
+      "publishedAt": "2027-01-02T15:34:13+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-actualidad",
+      "sourceName": "NoticiasNQN — Actualidad",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "centenario"
+        ],
+        "topicMatches": [
+          {
+            "topic": "sociedad",
+            "terms": [
+              "reclamo"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "centenario"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "-com-ar-noticias-2027-01-02-367086-intentaron-robar-una-moto-en-fernandez-oro-y-terminaron-escapando-a-pie-en-cipolletti",
+      "status": "pending_review",
+      "title": "Intentaron robar una moto en Fernández Oro y terminaron escapando a pie en Cipolletti",
+      "summary": "Cámaras de seguridad siguieron a dos hombres y permitieron recuperar una moto robada en el barrio 3 Luces de Cipolletti.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367086-intentaron-robar-una-moto-en-fernandez-oro-y-terminaron-escapando-a-pie-en-cipolletti",
+      "publishedAt": "2027-01-02T15:12:48+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "cipolletti"
+        ],
+        "topicMatches": [
+          {
+            "topic": "sociedad",
+            "terms": [
+              "barrio"
+            ]
+          },
+          {
+            "topic": "produccion",
+            "terms": [
+              "pera"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "-noticiasnqn-com-ar-noticias-2027-01-02-367080-las-grutas-tiene-98-7por-ciento-de-ocupacion-en-pleno-verano-en-rio-negro",
+      "status": "pending_review",
+      "title": "Las Grutas tiene 98,7% de ocupación en pleno verano en Río Negro",
+      "summary": "Las Grutas ronda la ocupación total: el Gobierno de Río Negro informó 98,7% de plazas ocupadas este fin de semana",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367080-las-grutas-tiene-98_7por_ciento-de-ocupacion-en-pleno-verano-en-rio-negro",
+      "publishedAt": "2027-01-02T14:41:33+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "río negro",
+          "rio negro"
+        ],
+        "topicMatches": [
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "tps-www-noticiasnqn-com-ar-noticias-2027-01-02-367077-allanamientos-en-centenario-dos-demorados-y-dos-armas-secuestradas",
+      "status": "pending_review",
+      "title": "Allanamientos en Centenario: dos demorados y dos armas secuestradas",
+      "summary": "Cinco allanamientos en Centenario por presuntos disparos en el barrio 130 Viviendas dejaron dos armas de fuego y municiones incautadas.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367077-allanamientos-en-centenario-dos-demorados-y-dos-armas-secuestradas",
+      "publishedAt": "2027-01-02T14:39:29+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "centenario"
+        ],
+        "topicMatches": [
+          {
+            "topic": "sociedad",
+            "terms": [
+              "barrio",
+              "vivienda"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "centenario"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "iciasnqn-com-ar-noticias-2027-01-02-367065-fiesta-de-la-confluencia-2027-grilla-completa-de-las-cuatro-noches-en-neuquen",
+      "status": "pending_review",
+      "title": "Fiesta de la Confluencia 2027: grilla completa de las cuatro noches en Neuquén",
+      "summary": "La Fiesta de la Confluencia 2027 se hace en la Isla 132 de Neuquén capital, con un género distinto en cada jornada.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367065-fiesta-de-la-confluencia-2027-grilla-completa-de-las-cuatro-noches-en-neuquen",
+      "publishedAt": "2027-01-02T14:00:02+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen",
+          "confluencia"
+        ],
+        "topicMatches": [
+          {
+            "topic": "region",
+            "terms": [
+              "confluencia"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "om-ar-noticias-2027-01-02-367062-vuelco-en-la-ruta-7-en-centenario-una-hilux-perdio-una-rueda-y-el-conductor-salio-ileso",
+      "status": "pending_review",
+      "title": "Vuelco en la Ruta 7 en Centenario: una Hilux perdió una rueda y el conductor salió ileso",
+      "summary": "Una camioneta Hilux volcó en la Ruta 7, en Centenario, al desprenderse una rueda; un hombre de 34 años no se lastimó.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367062-vuelco-en-la-ruta-7-en-centenario-una-hilux-perdio-una-rueda-y-el-conductor-salio-ileso",
+      "publishedAt": "2027-01-02T12:59:28+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "centenario"
+        ],
+        "topicMatches": [
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "centenario"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "snqn-com-ar-noticias-2027-01-02-367053-petroleo-a-us100-por-el-conflicto-con-iran-que-pasaria-con-vaca-muerta-y-la-nafta",
+      "status": "pending_review",
+      "title": "Petróleo a u$s100 por el conflicto con Irán: qué pasaría con Vaca Muerta y la nafta",
+      "summary": "Los mercados miran el posible salto del crudo tras los ataques a Irán: podría dar más divisas a Argentina, pero encarecer los combustibles.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367053-petroleo-a-us100-por-el-conflicto-con-iran-que-pasaria-con-vaca-muerta-y-la-nafta",
+      "publishedAt": "2027-01-02T12:28:56+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "vaca muerta"
+        ],
+        "topicMatches": [
+          {
+            "topic": "energia",
+            "terms": [
+              "vaca muerta",
+              "petróleo",
+              "petroleo"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "vaca muerta"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "iciasnqn-com-ar-noticias-2027-01-02-367047-banista-desaparecido-en-el-lago-mari-menuco-retoman-la-busqueda-en-el-piedral",
+      "status": "pending_review",
+      "title": "Bañista desaparecido en el lago Mari Menuco: retoman la búsqueda en El Piedral",
+      "summary": "Bomberos Voluntarios de Centenario buscan a un joven de 20 años que desapareció en el lago Mari Menuco, en El Piedral.",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2027/01/02/367047-banista-desaparecido-en-el-lago-mari-menuco-retoman-la-busqueda-en-el-piedral",
+      "publishedAt": "2027-01-02T12:09:52+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "noticiasnqn-latest",
+      "sourceName": "NoticiasNQN — Últimas noticias",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "centenario"
+        ],
+        "topicMatches": [
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "seguridad",
+            "terms": [
+              "bomberos"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "centenario"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "alinstante-com-ar-noticias-2027-01-02-152448-neuquen-amplio-su-conectividad-digital-y-modernizo-los-servicios-del-estado",
+      "status": "pending_review",
+      "title": "Neuquén amplió su conectividad digital y modernizó los servicios del Estado",
+      "summary": "La Provincia avanzó en el despliegue de redes de fibra óptica, la digitalización de trámites y la modernización de su infraestructura tecnológica. Entre las acciones, se destacan 100 kilómetros de fibra óptica hacia el norte neuquino, una red provincial de más de 3.000 kilómetros proyectados y la puesta en marcha de la plataforma Trámites a Distancia.",
+      "url": "https://www.neuquenalinstante.com.ar/noticias/2027/01/02/152448-neuquen-amplio-su-conectividad-digital-y-modernizo-los-servicios-del-estado",
+      "publishedAt": "2027-01-02T15:08:21+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "neuquen-al-instante-provinciales",
+      "sourceName": "Neuquén Al Instante — Provinciales",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen"
+        ],
+        "topicMatches": [
+          {
+            "topic": "produccion",
+            "terms": [
+              "vid"
+            ]
+          },
+          {
+            "topic": "servicios",
+            "terms": [
+              "servicio",
+              "servicios",
+              "conectividad"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "445-neuquen-cerro-el-ano-con-mas-de-1-6-millones-de-turistas-y-un-impacto-economico-estimado-superior-al-billon-de-pesos",
+      "status": "pending_review",
+      "title": "Neuquén cerró el año con más de 1,6 millones de turistas y un impacto económico estimado superior al billón de pesos",
+      "summary": "La provincia alcanzó una ocupación promedio anual del 60% y superó los 1.250 establecimientos de alojamiento habilitados. El crecimiento de la oferta, el acompañamiento a la inversión privada y el fortalecimiento de la conectividad consolidan al turismo como una actividad estratégica para la diversificación económica provincial.",
+      "url": "https://www.neuquenalinstante.com.ar/noticias/2027/01/02/152445-neuquen-cerro-el-ano-con-mas-de-1_6-millones-de-turistas-y-un-impacto-economico-estimado-superior-al-billon-de-pesos",
+      "publishedAt": "2027-01-02T15:03:48+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "neuquen-al-instante-provinciales",
+      "sourceName": "Neuquén Al Instante — Provinciales",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen"
+        ],
+        "topicMatches": [
+          {
+            "topic": "economia",
+            "terms": [
+              "inversión",
+              "inversion"
+            ]
+          },
+          {
+            "topic": "produccion",
+            "terms": [
+              "vid"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          },
+          {
+            "topic": "turismo",
+            "terms": [
+              "turismo",
+              "alojamiento"
+            ]
+          },
+          {
+            "topic": "servicios",
+            "terms": [
+              "conectividad"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "s-2027-01-02-64473-el-issn-cerro-el-ano-con-mas-prestaciones-nuevas-coberturas-e-inversiones-para-fortalecer-la-atencion",
+      "status": "pending_review",
+      "title": "El ISSN cerró el año con más prestaciones, nuevas coberturas e inversiones para fortalecer la atención",
+      "summary": "Durante 2026, el Instituto de Seguridad Social del Neuquén (ISSN) avanzó en el fortalecimiento de sus prestaciones de salud, la ampliación de coberturas, la recuperación de la infraestructura y la modernización de sus servicios.",
+      "url": "https://www.neuquendigitalnoticias.com.ar/noticias/2027/01/02/64473-el-issn-cerro-el-ano-con-mas-prestaciones-nuevas-coberturas-e-inversiones-para-fortalecer-la-atencion",
+      "publishedAt": "2027-01-02T11:18:20+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "neuquen-digital-regional",
+      "sourceName": "Neuquén Digital Noticias — Regionales",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen"
+        ],
+        "topicMatches": [
+          {
+            "topic": "economia",
+            "terms": [
+              "inversión",
+              "inversion"
+            ]
+          },
+          {
+            "topic": "produccion",
+            "terms": [
+              "pera"
+            ]
+          },
+          {
+            "topic": "salud",
+            "terms": [
+              "salud"
+            ]
+          },
+          {
+            "topic": "servicios",
+            "terms": [
+              "servicio",
+              "servicios"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "om-ar-noticias-2027-01-02-64476-neuquen-destino-mas-de-9000-millones-para-fortalecer-la-produccion-en-las-siete-regiones",
+      "status": "pending_review",
+      "title": "Neuquén destinó más de $9.000 millones para fortalecer la producción en las siete regiones",
+      "summary": "Neuquén destinó más de $9.000 millones para fortalecer la producción en las siete regiones.",
+      "url": "https://www.neuquendigitalnoticias.com.ar/noticias/2027/01/02/64476-neuquen-destino-mas-de-9000-millones-para-fortalecer-la-produccion-en-las-siete-regiones",
+      "publishedAt": "2027-01-02T11:24:13+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "neuquen-digital-produccion",
+      "sourceName": "Neuquén Digital Noticias — Producción",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "neuquén",
+          "neuquen"
+        ],
+        "topicMatches": [
+          {
+            "topic": "produccion",
+            "terms": [
+              "producción",
+              "produccion"
+            ]
+          },
+          {
+            "topic": "region",
+            "terms": [
+              "región",
+              "region"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "https-rionegrino-com-banco-patagonia-busca-oficial-de-negocios-en-catriel",
+      "status": "pending_review",
+      "title": "Banco Patagonia busca Oficial de Negocios en Catriel",
+      "summary": "Securion busca vigiladores en 25 de Mayo, La Pampa, y el registro de postulantes no garantiza una contratación.",
+      "url": "https://rionegrino.com/banco-patagonia-busca-oficial-de-negocios-en-catriel",
+      "publishedAt": "2027-01-02T12:21:01+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "rionegrino",
+      "sourceName": "Rionegrino — RSS general",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "catriel"
+        ],
+        "topicMatches": [
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "https-rionegrino-com-alerta-amarilla-por-tormentas-en-rio-negro-sabado-2-de-enero",
+      "status": "pending_review",
+      "title": "Alerta amarilla por tormentas para el sábado 2 de enero en Río Negro",
+      "summary": "En General Roca se pronostican 37 °C de máxima y ráfagas de hasta 52 km/h, y para el domingo 3 de enero siguen las probabilidades de nuevas tormentas.",
+      "url": "https://rionegrino.com/alerta-amarilla-por-tormentas-en-rio-negro-sabado-2-de-enero",
+      "publishedAt": "2027-01-02T12:05:24+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "rionegrino",
+      "sourceName": "Rionegrino — RSS general",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "río negro",
+          "rio negro"
+        ],
+        "topicMatches": [
+          {
+            "topic": "energia",
+            "terms": [
+              "gas"
+            ]
+          },
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
+    },
+    {
+      "id": "https-rionegrino-com-rio-negro-se-llevo-bronce-en-los-juegos-de-la-araucania-en-chile",
+      "status": "pending_review",
+      "title": "Río Negro se llevó bronce en los Juegos de la Araucanía en Chile",
+      "summary": "Fue en Valdivia, con más de 220 representantes provinciales. Además, 400 rionegrinos llegaron al 15° puesto de la tabla general en los Juegos Nacionales Juveniles Evita.",
+      "url": "https://rionegrino.com/rio-negro-se-llevo-bronce-en-los-juegos-de-la-araucania-en-chile",
+      "publishedAt": "2027-01-02T10:09:26+00:00",
+      "firstSeenAt": "2027-01-02T16:14:04.151390+00:00",
+      "sourceId": "rionegrino",
+      "sourceName": "Rionegrino — RSS general",
+      "sourceType": "regional_media",
+      "trust": "secondary",
+      "matches": {
+        "localityMatches": [],
+        "regionalMatches": [
+          "río negro",
+          "rio negro"
+        ],
+        "topicMatches": [
+          {
+            "topic": "ambiente",
+            "terms": [
+              "río",
+              "rio"
+            ]
+          }
+        ]
+      },
+      "editorialNote": "Pista detectada automáticamente. Leer la fuente original, verificar relevancia local y contrastar antes de redactar o publicar."
     }
   ],
   "lastRun": {
-    "checkedAt": "2027-01-02T09:03:35.981446+00:00",
+    "checkedAt": "2027-01-02T16:14:04.151390+00:00",
     "sourcesConfigured": 27,
-    "newCandidates": 137,
+    "newCandidates": 16,
     "errors": []
   }
 }
